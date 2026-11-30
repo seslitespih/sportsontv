@@ -8337,297 +8337,6 @@
 },
 "slug": "al-ittihad-neom-sc-2026-11-27"
 },
-"es:football-20261127-al-kholood-al-khaleej": {
-"lang": "es",
-"m": {
-"away": "Al-Khaleej",
-"awayNames": {
-"ar": "الخليج",
-"de": "Al-Khaleej",
-"en": "Al-Khaleej",
-"es": "Al-Khaleej",
-"fr": "Al-Khaleej",
-"it": "Al-Khaleej",
-"pt": "Al-Khaleej",
-"tr": "Al-Khaleej"
-},
-"broadcasts": {
-"AE": [
-"Thmanyah"
-],
-"AR": [
-"OneFootball"
-],
-"AT": [
-"OneFootball"
-],
-"AU": [
-"OneFootball"
-],
-"BH": [
-"Thmanyah"
-],
-"BR": [
-"Canal GOAT",
-"OneFootball"
-],
-"CH": [
-"OneFootball"
-],
-"CL": [
-"OneFootball"
-],
-"CO": [
-"OneFootball"
-],
-"DE": [
-"DAZN"
-],
-"DZ": [
-"Thmanyah"
-],
-"EC": [
-"OneFootball"
-],
-"EG": [
-"Thmanyah"
-],
-"ES": [
-"OneFootball"
-],
-"FR": [
-"DAZN"
-],
-"IQ": [
-"Thmanyah"
-],
-"JO": [
-"Thmanyah"
-],
-"JP": [
-"OneFootball"
-],
-"KW": [
-"Thmanyah"
-],
-"LY": [
-"Thmanyah"
-],
-"MA": [
-"Thmanyah"
-],
-"MX": [
-"OneFootball"
-],
-"OM": [
-"Thmanyah"
-],
-"PE": [
-"OneFootball"
-],
-"PT": [
-"OneFootball"
-],
-"PY": [
-"OneFootball"
-],
-"QA": [
-"Thmanyah"
-],
-"SA": [
-"Thmanyah"
-],
-"TN": [
-"Thmanyah"
-],
-"TR": [
-"HT Spor",
-"S Sport Plus"
-],
-"US": [
-"Fox Sports"
-],
-"UY": [
-"OneFootball"
-]
-},
-"competition": {
-"ar": "دوري روشن السعودي",
-"de": "Saudi Pro League",
-"en": "Saudi Pro League",
-"es": "Liga Profesional Saudí",
-"fr": "Saudi Pro League",
-"it": "Saudi Pro League",
-"pt": "Liga Saudita",
-"tr": "Suudi Pro Lig"
-},
-"competitionId": "saudi_pl",
-"home": "Al Kholood",
-"homeNames": {
-"ar": "الخلود",
-"de": "Al Kholood",
-"en": "Al Kholood",
-"es": "Al Kholood",
-"fr": "Al Kholood",
-"it": "Al Kholood",
-"pt": "Al Kholood",
-"tr": "Al Kholood"
-},
-"id": "football-20261127-al-kholood-al-khaleej",
-"kickoffUtc": "2026-11-27T12:15:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "al-kholood-al-khaleej-2026-11-27"
-},
-"es:football-20261127-al-qadsiah-al-fayha": {
-"lang": "es",
-"m": {
-"away": "Al-Fayha",
-"awayNames": {
-"ar": "الفيحاء",
-"de": "Al-Fayha",
-"en": "Al-Fayha",
-"es": "Al-Fayha",
-"fr": "Al-Fayha",
-"it": "Al-Fayha",
-"pt": "Al-Fayha",
-"tr": "Al-Fayha"
-},
-"broadcasts": {
-"AE": [
-"Thmanyah"
-],
-"AR": [
-"Somos FOX YouTube"
-],
-"AT": [
-"DAZN"
-],
-"AU": [
-"OneFootball PPV"
-],
-"BH": [
-"Thmanyah"
-],
-"BR": [
-"Canal GOAT",
-"OneFootball",
-"Xsports"
-],
-"CH": [
-"DAZN"
-],
-"CL": [
-"Somos FOX YouTube"
-],
-"CO": [
-"Somos FOX YouTube"
-],
-"DE": [
-"DAZN"
-],
-"DZ": [
-"Thmanyah"
-],
-"EG": [
-"Thmanyah"
-],
-"ES": [
-"M+ Liga de Campeones",
-"M+ Vamos",
-"M+ #Vamos Bar"
-],
-"FR": [
-"DAZN"
-],
-"IQ": [
-"Thmanyah"
-],
-"JO": [
-"Thmanyah"
-],
-"KW": [
-"Thmanyah"
-],
-"LY": [
-"Thmanyah"
-],
-"MA": [
-"Thmanyah"
-],
-"MX": [
-"FOX One",
-"FOX+"
-],
-"OM": [
-"Thmanyah"
-],
-"PE": [
-"Somos FOX YouTube"
-],
-"PY": [
-"Somos FOX YouTube"
-],
-"QA": [
-"Thmanyah"
-],
-"SA": [
-"Thmanyah"
-],
-"TN": [
-"Thmanyah"
-],
-"TR": [
-"HT Spor",
-"S Sport Plus"
-],
-"US": [
-"FOX Deportes",
-"Fox Sports online",
-"FOX One"
-],
-"UY": [
-"Somos FOX YouTube"
-]
-},
-"competition": {
-"ar": "دوري روشن السعودي",
-"de": "Saudi Pro League",
-"en": "Saudi Pro League",
-"es": "Liga Profesional Saudí",
-"fr": "Saudi Pro League",
-"it": "Saudi Pro League",
-"pt": "Liga Saudita",
-"tr": "Suudi Pro Lig"
-},
-"competitionId": "saudi_pl",
-"home": "Al Qadsiah",
-"homeNames": {
-"ar": "القادسية",
-"de": "Al Qadsiah",
-"en": "Al Qadsiah",
-"es": "Al Qadsiah",
-"fr": "Al Qadsiah",
-"it": "Al Qadsiah",
-"pt": "Al Qadsiah",
-"tr": "Al Qadsiah"
-},
-"id": "football-20261127-al-qadsiah-al-fayha",
-"kickoffUtc": "2026-11-27T14:20:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "al-qadsiah-al-fayha-2026-11-27"
-},
 "es:football-20261127-brest-paris-fc": {
 "lang": "es",
 "m": {
@@ -17025,6 +16734,13 @@
 "tr": "Braga"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 4"
+],
+"AR": [
+"DGO",
+"DSports 2"
+],
 "AT": [
 "Sportdigital Fussball 2",
 "Sportdigital+ App",
@@ -17033,12 +16749,23 @@
 "BE": [
 "DAZN (BE)"
 ],
+"BH": [
+"beIN Sports MAX 4"
+],
 "BR": [
 "ESPN Brasil YouTube",
 "Disney+ Premium"
 ],
 "CH": [
 "Sportdigital Fussball 2"
+],
+"CL": [
+"DGO",
+"DSports 2"
+],
+"CO": [
+"DGO",
+"DSports 2"
 ],
 "CZ": [
 "Kanal1 Xtra"
@@ -17047,8 +16774,14 @@
 "Sportdigital+",
 "Sportdigital FUSSBALL2"
 ],
+"DZ": [
+"beIN Sports MAX 4"
+],
 "EC": [
 "Arena Sport 2"
+],
+"EG": [
+"beIN Sports MAX 4"
 ],
 "ES": [
 "DAZN"
@@ -17056,15 +16789,46 @@
 "FR": [
 "beIN Sports 3 (FR)"
 ],
+"IQ": [
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MAX 4"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MAX 4"
+],
+"MA": [
+"beIN Sports MAX 4"
 ],
 "NO": [
 "VG TV"
 ],
+"OM": [
+"beIN Sports MAX 4"
+],
+"PE": [
+"DGO",
+"DSports 2"
+],
 "PT": [
 "Sport TV 1",
 "Fanatiz"
+],
+"QA": [
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MAX 4"
 ],
 "TR": [
 "beIN Sports 4"
@@ -17072,6 +16836,10 @@
 "US": [
 "beIN Sports 4",
 "beIN Sports CONNECT (US)"
+],
+"UY": [
+"DGO",
+"DSports 2"
 ]
 },
 "competition": {
@@ -17311,6 +17079,10 @@
 "BE": [
 "DAZN (BE)"
 ],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "BR": [
 "CazéTV YouTube",
 "CazeTV"
@@ -17386,6 +17158,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -26183,442 +25959,6 @@
 },
 "slug": "al-ittihad-neom-sc-2026-11-27"
 },
-"fr:football-20261127-al-kholood-al-khaleej": {
-"lang": "fr",
-"m": {
-"away": "Al-Khaleej",
-"awayNames": {
-"ar": "الخليج",
-"de": "Al-Khaleej",
-"en": "Al-Khaleej",
-"es": "Al-Khaleej",
-"fr": "Al-Khaleej",
-"it": "Al-Khaleej",
-"pt": "Al-Khaleej",
-"tr": "Al-Khaleej"
-},
-"broadcasts": {
-"AE": [
-"Thmanyah"
-],
-"AR": [
-"OneFootball"
-],
-"AT": [
-"OneFootball"
-],
-"AU": [
-"OneFootball"
-],
-"BH": [
-"Thmanyah"
-],
-"BR": [
-"Canal GOAT",
-"OneFootball"
-],
-"CH": [
-"OneFootball"
-],
-"CL": [
-"OneFootball"
-],
-"CO": [
-"OneFootball"
-],
-"DE": [
-"DAZN"
-],
-"DZ": [
-"Thmanyah"
-],
-"EC": [
-"OneFootball"
-],
-"EG": [
-"Thmanyah"
-],
-"ES": [
-"OneFootball"
-],
-"FR": [
-"DAZN"
-],
-"IQ": [
-"Thmanyah"
-],
-"JO": [
-"Thmanyah"
-],
-"JP": [
-"OneFootball"
-],
-"KW": [
-"Thmanyah"
-],
-"LY": [
-"Thmanyah"
-],
-"MA": [
-"Thmanyah"
-],
-"MX": [
-"OneFootball"
-],
-"OM": [
-"Thmanyah"
-],
-"PE": [
-"OneFootball"
-],
-"PT": [
-"OneFootball"
-],
-"PY": [
-"OneFootball"
-],
-"QA": [
-"Thmanyah"
-],
-"SA": [
-"Thmanyah"
-],
-"TN": [
-"Thmanyah"
-],
-"TR": [
-"HT Spor",
-"S Sport Plus"
-],
-"US": [
-"Fox Sports"
-],
-"UY": [
-"OneFootball"
-]
-},
-"competition": {
-"ar": "دوري روشن السعودي",
-"de": "Saudi Pro League",
-"en": "Saudi Pro League",
-"es": "Liga Profesional Saudí",
-"fr": "Saudi Pro League",
-"it": "Saudi Pro League",
-"pt": "Liga Saudita",
-"tr": "Suudi Pro Lig"
-},
-"competitionId": "saudi_pl",
-"home": "Al Kholood",
-"homeNames": {
-"ar": "الخلود",
-"de": "Al Kholood",
-"en": "Al Kholood",
-"es": "Al Kholood",
-"fr": "Al Kholood",
-"it": "Al Kholood",
-"pt": "Al Kholood",
-"tr": "Al Kholood"
-},
-"id": "football-20261127-al-kholood-al-khaleej",
-"kickoffUtc": "2026-11-27T12:15:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "al-kholood-al-khaleej-2026-11-27"
-},
-"fr:football-20261127-al-qadsiah-al-fayha": {
-"lang": "fr",
-"m": {
-"away": "Al-Fayha",
-"awayNames": {
-"ar": "الفيحاء",
-"de": "Al-Fayha",
-"en": "Al-Fayha",
-"es": "Al-Fayha",
-"fr": "Al-Fayha",
-"it": "Al-Fayha",
-"pt": "Al-Fayha",
-"tr": "Al-Fayha"
-},
-"broadcasts": {
-"AE": [
-"Thmanyah"
-],
-"AR": [
-"Somos FOX YouTube"
-],
-"AT": [
-"DAZN"
-],
-"AU": [
-"OneFootball PPV"
-],
-"BH": [
-"Thmanyah"
-],
-"BR": [
-"Canal GOAT",
-"OneFootball",
-"Xsports"
-],
-"CH": [
-"DAZN"
-],
-"CL": [
-"Somos FOX YouTube"
-],
-"CO": [
-"Somos FOX YouTube"
-],
-"DE": [
-"DAZN"
-],
-"DZ": [
-"Thmanyah"
-],
-"EG": [
-"Thmanyah"
-],
-"ES": [
-"M+ Liga de Campeones",
-"M+ Vamos",
-"M+ #Vamos Bar"
-],
-"FR": [
-"DAZN"
-],
-"IQ": [
-"Thmanyah"
-],
-"JO": [
-"Thmanyah"
-],
-"KW": [
-"Thmanyah"
-],
-"LY": [
-"Thmanyah"
-],
-"MA": [
-"Thmanyah"
-],
-"MX": [
-"FOX One",
-"FOX+"
-],
-"OM": [
-"Thmanyah"
-],
-"PE": [
-"Somos FOX YouTube"
-],
-"PY": [
-"Somos FOX YouTube"
-],
-"QA": [
-"Thmanyah"
-],
-"SA": [
-"Thmanyah"
-],
-"TN": [
-"Thmanyah"
-],
-"TR": [
-"HT Spor",
-"S Sport Plus"
-],
-"US": [
-"FOX Deportes",
-"Fox Sports online",
-"FOX One"
-],
-"UY": [
-"Somos FOX YouTube"
-]
-},
-"competition": {
-"ar": "دوري روشن السعودي",
-"de": "Saudi Pro League",
-"en": "Saudi Pro League",
-"es": "Liga Profesional Saudí",
-"fr": "Saudi Pro League",
-"it": "Saudi Pro League",
-"pt": "Liga Saudita",
-"tr": "Suudi Pro Lig"
-},
-"competitionId": "saudi_pl",
-"home": "Al Qadsiah",
-"homeNames": {
-"ar": "القادسية",
-"de": "Al Qadsiah",
-"en": "Al Qadsiah",
-"es": "Al Qadsiah",
-"fr": "Al Qadsiah",
-"it": "Al Qadsiah",
-"pt": "Al Qadsiah",
-"tr": "Al Qadsiah"
-},
-"id": "football-20261127-al-qadsiah-al-fayha",
-"kickoffUtc": "2026-11-27T14:20:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "al-qadsiah-al-fayha-2026-11-27"
-},
-"fr:football-20261127-alanyaspor-konyaspor": {
-"lang": "fr",
-"m": {
-"away": "Konyaspor",
-"awayNames": {
-"ar": "قونيا سبور",
-"de": "Konyaspor",
-"en": "Konyaspor",
-"es": "Konyaspor",
-"fr": "Konyaspor",
-"it": "Konyaspor",
-"pt": "Konyaspor",
-"tr": "Konyaspor"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"BH": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"BR": [
-"Disney+ Premium"
-],
-"DE": [
-"Digiturk Euro"
-],
-"DZ": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"EG": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"FR": [
-"beIN Sports MAX 4 (FR)"
-],
-"GH": [
-"ESPN Africa"
-],
-"IQ": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"JO": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"KW": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"LY": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"MA": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"NG": [
-"ESPN Africa"
-],
-"NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"PT": [
-"Fanatiz"
-],
-"QA": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"SA": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"TN": [
-"beIN Sports MENA 2",
-"TOD TV",
-"beIN Sports MAX 4"
-],
-"TR": [
-"beIN Sports 2"
-],
-"US": [
-"beIN Sports 5",
-"beIN Sports CONNECT (US)"
-],
-"ZA": [
-"ESPN Africa"
-]
-},
-"competition": {
-"ar": "الدوري التركي الممتاز",
-"de": "Süper Lig",
-"en": "Süper Lig",
-"es": "Superliga de Turquía",
-"fr": "Süper Lig",
-"it": "Süper Lig",
-"pt": "Liga Turca",
-"tr": "Trendyol Süper Lig"
-},
-"competitionId": "superlig",
-"home": "Alanyaspor",
-"homeNames": {
-"ar": "ألانياسبور",
-"de": "Alanyaspor",
-"en": "Alanyaspor",
-"es": "Alanyaspor",
-"fr": "Alanyaspor",
-"it": "Alanyaspor",
-"pt": "Alanyaspor",
-"tr": "Alanyaspor"
-},
-"id": "football-20261127-alanyaspor-konyaspor",
-"kickoffUtc": "2026-11-27T17:00:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "alanyaspor-konyaspor-2026-11-27"
-},
 "fr:football-20261127-brest-paris-fc": {
 "lang": "fr",
 "m": {
@@ -27419,65 +26759,6 @@
 "tier": "global"
 },
 "slug": "nottingham-forest-chelsea-2026-11-27"
-},
-"fr:football-20261127-rizespor-kasimpasa": {
-"lang": "fr",
-"m": {
-"away": "Kasimpasa",
-"awayNames": {
-"ar": "قاسم باشا",
-"de": "Kasımpaşa",
-"en": "Kasımpaşa",
-"es": "Kasımpaşa",
-"fr": "Kasımpaşa",
-"it": "Kasımpaşa",
-"pt": "Kasımpaşa",
-"tr": "Kasımpaşa"
-},
-"broadcasts": {
-"DE": [
-"Digiturk Euro"
-],
-"FR": [
-"beIN Sports",
-"beIN Sports Connect"
-],
-"TR": [
-"beIN Sports 1"
-]
-},
-"competition": {
-"ar": "الدوري التركي الممتاز",
-"de": "Süper Lig",
-"en": "Süper Lig",
-"es": "Superliga de Turquía",
-"fr": "Süper Lig",
-"it": "Süper Lig",
-"pt": "Liga Turca",
-"tr": "Trendyol Süper Lig"
-},
-"competitionId": "superlig",
-"home": "Rizespor",
-"homeNames": {
-"ar": "ريزة سبور",
-"de": "Çaykur Rizespor",
-"en": "Çaykur Rizespor",
-"es": "Çaykur Rizespor",
-"fr": "Çaykur Rizespor",
-"it": "Çaykur Rizespor",
-"pt": "Çaykur Rizespor",
-"tr": "Çaykur Rizespor"
-},
-"id": "football-20261127-rizespor-kasimpasa",
-"kickoffUtc": "2026-11-27T17:00:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "caykur-rizespor-kasimpasa-2026-11-27"
 },
 "fr:football-20261127-southampton-middlesbrough": {
 "lang": "fr",
@@ -34035,11 +33316,17 @@
 "tr": "Galatasaray"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 1"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AU": [
 "beIN Sports 1"
+],
+"BH": [
+"beIN Sports MENA 1"
 ],
 "BR": [
 "ESPN 4",
@@ -34061,11 +33348,29 @@
 "DE": [
 "Digiturk Euro"
 ],
+"DZ": [
+"beIN Sports MENA 1"
+],
+"EG": [
+"beIN Sports MENA 1"
+],
 "FR": [
 "beIN Sports 2 (FR)"
 ],
 "GH": [
 "ESPN Africa"
+],
+"IQ": [
+"beIN Sports MENA 1"
+],
+"JO": [
+"beIN Sports MENA 1"
+],
+"KW": [
+"beIN Sports MENA 1"
+],
+"LY": [
+"beIN Sports MENA 1"
 ],
 "MA": [
 "beIN Sports 2 France"
@@ -34080,6 +33385,9 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 1"
+],
 "PE": [
 "Disney+ Premium"
 ],
@@ -34089,6 +33397,15 @@
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 1"
+],
+"SA": [
+"beIN Sports MENA 1"
+],
+"TN": [
+"beIN Sports MENA 1"
 ],
 "TR": [
 "beIN Sports 1"
@@ -34367,6 +33684,13 @@
 "tr": "Braga"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 4"
+],
+"AR": [
+"DGO",
+"DSports 2"
+],
 "AT": [
 "Sportdigital Fussball 2",
 "Sportdigital+ App",
@@ -34375,12 +33699,23 @@
 "BE": [
 "DAZN (BE)"
 ],
+"BH": [
+"beIN Sports MAX 4"
+],
 "BR": [
 "ESPN Brasil YouTube",
 "Disney+ Premium"
 ],
 "CH": [
 "Sportdigital Fussball 2"
+],
+"CL": [
+"DGO",
+"DSports 2"
+],
+"CO": [
+"DGO",
+"DSports 2"
 ],
 "CZ": [
 "Kanal1 Xtra"
@@ -34389,8 +33724,14 @@
 "Sportdigital+",
 "Sportdigital FUSSBALL2"
 ],
+"DZ": [
+"beIN Sports MAX 4"
+],
 "EC": [
 "Arena Sport 2"
+],
+"EG": [
+"beIN Sports MAX 4"
 ],
 "ES": [
 "DAZN"
@@ -34398,15 +33739,46 @@
 "FR": [
 "beIN Sports 3 (FR)"
 ],
+"IQ": [
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MAX 4"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MAX 4"
+],
+"MA": [
+"beIN Sports MAX 4"
 ],
 "NO": [
 "VG TV"
 ],
+"OM": [
+"beIN Sports MAX 4"
+],
+"PE": [
+"DGO",
+"DSports 2"
+],
 "PT": [
 "Sport TV 1",
 "Fanatiz"
+],
+"QA": [
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MAX 4"
 ],
 "TR": [
 "beIN Sports 4"
@@ -34414,6 +33786,10 @@
 "US": [
 "beIN Sports 4",
 "beIN Sports CONNECT (US)"
+],
+"UY": [
+"DGO",
+"DSports 2"
 ]
 },
 "competition": {
@@ -34479,6 +33855,10 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "BR": [
 "CazéTV YouTube",
@@ -34555,6 +33935,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -34678,12 +34062,20 @@
 "tr": "Trabzonspor"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
 "AR": [
 "FOX Sports 2",
 "Disney+ Premium"
 ],
 "AU": [
 "beIN Sports 2"
+],
+"BH": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
 ],
 "BR": [
 "ESPN 4",
@@ -34704,11 +34096,39 @@
 "DE": [
 "Digiturk Euro"
 ],
+"DZ": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
+"EG": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
 "FR": [
 "beIN Sports 3 (FR)"
 ],
 "GH": [
 "ESPN Africa"
+],
+"IQ": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
+"KW": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
+"MA": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
 ],
 "MX": [
 "Disney+ Premium"
@@ -34718,6 +34138,10 @@
 ],
 "NZ": [
 "beIN Sports Connect New Zealand"
+],
+"OM": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
 ],
 "PE": [
 "ESPN 5",
@@ -34730,6 +34154,18 @@
 "PY": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MENA 2",
+"beIN Sports MAX 4"
 ],
 "TR": [
 "beIN Sports 2"
