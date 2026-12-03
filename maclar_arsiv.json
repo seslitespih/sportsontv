@@ -7979,216 +7979,6 @@
 },
 "slug": "espanyol-getafe-2026-11-30"
 },
-"es:football-20261130-lecce-atalanta": {
-"lang": "es",
-"m": {
-"away": "Atalanta",
-"awayNames": {
-"ar": "Atalanta",
-"de": "Atalanta",
-"en": "Atalanta",
-"es": "Atalanta",
-"fr": "Atalanta",
-"it": "Atalanta",
-"pt": "Atalanta",
-"tr": "Atalanta"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports"
-],
-"AR": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"AT": [
-"DAZN"
-],
-"AU": [
-"beIN Sports 3",
-"beIN CONNECT"
-],
-"BE": [
-"DAZN (BE)"
-],
-"BR": [
-"ESPN Brasil YouTube",
-"Disney+ Premium"
-],
-"CA": [
-"DAZN Canada"
-],
-"CH": [
-"DAZN"
-],
-"CI": [
-"Canal+"
-],
-"CL": [
-"ESPN",
-"Disney+ Premium"
-],
-"CO": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"CZ": [
-"Sport 1"
-],
-"DE": [
-"DAZN Deutschland"
-],
-"DZ": [
-"beIN Sports"
-],
-"EC": [
-"Sport 1"
-],
-"EG": [
-"beIN Sports"
-],
-"ES": [
-"DAZN"
-],
-"FR": [
-"DAZN.com (FR)",
-"DAZN 1 (FR)"
-],
-"GB": [
-"DAZN UK"
-],
-"GH": [
-"Supersport Grandstand ROA",
-"SuperSport Football"
-],
-"GT": [
-"ESPN",
-"Disney+"
-],
-"HR": [
-"Arena sport 2",
-"MAX To Go"
-],
-"IQ": [
-"beIN Sports"
-],
-"IT": [
-"DAZN Italia"
-],
-"JO": [
-"beIN Sports"
-],
-"JP": [
-"DAZN"
-],
-"KR": [
-"SPOTV NOW"
-],
-"LY": [
-"beIN Sports"
-],
-"MA": [
-"STARZPLAY"
-],
-"ML": [
-"Canal+"
-],
-"MX": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"NG": [
-"SuperSport Football",
-"Supersport Grandstand ROA"
-],
-"NL": [
-"Ziggo Sport",
-"Ziggo Sport Kanaal 14"
-],
-"NO": [
-"VG TV"
-],
-"NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports"
-],
-"PE": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"PT": [
-"Sport TV 2"
-],
-"PY": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"QA": [
-"beIN Sports"
-],
-"SA": [
-"beIN Sports"
-],
-"SN": [
-"Canal+"
-],
-"TN": [
-"beIN Sports"
-],
-"TR": [
-"S Sport",
-"S Sport 2",
-"S Sport Plus"
-],
-"US": [
-"Paramount+ (US)",
-"Universo",
-"TeleXitos",
-"Peacock (Español)"
-],
-"UY": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"ZA": [
-"SuperSport Football",
-"Supersport Grandstand"
-]
-},
-"competition": {
-"ar": "الدوري الإيطالي",
-"de": "Serie A",
-"en": "Serie A",
-"es": "Serie A",
-"fr": "Serie A",
-"it": "Serie A",
-"pt": "Serie A",
-"tr": "İtalya Serie A"
-},
-"competitionId": "seriea",
-"home": "Lecce",
-"homeNames": {
-"ar": "ليتشي",
-"de": "Lecce",
-"en": "Lecce",
-"es": "Lecce",
-"fr": "Lecce",
-"it": "Lecce",
-"pt": "Lecce",
-"tr": "Lecce"
-},
-"id": "football-20261130-lecce-atalanta",
-"kickoffUtc": "2026-11-30T17:30:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "lecce-atalanta-2026-11-30"
-},
 "es:football-20261130-mushuc-runa-tecnico-universitario": {
 "lang": "es",
 "m": {
@@ -14765,6 +14555,9 @@
 "tr": "Al Diriyah"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "Somos FOX YouTube"
 ],
@@ -14776,6 +14569,9 @@
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -14801,6 +14597,12 @@
 "Sportdigital+",
 "OneFootball Deutschland"
 ],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
 "ES": [
 "M+ Liga de Campeones",
 "M+ Vamos 3"
@@ -14812,12 +14614,30 @@
 "GH": [
 "ESPN Africa"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "MX": [
 "FOX",
 "FOX One"
 ],
 "NG": [
 "ESPN Africa"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "Somos FOX YouTube"
@@ -14828,9 +14648,15 @@
 "PY": [
 "Somos FOX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -15182,9 +15008,21 @@
 "tr": "Sevilla"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
+"BH": [
+"MBC Shahid"
+],
 "BR": [
 "ESPN 4",
 "Disney+ Premium"
+],
+"DZ": [
+"MBC Shahid"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV Bar",
@@ -15197,6 +15035,33 @@
 "MAX To Go",
 "Arena Sport 3 Croatia",
 "MAXtv To Go"
+],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -15250,12 +15115,51 @@
 "tr": "Málaga"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
+"BH": [
+"MBC Shahid"
+],
 "BR": [
 "Disney+ Premium"
+],
+"DZ": [
+"MBC Shahid"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M4",
 "M+ LALIGA 3"
+],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -15471,6 +15375,9 @@
 "tr": "Sassuolo"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "DSports",
 "DGO",
@@ -15486,6 +15393,9 @@
 "BE": [
 "DAZN 1 (BE)",
 "DAZN (BE)"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "SportyNet YouTube"
@@ -15516,8 +15426,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Sport 2"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "DAZN",
@@ -15536,14 +15452,29 @@
 "MAX To Go",
 "Arena sport 2"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "Italia 1"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
 ],
 "MX": [
 "FOX",
@@ -15556,6 +15487,9 @@
 "NO": [
 "VG TV"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "DAZN",
 "DSports",
@@ -15564,6 +15498,15 @@
 ],
 "PT": [
 "Sport TV 1"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "TR": [
 "TRT Spor"
@@ -15937,8 +15880,20 @@
 "tr": "Getafe"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
+"BH": [
+"MBC Shahid"
+],
 "BR": [
 "Disney+ Premium"
+],
+"DZ": [
+"MBC Shahid"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M2",
@@ -15947,6 +15902,33 @@
 "HR": [
 "Arena Sport 4",
 "MAX To Go"
+],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -16000,9 +15982,21 @@
 "tr": "Valencia"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
+"BH": [
+"MBC Shahid"
+],
 "BR": [
 "ESPN 4",
 "Disney+ Premium"
+],
+"DZ": [
+"MBC Shahid"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV Bar",
@@ -16012,11 +16006,38 @@
 "Arena Sport 4",
 "MAXtv To Go"
 ],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
 ],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
 "MX": [
 "SKY Sports"
+],
+"OM": [
+"MBC Shahid"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Unlimited",
@@ -16070,12 +16091,51 @@
 "tr": "Burgos CF"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
+"BH": [
+"MBC Shahid"
+],
 "BR": [
 "Disney+ Premium"
+],
+"DZ": [
+"MBC Shahid"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M5",
 "M+ LALIGA 4"
+],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Unlimited",
@@ -16238,14 +16298,53 @@
 "tr": "Osasuna"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
+"BH": [
+"MBC Shahid"
+],
 "BR": [
 "Disney+ Premium"
+],
+"DZ": [
+"MBC Shahid"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "RTVE Play",
 "LaLiga TV M3",
 "M+ Liga de Campeones 2",
 "M+ LALIGA 2"
+],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Unlimited",
@@ -16318,6 +16417,10 @@
 "BE": [
 "Play Sports 1",
 "Play Sports"
+],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "BR": [
 "ESPN",
@@ -16406,6 +16509,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -24660,385 +24767,6 @@
 },
 "slug": "espanyol-getafe-2026-11-30"
 },
-"fr:football-20261130-goztepe-trabzonspor": {
-"lang": "fr",
-"m": {
-"away": "Trabzonspor",
-"awayNames": {
-"ar": "طرابزون",
-"de": "Trabzonspor",
-"en": "Trabzonspor",
-"es": "Trabzonspor",
-"fr": "Trabzonspor",
-"it": "Trabzonspor",
-"pt": "Trabzonspor",
-"tr": "Trabzonspor"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"AR": [
-"FOX Sports 2",
-"Disney+ Premium"
-],
-"AU": [
-"beIN Sports 2"
-],
-"BH": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"BR": [
-"ESPN 4",
-"Disney+ Premium"
-],
-"CA": [
-"beIN Sport Canada",
-"beIN Sport Canada Espanol"
-],
-"CL": [
-"ESPN 5",
-"Disney+ Premium"
-],
-"CO": [
-"ESPN 5",
-"Disney+ Premium"
-],
-"DE": [
-"Digiturk Euro"
-],
-"DZ": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"EG": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"FR": [
-"beIN Sports 3 (FR)"
-],
-"GH": [
-"ESPN Africa"
-],
-"IQ": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"JO": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"KW": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"LY": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"MA": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"MX": [
-"Disney+ Premium"
-],
-"NG": [
-"ESPN Africa"
-],
-"NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"PE": [
-"ESPN 5",
-"Disney+ Premium"
-],
-"PT": [
-"Sport TV 1",
-"Fanatiz"
-],
-"PY": [
-"ESPN 5",
-"Disney+ Premium"
-],
-"QA": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"SA": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"TN": [
-"beIN Sports MENA 2",
-"beIN Sports MAX 4"
-],
-"TR": [
-"beIN Sports 2"
-],
-"US": [
-"beIN Sports 4",
-"beIN Sports (US)",
-"beIN Sports en Español (US)",
-"beIN Sports CONNECT (US)"
-],
-"UY": [
-"ESPN 5",
-"Disney+ Premium"
-],
-"ZA": [
-"ESPN Africa"
-]
-},
-"competition": {
-"ar": "الدوري التركي الممتاز",
-"de": "Süper Lig",
-"en": "Süper Lig",
-"es": "Superliga de Turquía",
-"fr": "Süper Lig",
-"it": "Süper Lig",
-"pt": "Liga Turca",
-"tr": "Trendyol Süper Lig"
-},
-"competitionId": "superlig",
-"home": "Goztepe",
-"homeNames": {
-"ar": "Göztepe",
-"de": "Göztepe",
-"en": "Göztepe",
-"es": "Göztepe",
-"fr": "Göztepe",
-"it": "Göztepe",
-"pt": "Göztepe",
-"tr": "Göztepe"
-},
-"id": "football-20261130-goztepe-trabzonspor",
-"kickoffUtc": "2026-11-30T16:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "goztepe-trabzonspor-2026-11-30"
-},
-"fr:football-20261130-lecce-atalanta": {
-"lang": "fr",
-"m": {
-"away": "Atalanta",
-"awayNames": {
-"ar": "Atalanta",
-"de": "Atalanta",
-"en": "Atalanta",
-"es": "Atalanta",
-"fr": "Atalanta",
-"it": "Atalanta",
-"pt": "Atalanta",
-"tr": "Atalanta"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports"
-],
-"AR": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"AT": [
-"DAZN"
-],
-"AU": [
-"beIN Sports 3",
-"beIN CONNECT"
-],
-"BE": [
-"DAZN (BE)"
-],
-"BR": [
-"ESPN Brasil YouTube",
-"Disney+ Premium"
-],
-"CA": [
-"DAZN Canada"
-],
-"CH": [
-"DAZN"
-],
-"CI": [
-"Canal+"
-],
-"CL": [
-"ESPN",
-"Disney+ Premium"
-],
-"CO": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"CZ": [
-"Sport 1"
-],
-"DE": [
-"DAZN Deutschland"
-],
-"DZ": [
-"beIN Sports"
-],
-"EC": [
-"Sport 1"
-],
-"EG": [
-"beIN Sports"
-],
-"ES": [
-"DAZN"
-],
-"FR": [
-"DAZN.com (FR)",
-"DAZN 1 (FR)"
-],
-"GB": [
-"DAZN UK"
-],
-"GH": [
-"Supersport Grandstand ROA",
-"SuperSport Football"
-],
-"GT": [
-"ESPN",
-"Disney+"
-],
-"HR": [
-"Arena sport 2",
-"MAX To Go"
-],
-"IQ": [
-"beIN Sports"
-],
-"IT": [
-"DAZN Italia"
-],
-"JO": [
-"beIN Sports"
-],
-"JP": [
-"DAZN"
-],
-"KR": [
-"SPOTV NOW"
-],
-"LY": [
-"beIN Sports"
-],
-"MA": [
-"STARZPLAY"
-],
-"ML": [
-"Canal+"
-],
-"MX": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"NG": [
-"SuperSport Football",
-"Supersport Grandstand ROA"
-],
-"NL": [
-"Ziggo Sport",
-"Ziggo Sport Kanaal 14"
-],
-"NO": [
-"VG TV"
-],
-"NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports"
-],
-"PE": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"PT": [
-"Sport TV 2"
-],
-"PY": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"QA": [
-"beIN Sports"
-],
-"SA": [
-"beIN Sports"
-],
-"SN": [
-"Canal+"
-],
-"TN": [
-"beIN Sports"
-],
-"TR": [
-"S Sport",
-"S Sport 2",
-"S Sport Plus"
-],
-"US": [
-"Paramount+ (US)",
-"Universo",
-"TeleXitos",
-"Peacock (Español)"
-],
-"UY": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"ZA": [
-"SuperSport Football",
-"Supersport Grandstand"
-]
-},
-"competition": {
-"ar": "الدوري الإيطالي",
-"de": "Serie A",
-"en": "Serie A",
-"es": "Serie A",
-"fr": "Serie A",
-"it": "Serie A",
-"pt": "Serie A",
-"tr": "İtalya Serie A"
-},
-"competitionId": "seriea",
-"home": "Lecce",
-"homeNames": {
-"ar": "ليتشي",
-"de": "Lecce",
-"en": "Lecce",
-"es": "Lecce",
-"fr": "Lecce",
-"it": "Lecce",
-"pt": "Lecce",
-"tr": "Lecce"
-},
-"id": "football-20261130-lecce-atalanta",
-"kickoffUtc": "2026-11-30T17:30:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "lecce-atalanta-2026-11-30"
-},
 "fr:football-20261201-bayern-munich-hertha-bsc": {
 "lang": "fr",
 "m": {
@@ -29360,6 +29088,9 @@
 "tr": "Al Diriyah"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "Somos FOX YouTube"
 ],
@@ -29371,6 +29102,9 @@
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -29396,6 +29130,12 @@
 "Sportdigital+",
 "OneFootball Deutschland"
 ],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
 "ES": [
 "M+ Liga de Campeones",
 "M+ Vamos 3"
@@ -29407,12 +29147,30 @@
 "GH": [
 "ESPN Africa"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "MX": [
 "FOX",
 "FOX One"
 ],
 "NG": [
 "ESPN Africa"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "Somos FOX YouTube"
@@ -29423,9 +29181,15 @@
 "PY": [
 "Somos FOX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -29491,8 +29255,14 @@
 "tr": "Al-Ettifaq"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AT": [
 "DAZN"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT"
@@ -29503,12 +29273,42 @@
 "DE": [
 "DAZN"
 ],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
 "FR": [
 "DAZN"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"OM": [
+"Thmanyah"
+],
+"QA": [
+"Thmanyah"
 ],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -29550,6 +29350,113 @@
 },
 "slug": "al-shabab-al-ettifaq-2026-12-03"
 },
+"fr:football-20261203-al-taawoun-abha": {
+"lang": "fr",
+"m": {
+"away": "Abha",
+"awayNames": {
+"ar": "أبها",
+"de": "Abha",
+"en": "Abha",
+"es": "Abha",
+"fr": "Abha",
+"it": "Abha",
+"pt": "Abha",
+"tr": "Abha"
+},
+"broadcasts": {
+"AE": [
+"Thmanyah"
+],
+"AT": [
+"DAZN"
+],
+"BH": [
+"Thmanyah"
+],
+"CH": [
+"DAZN"
+],
+"DE": [
+"DAZN"
+],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
+"FR": [
+"DAZN"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"OM": [
+"Thmanyah"
+],
+"QA": [
+"Thmanyah"
+],
+"SA": [
+"Thmanyah"
+],
+"TN": [
+"Thmanyah"
+],
+"TR": [
+"HT Spor",
+"S Sport Plus"
+],
+"US": [
+"Fox Sports"
+]
+},
+"competition": {
+"ar": "دوري روشن السعودي",
+"de": "Saudi Pro League",
+"en": "Saudi Pro League",
+"es": "Liga Profesional Saudí",
+"fr": "Saudi Pro League",
+"it": "Saudi Pro League",
+"pt": "Liga Saudita",
+"tr": "Suudi Pro Lig"
+},
+"competitionId": "saudi_pl",
+"home": "Al Taawoun",
+"homeNames": {
+"ar": "التعاون",
+"de": "Al-Taawoun",
+"en": "Al-Taawoun",
+"es": "Al-Taawoun",
+"fr": "Al-Taawoun",
+"it": "Al-Taawoun",
+"pt": "Al-Taawoun",
+"tr": "Al-Taawoun"
+},
+"id": "football-20261203-al-taawoun-abha",
+"kickoffUtc": "2026-12-03T14:45:00Z",
+"sources": [
+"kooora",
+"goal.com"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "al-taawoun-abha-2026-12-03"
+},
 "fr:football-20261203-juventus-sassuolo": {
 "lang": "fr",
 "m": {
@@ -29565,6 +29472,9 @@
 "tr": "Sassuolo"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "DSports",
 "DGO",
@@ -29580,6 +29490,9 @@
 "BE": [
 "DAZN 1 (BE)",
 "DAZN (BE)"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "SportyNet YouTube"
@@ -29610,8 +29523,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Sport 2"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "DAZN",
@@ -29630,14 +29549,29 @@
 "MAX To Go",
 "Arena sport 2"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "Italia 1"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
 ],
 "MX": [
 "FOX",
@@ -29650,6 +29584,9 @@
 "NO": [
 "VG TV"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "DAZN",
 "DSports",
@@ -29658,6 +29595,15 @@
 ],
 "PT": [
 "Sport TV 1"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "TR": [
 "TRT Spor"
@@ -30116,6 +30062,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -30203,6 +30153,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"

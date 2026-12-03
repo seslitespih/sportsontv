@@ -528,16 +528,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://sportstvtoday.com/ar/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sportstvtoday.com/about/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/fr/match/goztepe-trabzonspor-2026-11-30/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/lecce-atalanta-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/lecce-atalanta-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/lecce-atalanta-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/lecce-atalanta-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/lecce-atalanta-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/lecce-atalanta-2026-11-30/"/>
-  </url>
   <url><loc>https://sportstvtoday.com/fr/match/besiktas-galatasaray-2026-11-30/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/catanzaro-avellino-2026-11-30/</loc>
@@ -1021,6 +1011,8 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/la-clippers-minnesota-timberwolves-2026-12-03/"/>
   </url>
   <url><loc>https://sportstvtoday.com/fr/match/al-shabab-al-ettifaq-2026-12-03/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/al-taawoun-abha-2026-12-03/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/al-hilal-al-diriyah-2026-12-03/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/al-hilal-al-diriyah-2026-12-03/"/>
