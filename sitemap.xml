@@ -528,46 +528,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://sportstvtoday.com/ar/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sportstvtoday.com/about/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/fr/match/besiktas-galatasaray-2026-11-30/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/catanzaro-avellino-2026-11-30/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/real-oviedo-celta-fortuna-2026-11-30/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/cagliari-ac-milan-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/cagliari-ac-milan-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/cagliari-ac-milan-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/cagliari-ac-milan-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/cagliari-ac-milan-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/cagliari-ac-milan-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/espanyol-getafe-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/espanyol-getafe-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/espanyol-getafe-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/espanyol-getafe-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/espanyol-getafe-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/espanyol-getafe-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/benfica-famalicao-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/benfica-famalicao-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/benfica-lisbonne-famalicao-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/casa-pia-ac-braga-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/casa-pia-ac-braga-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/casa-pia-ac-sc-braga-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/benfica-lisbonne-famalicao-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/benfica-famalicao-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/benfica-lisbonne-famalicao-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/casa-pia-ac-sc-braga-2026-11-30/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/casa-pia-ac-braga-2026-11-30/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/casa-pia-ac-sc-braga-2026-11-30/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/mushuc-runa-tecnico-universitario-2026-11-30/</loc>
-  </url>
   <url><loc>https://sportstvtoday.com/es/partido/charlotte-hornets-washington-wizards-2026-12-01/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/charlotte-hornets-washington-wizards-2026-12-01/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/charlotte-hornets-washington-wizards-2026-12-01/"/>
@@ -1067,6 +1027,100 @@
   <url><loc>https://sportstvtoday.com/fr/match/chicago-bulls-cleveland-cavaliers-2026-12-04/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/chicago-bulls-cleveland-cavaliers-2026-12-04/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/chicago-bulls-cleveland-cavaliers-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/portland-trail-blazers-utah-jazz-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/portland-trail-blazers-utah-jazz-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/portland-trail-blazers-utah-jazz-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/portland-trail-blazers-utah-jazz-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/portland-trail-blazers-utah-jazz-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/portland-trail-blazers-utah-jazz-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/al-khaleej-al-ittihad-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/al-ahli-al-faisaly-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/al-ahli-al-faisaly-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/al-ahli-al-faisaly-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/al-ahli-al-faisaly-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/al-ahli-al-faisaly-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/al-ahli-al-faisaly-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/galatasaray-caykur-rizespor-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/al-nassr-fc-al-qadsiah-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/al-nassr-fc-al-qadsiah-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/al-nassr-fc-al-qadsiah-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/al-nassr-fc-al-qadsiah-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/al-nassr-fc-al-qadsiah-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/al-nassr-fc-al-qadsiah-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/annecy-fc-laval-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/boulogne-pau-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/clermont-foot-metz-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/dijon-sochaux-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/grenoble-guingamp-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/montpellier-fc-nantes-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/bayern-munich-paderborn-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/bayern-munich-paderborn-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/bayern-munich-paderborn-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/bayern-munich-paderborn-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/bayern-munich-paderborn-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/bayern-munich-paderborn-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/pisa-sampdoria-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/bologna-as-roma-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/bologna-as-roma-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/bologne-as-rome-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/bologne-as-rome-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/bologna-as-roma-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/bologne-as-rome-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/toulouse-psg-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/toulouse-psg-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/toulouse-fc-paris-saint-germain-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/toulouse-fc-paris-saint-germain-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/toulouse-psg-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/toulouse-fc-paris-saint-germain-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/deportivo-alaves-espanyol-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/deportivo-alaves-espanyol-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/deportivo-alaves-espanyol-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/deportivo-alaves-espanyol-2026-12-04/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/deportivo-alaves-espanyol-2026-12-04/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/deportivo-alaves-espanyol-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/sporting-de-portugal-maritimo-2026-12-04/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/atlanta-hawks-philadelphia-76ers-2026-12-05/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/atlanta-hawks-philadelphia-76ers-2026-12-05/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/atlanta-hawks-philadelphia-76ers-2026-12-05/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/atlanta-hawks-philadelphia-76ers-2026-12-05/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/atlanta-hawks-philadelphia-76ers-2026-12-05/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/atlanta-hawks-philadelphia-76ers-2026-12-05/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/universitario-de-deportes-sport-huancayo-2026-12-05/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/dallas-mavericks-san-antonio-spurs-2026-12-05/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/dallas-mavericks-san-antonio-spurs-2026-12-05/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/dallas-mavericks-san-antonio-spurs-2026-12-05/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/dallas-mavericks-san-antonio-spurs-2026-12-05/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/dallas-mavericks-san-antonio-spurs-2026-12-05/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/dallas-mavericks-san-antonio-spurs-2026-12-05/"/>
   </url>
   <url><loc>https://sportstvtoday.com/es/laliga/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/laliga/"/>
