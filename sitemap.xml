@@ -528,12 +528,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://sportstvtoday.com/ar/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sportstvtoday.com/about/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/es/partido/kashiwa-reysol-cong-an-ha-noi-2026-12-01/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/pohang-steelers-shanghai-port-2026-12-01/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/vissel-kobe-newcastle-jets-2026-12-01/</loc>
-  </url>
   <url><loc>https://sportstvtoday.com/es/partido/beijing-guoan-ratchaburi-fc-2026-12-01/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/buriram-united-kyoto-sanga-fc-2026-12-01/</loc>
@@ -979,6 +973,8 @@
   <url><loc>https://sportstvtoday.com/fr/match/portland-trail-blazers-utah-jazz-2026-12-04/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/portland-trail-blazers-utah-jazz-2026-12-04/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/portland-trail-blazers-utah-jazz-2026-12-04/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/neom-sc-al-kholood-2026-12-04/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/fr/match/al-khaleej-al-ittihad-2026-12-04/</loc>
   </url>

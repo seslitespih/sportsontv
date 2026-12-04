@@ -7919,108 +7919,6 @@
 },
 "slug": "johor-darul-ta-zim-daejeon-hana-citizen-2026-12-01"
 },
-"es:football-20261201-kashiwa-reysol-cong-an-ha-noi": {
-"lang": "es",
-"m": {
-"away": "Cong An Ha Noi",
-"awayNames": {
-"ar": "Công An Hà Nội",
-"de": "Công An Hà Nội",
-"en": "Công An Hà Nội",
-"es": "Công An Hà Nội",
-"fr": "Công An Hà Nội",
-"it": "Công An Hà Nội",
-"pt": "Công An Hà Nội",
-"tr": "Công An Hà Nội"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MENA 3"
-],
-"AU": [
-"Paramount+"
-],
-"BH": [
-"beIN Sports MENA 3"
-],
-"BR": [
-"Disney+ Premium"
-],
-"DZ": [
-"beIN Sports MENA 3"
-],
-"EG": [
-"beIN Sports MENA 3"
-],
-"ES": [
-"The AFC Hub YouTube"
-],
-"HR": [
-"Sportklub 2 Croatia"
-],
-"IQ": [
-"beIN Sports MENA 3"
-],
-"JO": [
-"beIN Sports MENA 3"
-],
-"JP": [
-"DAZN"
-],
-"KW": [
-"beIN Sports MENA 3"
-],
-"LY": [
-"beIN Sports MENA 3"
-],
-"MA": [
-"beIN Sports 3"
-],
-"OM": [
-"beIN Sports MENA 3"
-],
-"QA": [
-"beIN Sports MENA 3"
-],
-"SA": [
-"beIN Sports MENA 3"
-],
-"TN": [
-"beIN Sports MENA 3"
-]
-},
-"competition": {
-"ar": "دوري أبطال آسيا للنخبة",
-"de": "AFC Champions League Elite",
-"en": "AFC Champions League Elite",
-"es": "Liga de Campeones de la AFC Elite",
-"fr": "Ligue des champions de l'AFC Elite",
-"it": "AFC Champions League Elite",
-"pt": "Liga dos Campeões da AFC Elite",
-"tr": "AFC Şampiyonlar Ligi Elit"
-},
-"competitionId": "afc_cl",
-"home": "Kashiwa Reysol",
-"homeNames": {
-"ar": "Kashiwa Reysol",
-"de": "Kashiwa Reysol",
-"en": "Kashiwa Reysol",
-"es": "Kashiwa Reysol",
-"fr": "Kashiwa Reysol",
-"it": "Kashiwa Reysol",
-"pt": "Kashiwa Reysol",
-"tr": "Kashiwa Reysol"
-},
-"id": "football-20261201-kashiwa-reysol-cong-an-ha-noi",
-"kickoffUtc": "2026-12-01T10:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "kashiwa-reysol-cong-an-ha-noi-2026-12-01"
-},
 "es:football-20261201-numancia-athletic-club": {
 "lang": "es",
 "m": {
@@ -8118,109 +8016,6 @@
 "tier": "regional"
 },
 "slug": "numancia-athletic-club-2026-12-01"
-},
-"es:football-20261201-pohang-steelers-shanghai-port": {
-"lang": "es",
-"m": {
-"away": "Shanghai Port",
-"awayNames": {
-"ar": "Shanghai Port",
-"de": "Shanghai Port",
-"en": "Shanghai Port",
-"es": "Shanghai Port",
-"fr": "Shanghai Port",
-"it": "Shanghai Port",
-"pt": "Shanghai Port",
-"tr": "Shanghai Port"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MENA 4"
-],
-"AU": [
-"Paramount+"
-],
-"BH": [
-"beIN Sports MENA 4"
-],
-"BR": [
-"Disney+ Premium"
-],
-"DZ": [
-"beIN Sports MENA 4"
-],
-"EG": [
-"beIN Sports MENA 4"
-],
-"ES": [
-"The AFC Hub YouTube"
-],
-"HR": [
-"Sportklub 4 Croatia"
-],
-"IQ": [
-"beIN Sports MENA 4"
-],
-"JO": [
-"beIN Sports MENA 4"
-],
-"JP": [
-"DAZN"
-],
-"KW": [
-"beIN Sports MENA 4"
-],
-"LY": [
-"beIN Sports MENA 4"
-],
-"MA": [
-"beIN Sports 4",
-"beIN Sports English 2"
-],
-"OM": [
-"beIN Sports MENA 4"
-],
-"QA": [
-"beIN Sports MENA 4"
-],
-"SA": [
-"beIN Sports MENA 4"
-],
-"TN": [
-"beIN Sports MENA 4"
-]
-},
-"competition": {
-"ar": "دوري أبطال آسيا للنخبة",
-"de": "AFC Champions League Elite",
-"en": "AFC Champions League Elite",
-"es": "Liga de Campeones de la AFC Elite",
-"fr": "Ligue des champions de l'AFC Elite",
-"it": "AFC Champions League Elite",
-"pt": "Liga dos Campeões da AFC Elite",
-"tr": "AFC Şampiyonlar Ligi Elit"
-},
-"competitionId": "afc_cl",
-"home": "Pohang Steelers",
-"homeNames": {
-"ar": "Pohang Steelers",
-"de": "Pohang Steelers",
-"en": "Pohang Steelers",
-"es": "Pohang Steelers",
-"fr": "Pohang Steelers",
-"it": "Pohang Steelers",
-"pt": "Pohang Steelers",
-"tr": "Pohang Steelers"
-},
-"id": "football-20261201-pohang-steelers-shanghai-port",
-"kickoffUtc": "2026-12-01T10:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "pohang-steelers-shanghai-port-2026-12-01"
 },
 "es:football-20261201-reus-racing-santander": {
 "lang": "es",
@@ -8615,123 +8410,6 @@
 "tier": "global"
 },
 "slug": "vfb-stuttgart-dinamo-dresde-2026-12-01"
-},
-"es:football-20261201-vissel-kobe-newcastle-jets": {
-"lang": "es",
-"m": {
-"away": "Newcastle Jets",
-"awayNames": {
-"ar": "Newcastle Jets",
-"de": "Newcastle Jets",
-"en": "Newcastle Jets",
-"es": "Newcastle Jets",
-"fr": "Newcastle Jets",
-"it": "Newcastle Jets",
-"pt": "Newcastle Jets",
-"tr": "Newcastle Jets"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MENA 2"
-],
-"AT": [
-"Sportdigital+ App",
-"Sportdigital1+",
-"Sportdigital.de"
-],
-"AU": [
-"Paramount+"
-],
-"BH": [
-"beIN Sports MENA 2"
-],
-"BR": [
-"Disney+ Premium"
-],
-"CH": [
-"Blue Sport 1 Live",
-"Sportdigital1+",
-"Blue Sport 1 Direct"
-],
-"DE": [
-"Sportdigital+",
-"Sportdigital1+"
-],
-"DZ": [
-"beIN Sports MENA 2"
-],
-"EG": [
-"beIN Sports MENA 2"
-],
-"ES": [
-"The AFC Hub YouTube"
-],
-"HR": [
-"Sportklub 1 Croatia"
-],
-"IQ": [
-"beIN Sports MENA 2"
-],
-"JO": [
-"beIN Sports MENA 2"
-],
-"JP": [
-"DAZN"
-],
-"KW": [
-"beIN Sports MENA 2"
-],
-"LY": [
-"beIN Sports MENA 2"
-],
-"MA": [
-"beIN Sports 2",
-"beIN Sports English"
-],
-"OM": [
-"beIN Sports MENA 2"
-],
-"QA": [
-"beIN Sports MENA 2"
-],
-"SA": [
-"beIN Sports MENA 2"
-],
-"TN": [
-"beIN Sports MENA 2"
-]
-},
-"competition": {
-"ar": "دوري أبطال آسيا للنخبة",
-"de": "AFC Champions League Elite",
-"en": "AFC Champions League Elite",
-"es": "Liga de Campeones de la AFC Elite",
-"fr": "Ligue des champions de l'AFC Elite",
-"it": "AFC Champions League Elite",
-"pt": "Liga dos Campeões da AFC Elite",
-"tr": "AFC Şampiyonlar Ligi Elit"
-},
-"competitionId": "afc_cl",
-"home": "Vissel Kobe",
-"homeNames": {
-"ar": "Vissel Kobe",
-"de": "Vissel Kobe",
-"en": "Vissel Kobe",
-"es": "Vissel Kobe",
-"fr": "Vissel Kobe",
-"it": "Vissel Kobe",
-"pt": "Vissel Kobe",
-"tr": "Vissel Kobe"
-},
-"id": "football-20261201-vissel-kobe-newcastle-jets",
-"kickoffUtc": "2026-12-01T10:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "vissel-kobe-newcastle-jets-2026-12-01"
 },
 "es:football-20261202-america-de-cali-millonarios": {
 "lang": "es",
@@ -14754,6 +14432,9 @@
 "tr": "Al-Faisaly"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "OneFootball",
 "Somos FOX YouTube"
@@ -14767,6 +14448,9 @@
 "AU": [
 "OneFootball",
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -14792,8 +14476,14 @@
 "Sportdigital FUSSBALL2",
 "Sportdigital+"
 ],
+"DZ": [
+"Thmanyah"
+],
 "EC": [
 "OneFootball"
+],
+"EG": [
+"Thmanyah"
 ],
 "ES": [
 "M+ Liga de Campeones 2",
@@ -14807,8 +14497,23 @@
 "GH": [
 "ESPN Africa"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
 "JP": [
 "OneFootball"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
 ],
 "MX": [
 "OneFootball",
@@ -14817,6 +14522,9 @@
 ],
 "NG": [
 "ESPN Africa"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "OneFootball",
@@ -14830,9 +14538,15 @@
 "OneFootball",
 "Somos FOX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -14898,6 +14612,9 @@
 "tr": "Al Qadsiah"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "Somos FOX YouTube"
 ],
@@ -14909,6 +14626,9 @@
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -14932,6 +14652,15 @@
 "Sportdigital+",
 "Sportdigital FUSSBALL"
 ],
+"DZ": [
+"Thmanyah"
+],
+"EC": [
+"Somos FOX YouTube"
+],
+"EG": [
+"Thmanyah"
+],
 "ES": [
 "M+ Liga de Campeones",
 "M+ Vamos",
@@ -14944,12 +14673,30 @@
 "GH": [
 "ESPN Africa"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "MX": [
 "FOX One",
 "FOX+"
 ],
 "NG": [
 "ESPN Africa"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "Somos FOX YouTube"
@@ -14960,9 +14707,15 @@
 "PY": [
 "Somos FOX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -15028,6 +14781,9 @@
 "tr": "Paderborn"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
 ],
@@ -15044,6 +14800,9 @@
 "BE": [
 "Play Sports 1",
 "Play Sports"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "SporTV",
@@ -15076,8 +14835,14 @@
 "Sky Bundesliga UHD",
 "Sky Bundesliga 1"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Nova Sport 3"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "DAZN"
@@ -15089,11 +14854,23 @@
 "BBC iPlayer",
 "BBC Sport online"
 ],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
 ],
 "MA": [
 "beIN CONNECT",
@@ -15116,6 +14893,9 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "ESPN",
 "Disney+ Premium"
@@ -15126,6 +14906,15 @@
 "PY": [
 "ESPN",
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "TR": [
 "S Sport",
@@ -15406,6 +15195,9 @@
 "BE": [
 "DAZN (BE)"
 ],
+"BH": [
+"beIN Sports MENA 3"
+],
 "BR": [
 "CazéTV YouTube",
 "CazeTV"
@@ -15480,6 +15272,9 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 3"
 ],
 "LY": [
 "beIN Sports"
@@ -15846,6 +15641,10 @@
 "DAZN 1 (BE)",
 "DAZN (BE)"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "CazéTV YouTube",
 "CazeTV",
@@ -15915,6 +15714,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -27766,6 +27569,9 @@
 "tr": "Al-Faisaly"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "OneFootball",
 "Somos FOX YouTube"
@@ -27779,6 +27585,9 @@
 "AU": [
 "OneFootball",
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -27804,8 +27613,14 @@
 "Sportdigital FUSSBALL2",
 "Sportdigital+"
 ],
+"DZ": [
+"Thmanyah"
+],
 "EC": [
 "OneFootball"
+],
+"EG": [
+"Thmanyah"
 ],
 "ES": [
 "M+ Liga de Campeones 2",
@@ -27819,8 +27634,23 @@
 "GH": [
 "ESPN Africa"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
 "JP": [
 "OneFootball"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
 ],
 "MX": [
 "OneFootball",
@@ -27829,6 +27659,9 @@
 ],
 "NG": [
 "ESPN Africa"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "OneFootball",
@@ -27842,9 +27675,15 @@
 "OneFootball",
 "Somos FOX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -27910,11 +27749,17 @@
 "tr": "Al Ittihad"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AT": [
 "DAZN"
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -27926,12 +27771,45 @@
 "DE": [
 "DAZN"
 ],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
 "FR": [
 "DAZN"
+],
+"HR": [
+"Sportklub 1 Croatia"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"OM": [
+"Thmanyah"
+],
+"QA": [
+"Thmanyah"
 ],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -27988,6 +27866,9 @@
 "tr": "Al Qadsiah"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "Somos FOX YouTube"
 ],
@@ -27999,6 +27880,9 @@
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -28022,6 +27906,15 @@
 "Sportdigital+",
 "Sportdigital FUSSBALL"
 ],
+"DZ": [
+"Thmanyah"
+],
+"EC": [
+"Somos FOX YouTube"
+],
+"EG": [
+"Thmanyah"
+],
 "ES": [
 "M+ Liga de Campeones",
 "M+ Vamos",
@@ -28034,12 +27927,30 @@
 "GH": [
 "ESPN Africa"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "MX": [
 "FOX One",
 "FOX+"
 ],
 "NG": [
 "ESPN Africa"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "Somos FOX YouTube"
@@ -28050,9 +27961,15 @@
 "PY": [
 "Somos FOX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -28118,8 +28035,47 @@
 "tr": "Laval"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 7"
+],
+"BH": [
+"beIN Sports MAX 7"
+],
+"DZ": [
+"beIN Sports MAX 7"
+],
+"EG": [
+"beIN Sports MAX 7"
+],
 "FR": [
 "beIN Sports MAX 7 (FR)"
+],
+"IQ": [
+"beIN Sports MAX 7"
+],
+"JO": [
+"beIN Sports MAX 7"
+],
+"KW": [
+"beIN Sports MAX 7"
+],
+"LY": [
+"beIN Sports MAX 7"
+],
+"MA": [
+"beIN Sports MAX 7"
+],
+"OM": [
+"beIN Sports MAX 7"
+],
+"QA": [
+"beIN Sports MAX 7"
+],
+"SA": [
+"beIN Sports MAX 7"
+],
+"TN": [
+"beIN Sports MAX 7"
 ]
 },
 "competition": {
@@ -28169,6 +28125,9 @@
 "tr": "Paderborn"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
 ],
@@ -28185,6 +28144,9 @@
 "BE": [
 "Play Sports 1",
 "Play Sports"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "SporTV",
@@ -28217,8 +28179,14 @@
 "Sky Bundesliga UHD",
 "Sky Bundesliga 1"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Nova Sport 3"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "DAZN"
@@ -28230,11 +28198,23 @@
 "BBC iPlayer",
 "BBC Sport online"
 ],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
 ],
 "MA": [
 "beIN CONNECT",
@@ -28257,6 +28237,9 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "ESPN",
 "Disney+ Premium"
@@ -28267,6 +28250,15 @@
 "PY": [
 "ESPN",
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "TR": [
 "S Sport",
@@ -28582,8 +28574,47 @@
 "tr": "Metz"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 6"
+],
+"BH": [
+"beIN Sports MAX 6"
+],
+"DZ": [
+"beIN Sports MAX 6"
+],
+"EG": [
+"beIN Sports MAX 6"
+],
 "FR": [
 "beIN Sports MAX 6 (FR)"
+],
+"IQ": [
+"beIN Sports MAX 6"
+],
+"JO": [
+"beIN Sports MAX 6"
+],
+"KW": [
+"beIN Sports MAX 6"
+],
+"LY": [
+"beIN Sports MAX 6"
+],
+"MA": [
+"beIN Sports MAX 6"
+],
+"OM": [
+"beIN Sports MAX 6"
+],
+"QA": [
+"beIN Sports MAX 6"
+],
+"SA": [
+"beIN Sports MAX 6"
+],
+"TN": [
+"beIN Sports MAX 6"
 ]
 },
 "competition": {
@@ -28648,6 +28679,9 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 3"
 ],
 "BR": [
 "CazéTV YouTube",
@@ -28723,6 +28757,9 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 3"
 ],
 "LY": [
 "beIN Sports"
@@ -28841,8 +28878,47 @@
 "tr": "Sochaux"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 4"
+],
+"BH": [
+"beIN Sports MAX 4"
+],
+"DZ": [
+"beIN Sports MAX 4"
+],
+"EG": [
+"beIN Sports MAX 4"
+],
 "FR": [
 "beIN Sports MAX 4 (FR)"
+],
+"IQ": [
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MAX 4"
+],
+"KW": [
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MAX 4"
+],
+"MA": [
+"beIN Sports MAX 4"
+],
+"OM": [
+"beIN Sports MAX 4"
+],
+"QA": [
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MAX 4"
 ]
 },
 "competition": {
@@ -28892,11 +28968,19 @@
 "tr": "Çaykur Rizespor"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AU": [
 "beIN Sports 3"
+],
+"BH": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
 ],
 "BR": [
 "ESPN 4",
@@ -28915,11 +28999,42 @@
 "DE": [
 "Digiturk Euro"
 ],
+"DZ": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
+"EC": [
+"Disney+ Premium"
+],
+"EG": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
 "FR": [
 "beIN Sports MAX 9 (FR)"
 ],
 "GH": [
 "ESPN 2 Africa"
+],
+"IQ": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
+"JO": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
+"KW": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
+"LY": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
+"MA": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
 ],
 "MX": [
 "ESPN 2",
@@ -28931,6 +29046,10 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
 "PE": [
 "Disney+ Premium"
 ],
@@ -28940,6 +29059,18 @@
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
+"SA": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
+],
+"TN": [
+"beIN Sports MENA 1",
+"beIN Sports MAX 9"
 ],
 "TR": [
 "beIN Sports 1"
@@ -29004,8 +29135,47 @@
 "tr": "Guingamp"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 5"
+],
+"BH": [
+"beIN Sports MAX 5"
+],
+"DZ": [
+"beIN Sports MAX 5"
+],
+"EG": [
+"beIN Sports MAX 5"
+],
 "FR": [
 "beIN Sports MAX 5 (FR)"
+],
+"IQ": [
+"beIN Sports MAX 5"
+],
+"JO": [
+"beIN Sports MAX 5"
+],
+"KW": [
+"beIN Sports MAX 5"
+],
+"LY": [
+"beIN Sports MAX 5"
+],
+"MA": [
+"beIN Sports MAX 5"
+],
+"OM": [
+"beIN Sports MAX 5"
+],
+"QA": [
+"beIN Sports MAX 5"
+],
+"SA": [
+"beIN Sports MAX 5"
+],
+"TN": [
+"beIN Sports MAX 5"
 ]
 },
 "competition": {
@@ -29055,11 +29225,17 @@
 "tr": "Nantes"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 5"
+],
 "AT": [
 "DAZN"
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 5"
 ],
 "CH": [
 "DAZN"
@@ -29067,8 +29243,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"beIN Sports MENA 5"
+],
 "EC": [
 "Nova Sport 1"
+],
+"EG": [
+"beIN Sports MENA 5"
 ],
 "FR": [
 "beIN Sports 1 (FR)"
@@ -29076,8 +29258,20 @@
 "HR": [
 "Arena Sport 9 Croatia"
 ],
+"IQ": [
+"beIN Sports MENA 5"
+],
+"JO": [
+"beIN Sports MENA 5"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MENA 5"
+],
+"LY": [
+"beIN Sports MENA 5"
 ],
 "MA": [
 "beIN Sports 5",
@@ -29090,8 +29284,20 @@
 "Viaplay NO",
 "TV 2 Play (NO)"
 ],
+"OM": [
+"beIN Sports MENA 5"
+],
 "PT": [
 "Fanatiz"
+],
+"QA": [
+"beIN Sports MENA 5"
+],
+"SA": [
+"beIN Sports MENA 5"
+],
+"TN": [
+"beIN Sports MENA 5"
 ],
 "TR": [
 "beIN Sports MAX 1"
@@ -29133,6 +29339,113 @@
 },
 "slug": "montpellier-fc-nantes-2026-12-04"
 },
+"fr:football-20261204-neom-al-kholood": {
+"lang": "fr",
+"m": {
+"away": "Al Kholood",
+"awayNames": {
+"ar": "الخلود",
+"de": "Al Kholood",
+"en": "Al Kholood",
+"es": "Al Kholood",
+"fr": "Al Kholood",
+"it": "Al Kholood",
+"pt": "Al Kholood",
+"tr": "Al Kholood"
+},
+"broadcasts": {
+"AE": [
+"Thmanyah"
+],
+"AT": [
+"DAZN"
+],
+"BH": [
+"Thmanyah"
+],
+"CH": [
+"DAZN"
+],
+"DE": [
+"DAZN"
+],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
+"FR": [
+"DAZN"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"OM": [
+"Thmanyah"
+],
+"QA": [
+"Thmanyah"
+],
+"SA": [
+"Thmanyah"
+],
+"TN": [
+"Thmanyah"
+],
+"TR": [
+"HT Spor",
+"S Sport Plus"
+],
+"US": [
+"Fox Sports"
+]
+},
+"competition": {
+"ar": "دوري روشن السعودي",
+"de": "Saudi Pro League",
+"en": "Saudi Pro League",
+"es": "Liga Profesional Saudí",
+"fr": "Saudi Pro League",
+"it": "Saudi Pro League",
+"pt": "Liga Saudita",
+"tr": "Suudi Pro Lig"
+},
+"competitionId": "saudi_pl",
+"home": "Neom",
+"homeNames": {
+"ar": "نيوم",
+"de": "Neom SC",
+"en": "Neom SC",
+"es": "Neom SC",
+"fr": "Neom SC",
+"it": "Neom SC",
+"pt": "Neom SC",
+"tr": "Neom"
+},
+"id": "football-20261204-neom-al-kholood",
+"kickoffUtc": "2026-12-04T12:40:00Z",
+"sources": [
+"kooora",
+"goal.com"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "neom-sc-al-kholood-2026-12-04"
+},
 "fr:football-20261204-toulouse-psg": {
 "lang": "fr",
 "m": {
@@ -29158,6 +29471,10 @@
 "BE": [
 "DAZN 1 (BE)",
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "BR": [
 "CazéTV YouTube",
@@ -29228,6 +29545,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
