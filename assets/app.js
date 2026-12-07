@@ -68,6 +68,18 @@
     ar:{live:"مباشر",none:"لا يوجد بث مؤكد",loading:"جارٍ تحميل مباريات اليوم…",err:"تعذّر تحميل المباريات. حاول مرة أخرى.",empty:"لا توجد مباريات اليوم. عد قريبًا.",all:"الكل",football:"كرة القدم",basketball:"كرة السلة",volleyball:"الكرة الطائرة",motorsport:"رياضة السيارات",tz:"منطقتك الزمنية",country:"القنوات في",vs:"-",retry:"أعد المحاولة",updated:"تم التحديث",remind:"ذكّرني",gcal:"تقويم Google",ics:"Apple / Outlook (.ics)"}
   };
   var t = RT[LANG] || RT.en;
+  // Arama kutusu metinleri. {q} = aranan, {n} = sonuç sayısı.
+  var QT = {
+    en:{res:"Results for “{q}”: {n}",none:"No match found for “{q}” today.",hint:"We search today's and tonight's fixtures.",all:"Show all of today's matches",clear:"Clear search"},
+    tr:{res:"“{q}” için {n} maç",none:"“{q}” için bugün maç bulunamadı.",hint:"Bugün ve bu gece oynanacak maçlarda arandı.",all:"Bugünkü tüm maçları göster",clear:"Aramayı temizle"},
+    de:{res:"Treffer für „{q}“: {n}",none:"Heute kein Spiel für „{q}“ gefunden.",hint:"Gesucht wird in den Spielen von heute und heute Nacht.",all:"Alle Spiele von heute zeigen",clear:"Suche löschen"},
+    es:{res:"Resultados para «{q}»: {n}",none:"Hoy no hay partidos para «{q}».",hint:"Buscamos en los partidos de hoy y de esta noche.",all:"Ver todos los partidos de hoy",clear:"Borrar búsqueda"},
+    fr:{res:"Résultats pour « {q} » : {n}",none:"Aucun match trouvé aujourd'hui pour « {q} ».",hint:"Recherche parmi les matchs d'aujourd'hui et de ce soir.",all:"Voir tous les matchs du jour",clear:"Effacer la recherche"},
+    it:{res:"Risultati per «{q}»: {n}",none:"Nessuna partita trovata oggi per «{q}».",hint:"Cerchiamo tra le partite di oggi e di stanotte.",all:"Mostra tutte le partite di oggi",clear:"Cancella ricerca"},
+    pt:{res:"Resultados para “{q}”: {n}",none:"Nenhum jogo encontrado hoje para “{q}”.",hint:"Buscamos nos jogos de hoje e desta noite.",all:"Ver todos os jogos de hoje",clear:"Limpar busca"},
+    ar:{res:"نتائج «{q}»: {n}",none:"لا توجد مباراة اليوم لـ«{q}».",hint:"نبحث في مباريات اليوم والليلة.",all:"عرض كل مباريات اليوم",clear:"مسح البحث"}
+  };
+  var qt = QT[LANG] || QT.en;
 
   // Remember an explicit language choice so the root page stops auto-redirecting.
   window.sotSetLang = function (sel) {
@@ -81,7 +93,8 @@
   var IC = {
     tv:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13" rx="2.2"/><path d="M8 3.5l4 3.5 4-3.5"/></svg>',
     clock:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 1.9"/></svg>',
-    bell:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.5 1.8 5.5 2 6H4c.2-.5 2-1.5 2-6z"/><path d="M10.2 20a2 2 0 0 0 3.6 0"/></svg>'
+    bell:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.5 1.8 5.5 2 6H4c.2-.5 2-1.5 2-6z"/><path d="M10.2 20a2 2 0 0 0 3.6 0"/></svg>',
+    search:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>'
   };
 
   function flag(cc){ return cc.replace(/./g, function(c){ return String.fromCodePoint(127397 + c.charCodeAt(0)); }); }
@@ -91,7 +104,7 @@
 
   // Spor sayfaları (/tr/futbol/ gibi) filtreyi window.__SPORT__ ile önceden
   // seçtirir; ana sayfada bu değer null olduğu için "all" kalır.
-  var state = { matches:[], view:[], filter:(window.__SPORT__ || "all"), comp:(window.__COMP__ || null), country:null, tz:null };
+  var state = { matches:[], view:[], filter:(window.__SPORT__ || "all"), comp:(window.__COMP__ || null), country:null, tz:null, q:"", loaded:false };
 
   function detectCountry(){
     // 1) Açık seçim. 2) Tarayıcı bölgesi (yalnız desteklenen pazarlar → en-US=US,
@@ -252,8 +265,113 @@
     } catch (e) { return d.getUTCHours(); }
   }
 
+  // ── Maç arama (Ara 2026) ─────────────────────────────────
+  // "fene" yazan Fenerbahçe maçını görsün. Arama ülke/gün/spor süzgecine
+  // takılmaz: akıştaki oynanmamış TÜM maçlara bakar (takım adı her dilde,
+  // lig adı, spor adı, seçili ülkenin kanalı). Harf duyarsız: fene = FENE,
+  // fenerbahce = Fenerbahçe, besiktas = Beşiktaş.
+  var ALIAS = { fb:"fenerbahce", gs:"galatasaray", cimbom:"galatasaray", bjk:"besiktas",
+                ts:"trabzonspor", psg:"paris saint germain", barca:"barcelona", bvb:"dortmund" };
+  var HARF = { "ı":"i", "ß":"ss", "ø":"o", "æ":"ae", "œ":"oe", "ł":"l", "đ":"d", "þ":"th", "ة":"ه", "ى":"ي" };
+  function norm(s){
+    s = String(s == null ? "" : s).toLowerCase();
+    try { s = s.normalize("NFD"); } catch (e) {}
+    return s.replace(/[̀-ًͯ-ٰٟ]/g, "")      // aksan + Arapça hareke
+      .replace(/[ıßøæœłđþةى]/g, function(c){ return HARF[c]; })
+      .replace(/[^0-9a-zͰ-ϿЀ-ӿ؀-ۿ]+/g, " ")
+      .trim();
+  }
+  function vals(o){ var a = []; if (o && typeof o === "object") for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) a.push(o[k]); return a; }
+  function hay(m){
+    if (m._h == null){
+      m._ht = " " + norm([m.home, m.away].concat(vals(m.homeNames), vals(m.awayNames)).join(" ")) + " ";
+      m._h = m._ht + norm(vals(m.competition).concat([m.competitionId || "", t[m.sport] || ""]).join(" ")) + " ";
+    }
+    return m._h;
+  }
+  // 3+ harf: adın herhangi bir yerinde ("bahçe" da bulur). 1-2 harf: yalnız
+  // kelime başı — yoksa "as" yazınca yarım liste dolardı.
+  function hit(h, tok){
+    var a = ALIAS[tok];
+    if (a && h.indexOf(" " + a) >= 0) return true;
+    return tok.length >= 3 ? h.indexOf(tok) >= 0 : h.indexOf(" " + tok) >= 0;
+  }
+  function search(q){
+    var toks = norm(q).split(" ").filter(Boolean), out = [];
+    state.matches.forEach(function(m){
+      if (statusOf(m) === "finished") return;
+      var h = hay(m) + norm(((m.broadcasts && m.broadcasts[state.country]) || []).join(" ")) + " ";
+      for (var i = 0; i < toks.length; i++) if (!hit(h, toks[i])) return;
+      // Takım adında geçenler önce, lig/kanal eşleşmeleri sonra
+      var takim = toks.every(function(tk){ return hit(m._ht, tk); });
+      out.push({ m:m, s:(takim ? 0 : 1) });
+    });
+    out.sort(function(a, b){ return a.s - b.s || new Date(a.m.kickoffUtc) - new Date(b.m.kickoffUtc); });
+    return out.map(function(o){ return o.m; });
+  }
+  function fill(s, q, n){
+    return s.replace("{q}", function(){ return q; }).replace("{n}", function(){ return String(n); });
+  }
+  function renderSearch(box){
+    var list = search(state.q), qs = esc(state.q.trim());
+    state.view = list;
+    if (!list.length){
+      box.innerHTML = '<div class="state">' + IC.search + '<p>' + fill(qt.none, qs) + '</p>'
+        + '<p class="qhint">' + qt.hint + '</p>'
+        + '<button class="tab" type="button" id="qall">' + esc(qt.all) + '</button></div>';
+      $("#qall").addEventListener("click", function(){ setQuery(""); });
+      return;
+    }
+    box.innerHTML = '<p class="qinfo">' + fill(qt.res, qs, list.length) + '</p>' + list.map(matchCard).join("");
+    wireReminders();
+  }
+
+  var qTimer, gaTimer, gaSent = "";
+  function setQuery(v){
+    var inp = $("#search-q");
+    if (inp && inp.value !== v) inp.value = v;
+    state.q = norm(v) ? v : "";
+    var cl = $("#qclear"); if (cl) cl.hidden = !v;
+    // Adres çubuğu ?q=fene — paylaşılabilsin, geri/yenile aramayı korusun.
+    try {
+      var u = new URL(location.href);
+      if (state.q) u.searchParams.set("q", state.q.trim()); else u.searchParams.delete("q");
+      history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+    } catch (e) {}
+    if (state.loaded) render();
+    // Ne aranıyor? GA4 "search" olayı; yazarken her harfte değil, durunca bir kez.
+    clearTimeout(gaTimer);
+    var term = norm(state.q);
+    if (term.length >= 2) gaTimer = setTimeout(function(){
+      if (term === gaSent || typeof window.gtag !== "function") return;
+      gaSent = term;
+      try { window.gtag("event", "search", { search_term: term, results: state.view.length }); } catch (e) {}
+    }, 1500);
+  }
+  function wireSearch(){
+    var inp = $("#search-q"); if (!inp) return;
+    var cl = $("#qclear");
+    if (cl){
+      cl.setAttribute("aria-label", qt.clear); cl.title = qt.clear;
+      cl.addEventListener("click", function(){ setQuery(""); inp.focus(); });
+    }
+    inp.addEventListener("input", function(){
+      clearTimeout(qTimer);
+      qTimer = setTimeout(function(){ setQuery(inp.value); }, 120);
+    });
+    inp.addEventListener("keydown", function(e){
+      if (e.key === "Escape") { clearTimeout(qTimer); setQuery(""); }
+      // Telefonda "Ara"ya basınca klavye kapansın, sonuçlar görünsün.
+      if (e.key === "Enter") { e.preventDefault(); clearTimeout(qTimer); setQuery(inp.value); inp.blur(); }
+    });
+    try { var q0 = new URL(location.href).searchParams.get("q"); if (q0) setQuery(q0); } catch (e) {}
+  }
+
   function render(){
     var box = $("#matchlist"); if (!box) return;
+    var main = document.querySelector("main");
+    if (main) main.classList.toggle("searching", !!state.q);
+    if (state.q) return renderSearch(box);
     var list = state.matches.slice();
 
     // Ülke filtresi: maç yalnızca seçilen ülkede yayınlanıyorsa gösterilir.
@@ -303,13 +421,15 @@
       b.addEventListener("click", function(){
         state.filter = b.getAttribute("data-f");
         wrap.querySelectorAll(".tab").forEach(function(x){ x.setAttribute("aria-pressed", x===b); });
-        render();
+        // Spor sekmesine basan aramadan çıkmak istiyor
+        if (state.q) setQuery(""); else render();
       });
     });
   }
 
   function injectJsonLd(){
-    if (!state.view.length) return;
+    // ?q= ile açılan sayfada view arama sonucudur, sayfanın maç listesi değil
+    if (!state.view.length || state.q) return;
     try {
       // Yalnız sayfada gösterilen maçlar — turnuva sayfasına alakasız etkinlik basılmasın.
       var items = state.view.slice(0, 30).map(function(m){
@@ -346,6 +466,7 @@
     if (box) box.innerHTML = '<div class="state"><div class="spinner"></div><p>'+t.loading+'</p></div>';
     fetchData().then(function(payload){
       state.matches = Array.isArray(payload.matches) ? payload.matches : [];
+      state.loaded = true;
       render(); showUpdated(payload); injectJsonLd();
     }).catch(function(){
       if (box) box.innerHTML = '<div class="state">'+IC.tv+'<p>'+t.err+'</p>'
@@ -366,6 +487,6 @@
     });
   }
 
-  if (document.readyState !== "loading") { initTheme(); boot(); }
-  else document.addEventListener("DOMContentLoaded", function(){ initTheme(); boot(); });
+  if (document.readyState !== "loading") { initTheme(); wireSearch(); boot(); }
+  else document.addEventListener("DOMContentLoaded", function(){ initTheme(); wireSearch(); boot(); });
 })();

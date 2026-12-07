@@ -11,8 +11,13 @@ import os, io, sys, json, urllib.parse
 # takilip kalmaz. Degismediginde hash ayni kalir, gereksiz indirme olmaz.
 import hashlib as _hashlib
 try:
-    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "app.js"), "rb") as _f:
-        ASSET_VER = _hashlib.sha1(_f.read()).hexdigest()[:8]
+    # styles.css de hash'e girer: arama kutusu (Ara 2026) yeni CSS istiyor,
+    # yalnız app.js'e bakınca eski stil önbellekte kalabilirdi.
+    _h = _hashlib.sha1()
+    for _ad in ("app.js", "styles.css"):
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", _ad), "rb") as _f:
+            _h.update(_f.read())
+    ASSET_VER = _h.hexdigest()[:8]
 except OSError:
     ASSET_VER = "0"
 
@@ -496,6 +501,33 @@ def sport_links(lang, current_sport):
         out.append('<a href="%s"%s>%s</a>' % (path_for(lang, s), cur, SPORT_LABEL[lang][s]))
     return "\n      ".join(out)
 
+# ── Maç arama kutusu (Ara 2026) ──
+# Ziyaretçi "fene" yazınca Fenerbahçe maçı çıksın. Arama tamamen tarayıcıda,
+# app.js'in zaten indirdiği günlük fikstürde yapılır; sunucu tarafı yok.
+SEARCH_PH = {
+    "en": "Search a team or league (e.g. Arsenal)",
+    "tr": "Takım veya lig ara (ör. Fenerbahçe)",
+    "de": "Team oder Liga suchen (z. B. Bayern)",
+    "es": "Busca equipo o liga (ej. Real Madrid)",
+    "fr": "Chercher une équipe ou une ligue (ex. PSG)",
+    "it": "Cerca squadra o campionato (es. Inter)",
+    "pt": "Busque um time ou liga (ex. Flamengo)",
+    "ar": "ابحث عن فريق أو دوري (مثل الهلال)",
+}
+SEARCH_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+              'stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/>'
+              '<path d="M16 16l4.5 4.5"/></svg>')
+
+
+def search_box(lang):
+    ph = SEARCH_PH[lang]
+    return ('<div class="searchbox" role="search">%s'
+            '<input id="search-q" type="search" placeholder="%s" aria-label="%s" '
+            'autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">'
+            '<button type="button" class="qclear" id="qclear" hidden>&times;</button></div>'
+            % (SEARCH_SVG, ph, ph))
+
+
 def _match_ld_tag(lang, sport=None, comp=None):
     """JSON-LD SportsEvent script etiketi — mac yoksa hic basma."""
     ld = prerender.sports_ld(lang, sport, comp)
@@ -593,7 +625,7 @@ def page(lang, sport=None, comp=None):
   <meta name="apple-itunes-app" content="app-id=6779112504, app-argument=https://sportstvtoday.com/">
   <link rel="icon" href="{favicon}">
   <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
-  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/styles.css?v={ASSET_VER}">
   <script type="application/ld+json">{site_ld}</script>
   <script type="application/ld+json">{faq_ld}</script>{match_ld}{analytics}
 </head>
@@ -611,6 +643,7 @@ def page(lang, sport=None, comp=None):
   <main class="wrap">
     <h1 class="ptitle">{h1}</h1>
     {appline}
+    {searchbox}
     <div class="section-head">
       <span class="tzchip" id="tzchip"></span>
       <span class="spacer"></span>
@@ -664,7 +697,7 @@ def page(lang, sport=None, comp=None):
         faq_section=faq_section, langlinks=langlinks, foot=d["foot"],
         footlinks=foot_links(lang),
         sportlinks=sport_links(lang, "football" if comp else sport), pagejs=pagejs,
-        complinks=complinks, filters=filters, appline=appline,
+        complinks=complinks, filters=filters, appline=appline, searchbox=search_box(lang),
         matchlinks=mac_sayfalari.baglanti_html(lang, MAC_BAG, comp=comp, sport=None if comp else sport),
         prematches=prematches,
         daysum=prerender.ozet(lang, sport, comp),
