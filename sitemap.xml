@@ -528,20 +528,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://sportstvtoday.com/ar/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sportstvtoday.com/about/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/es/partido/barcelona-sc-csd-macara-2026-12-06/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/utah-jazz-milwaukee-bucks-2026-12-06/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/utah-jazz-milwaukee-bucks-2026-12-06/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/utah-jazz-milwaukee-bucks-2026-12-06/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/club-atletico-penarol-liverpool-fc-2026-12-06/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/river-plate-independiente-2026-12-06/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/utah-jazz-milwaukee-bucks-2026-12-06/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/utah-jazz-milwaukee-bucks-2026-12-06/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/utah-jazz-milwaukee-bucks-2026-12-06/"/>
-  </url>
   <url><loc>https://sportstvtoday.com/es/partido/cleveland-cavaliers-orlando-magic-2026-12-07/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/cleveland-cavaliers-orlando-magic-2026-12-07/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/cleveland-cavaliers-orlando-magic-2026-12-07/"/>
@@ -779,6 +765,12 @@
   <url><loc>https://sportstvtoday.com/es/partido/al-rayyan-al-taawoun-2026-12-09/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/fr/match/palmeiras-toluca-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/palmeiras-toluca-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/palmeiras-toluca-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/palmeiras-toluca-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/palmeiras-toluca-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/palmeiras-toluca-2026-12-09/"/>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/real-betis-como-2026-12-09/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/real-betis-como-2026-12-09/"/>
@@ -877,6 +869,10 @@
   <url><loc>https://sportstvtoday.com/fr/match/vfb-stuttgart-lille-osc-2026-12-09/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/vfb-stuttgart-lille-osc-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/vfb-stuttgart-lille-osc-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/santa-fe-independiente-medellin-2026-12-10/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/atletico-nacional-once-caldas-2026-12-10/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/es/laliga/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/laliga/"/>

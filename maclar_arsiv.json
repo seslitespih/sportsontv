@@ -254,264 +254,6 @@
 },
 "slug": "cleveland-cavaliers-orlando-magic-2026-12-07"
 },
-"es:basketball-20261206-jazz-bucks": {
-"lang": "es",
-"m": {
-"away": "Bucks",
-"awayNames": {
-"ar": "ميلووكي باكس",
-"de": "Milwaukee Bucks",
-"en": "Milwaukee Bucks",
-"es": "Milwaukee Bucks",
-"fr": "Milwaukee Bucks",
-"it": "Milwaukee Bucks",
-"pt": "Milwaukee Bucks",
-"tr": "Milwaukee Bucks"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"AR": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"AT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"AU": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"BE": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"BR": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"CA": [
-"TSN",
-"Sportsnet",
-"Prime Video",
-"NBA League Pass"
-],
-"CH": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"CL": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CO": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CZ": [
-"Nova Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DE": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DZ": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"EC": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"EG": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"ES": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"FR": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GB": [
-"Sky Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GH": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"HR": [
-"Sport Klub",
-"Prime Video",
-"NBA League Pass"
-],
-"IT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"JP": [
-"Lemino",
-"Prime Video",
-"WOWOW"
-],
-"KR": [
-"Coupang Play",
-"Prime Video",
-"NBA League Pass"
-],
-"MA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"MX": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"NG": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"NL": [
-"ESPN",
-"NBA League Pass"
-],
-"NO": [
-"HBO Max",
-"NBA League Pass"
-],
-"NZ": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"PE": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"PT": [
-"Sport TV",
-"Prime Video",
-"NBA League Pass"
-],
-"PY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"QA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SN": [
-"Canal+ Sport",
-"NBA League Pass"
-],
-"TN": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"TR": [
-"S Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"US": [
-"KJZZ-TV",
-"Jazz+",
-"MyMi",
-"Bucks App",
-"NBA League Pass"
-],
-"UY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"ZA": [
-"SuperSport",
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-]
-},
-"competition": {
-"ar": "دوري NBA",
-"de": "NBA",
-"en": "NBA",
-"es": "NBA",
-"fr": "NBA",
-"it": "NBA",
-"pt": "NBA",
-"tr": "NBA"
-},
-"competitionId": "nba",
-"home": "Jazz",
-"homeNames": {
-"ar": "يوتا جاز",
-"de": "Utah Jazz",
-"en": "Utah Jazz",
-"es": "Utah Jazz",
-"fr": "Utah Jazz",
-"it": "Utah Jazz",
-"pt": "Utah Jazz",
-"tr": "Utah Jazz"
-},
-"id": "basketball-20261206-jazz-bucks",
-"kickoffUtc": "2026-12-06T22:00:00Z",
-"sources": [
-"espn"
-],
-"sport": "basketball",
-"tier": "global"
-},
-"slug": "utah-jazz-milwaukee-bucks-2026-12-06"
-},
 "es:basketball-20261206-knicks-wizards": {
 "lang": "es",
 "m": {
@@ -3064,177 +2806,6 @@
 },
 "slug": "atlanta-hawks-boston-celtics-2026-12-09"
 },
-"es:football-20261206-barcelona-sc-csd-macara": {
-"lang": "es",
-"m": {
-"away": "CSD Macara",
-"awayNames": {
-"ar": "ديبورتيفو ماكارا",
-"de": "CSD Macará",
-"en": "CSD Macará",
-"es": "CSD Macará",
-"fr": "CSD Macará",
-"it": "CSD Macará",
-"pt": "CSD Macará",
-"tr": "CSD Macará"
-},
-"broadcasts": {
-"AR": [
-"Zapping Internacional"
-],
-"CO": [
-"Zapping Internacional"
-],
-"EC": [
-"Zapping Sports + Plus"
-],
-"ES": [
-"Zapping Internacional"
-],
-"PE": [
-"Zapping Internacional"
-],
-"UY": [
-"Zapping Internacional"
-]
-},
-"competition": {
-"ar": "الدوري الإكوادوري",
-"de": "LigaPro Serie A",
-"en": "LigaPro Serie A",
-"es": "LigaPro Serie A",
-"fr": "LigaPro Serie A",
-"it": "LigaPro Serie A",
-"pt": "LigaPro Série A",
-"tr": "Ekvador Ligi"
-},
-"competitionId": "liga_pro_ec",
-"home": "Barcelona SC",
-"homeNames": {
-"ar": "برشلونة جواياكويل",
-"de": "Barcelona SC",
-"en": "Barcelona SC",
-"es": "Barcelona SC",
-"fr": "Barcelona SC",
-"it": "Barcelona SC",
-"pt": "Barcelona SC",
-"tr": "Barcelona SC"
-},
-"id": "football-20261206-barcelona-sc-csd-macara",
-"kickoffUtc": "2026-12-06T21:30:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "barcelona-sc-csd-macara-2026-12-06"
-},
-"es:football-20261206-club-atletico-penarol-liverpool-fc": {
-"lang": "es",
-"m": {
-"away": "Liverpool FC",
-"awayNames": {
-"ar": "ليفربول",
-"de": "Liverpool FC",
-"en": "Liverpool FC",
-"es": "Liverpool FC",
-"fr": "Liverpool FC",
-"it": "Liverpool FC",
-"pt": "Liverpool FC",
-"tr": "Liverpool FC"
-},
-"broadcasts": {
-"AR": [
-"Disney+ Premium",
-"Antel TV Internacional"
-],
-"AT": [
-"Antel TV Internacional"
-],
-"AU": [
-"Antel TV Internacional"
-],
-"BR": [
-"Disney+ Premium",
-"Antel TV Internacional"
-],
-"CH": [
-"Antel TV Internacional"
-],
-"CL": [
-"Disney+ Premium",
-"Antel TV Internacional"
-],
-"CO": [
-"Disney+ Premium",
-"Antel TV Internacional"
-],
-"EC": [
-"Disney+ Premium",
-"Antel TV Internacional"
-],
-"ES": [
-"Antel TV Internacional"
-],
-"JP": [
-"Antel TV Internacional"
-],
-"MX": [
-"Disney+ Premium",
-"Antel TV Internacional"
-],
-"PE": [
-"Antel TV Internacional",
-"Disney+ Premium"
-],
-"PT": [
-"Antel TV Internacional"
-],
-"PY": [
-"Disney+ Premium",
-"Antel TV Internacional"
-],
-"UY": [
-"Antel TV",
-"DSports Uruguay Premium",
-"Disney+ Premium"
-]
-},
-"competition": {
-"ar": "الدوري الأوروغوياني",
-"de": "Uruguayische Liga AUF",
-"en": "Uruguayan Liga AUF",
-"es": "Liga AUF Uruguaya",
-"fr": "Liga AUF uruguayenne",
-"it": "Liga AUF uruguaiana",
-"pt": "Liga AUF Uruguaia",
-"tr": "Uruguay Liga AUF"
-},
-"competitionId": "liga_auf",
-"home": "Club Atletico Penarol",
-"homeNames": {
-"ar": "بينارول",
-"de": "Club Atletico Peñarol",
-"en": "Club Atletico Peñarol",
-"es": "Club Atletico Peñarol",
-"fr": "Club Atletico Peñarol",
-"it": "Club Atletico Peñarol",
-"pt": "Club Atletico Peñarol",
-"tr": "Club Atletico Peñarol"
-},
-"id": "football-20261206-club-atletico-penarol-liverpool-fc",
-"kickoffUtc": "2026-12-06T22:00:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "club-atletico-penarol-liverpool-fc-2026-12-06"
-},
 "es:football-20261206-independiente-medellin-atletico-nacional": {
 "lang": "es",
 "m": {
@@ -3394,142 +2965,6 @@
 "tier": "regional"
 },
 "slug": "once-caldas-santa-fe-2026-12-07"
-},
-"es:football-20261206-river-plate-independiente": {
-"lang": "es",
-"m": {
-"away": "Independiente",
-"awayNames": {
-"ar": "إندبندينتي",
-"de": "Independiente",
-"en": "Independiente",
-"es": "Independiente",
-"fr": "Independiente",
-"it": "Independiente",
-"pt": "Independiente",
-"tr": "Independiente"
-},
-"broadcasts": {
-"AR": [
-"TNT Sports Premium",
-"ESPN Premium",
-"TNT Sports en HBO MAX"
-],
-"AT": [
-"Sportdigital Fussball",
-"Fanatiz",
-"OneFootball PPV",
-"Sportdigital+ App"
-],
-"AU": [
-"Fanatiz"
-],
-"BR": [
-"ESPN 3",
-"Disney+ Premium"
-],
-"CH": [
-"Fanatiz",
-"OneFootball PPV",
-"SI Solocalcio"
-],
-"CL": [
-"ESPN",
-"Disney+ Premium"
-],
-"CO": [
-"ESPN",
-"Fanatiz",
-"Disney+ Premium"
-],
-"DE": [
-"Sportdigital FUSSBALL",
-"Sportdigital+"
-],
-"EC": [
-"ESPN",
-"Fanatiz",
-"Disney+ Premium"
-],
-"ES": [
-"Fanatiz",
-"M+ Liga de Campeones",
-"M+ Vamos",
-"M+ #Vamos Bar"
-],
-"GB": [
-"Premier Sports 2 UK",
-"Premier Sports Player"
-],
-"HR": [
-"Arena Sport 1"
-],
-"JP": [
-"Fanatiz"
-],
-"MX": [
-"ESPN 3",
-"Fanatiz",
-"Disney+ Premium"
-],
-"PE": [
-"ESPN",
-"Fanatiz",
-"Disney+ Premium"
-],
-"PT": [
-"Sport TV 2",
-"Fanatiz"
-],
-"PY": [
-"ESPN",
-"Fanatiz",
-"Disney+ Premium"
-],
-"US": [
-"Fanatiz",
-"FOX Deportes",
-"ViX",
-"Fox Sports online"
-],
-"UY": [
-"ESPN",
-"Fanatiz",
-"Disney+ Premium"
-]
-},
-"competition": {
-"ar": "الدوري الأرجنتيني",
-"de": "Argentinische Primera División",
-"en": "Argentine Primera División",
-"es": "Primera División de Argentina",
-"fr": "Primera División argentine",
-"it": "Primera División argentina",
-"pt": "Primeira Divisão Argentina",
-"tr": "Arjantin Primera División"
-},
-"competitionId": "arg_primera",
-"home": "River Plate",
-"homeNames": {
-"ar": "ريفر بليت",
-"de": "River Plate",
-"en": "River Plate",
-"es": "River Plate",
-"fr": "River Plate",
-"it": "River Plate",
-"pt": "River Plate",
-"tr": "River Plate"
-},
-"id": "football-20261206-river-plate-independiente",
-"kickoffUtc": "2026-12-06T22:00:00Z",
-"sources": [
-"fotmob",
-"kooora"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "river-plate-independiente-2026-12-06"
 },
 "es:football-20261207-al-hilal-al-ain": {
 "lang": "es",
@@ -7989,11 +7424,47 @@
 "tr": "Al-Faisaly"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 8"
+],
+"BH": [
+"beIN Sports MENA 8"
+],
+"DZ": [
+"beIN Sports MENA 8"
+],
+"EG": [
+"beIN Sports MENA 8"
+],
 "ES": [
 "The AFC Hub YouTube"
 ],
+"IQ": [
+"beIN Sports MENA 8"
+],
+"JO": [
+"beIN Sports MENA 8"
+],
+"KW": [
+"beIN Sports MENA 8"
+],
+"LY": [
+"beIN Sports MENA 8"
+],
 "MA": [
 "beIN Sports 8"
+],
+"OM": [
+"beIN Sports MENA 8"
+],
+"QA": [
+"beIN Sports MENA 8"
+],
+"SA": [
+"beIN Sports MENA 8"
+],
+"TN": [
+"beIN Sports MENA 8"
 ]
 },
 "competition": {
@@ -8889,6 +8360,10 @@
 "Play Sports 3",
 "Pickx+ Sports 3"
 ],
+"BH": [
+"beIN Sports MENA 4",
+"TOD TV"
+],
 "BR": [
 "HBO Max"
 ],
@@ -8965,6 +8440,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 4",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -9421,6 +8900,10 @@
 "Play Sports 6",
 "Pickx+ Sports 7"
 ],
+"BH": [
+"beIN Sports MENA 7",
+"TOD TV"
+],
 "BR": [
 "HBO Max"
 ],
@@ -9495,6 +8978,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 7",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -10139,6 +9626,207 @@
 "tier": "regional"
 },
 "slug": "palermo-cremonese-2026-12-09"
+},
+"es:football-20261209-palmeiras-toluca": {
+"lang": "es",
+"m": {
+"away": "Toluca",
+"awayNames": {
+"ar": "تولوكا",
+"de": "Toluca",
+"en": "Toluca",
+"es": "Toluca",
+"fr": "Toluca",
+"it": "Toluca",
+"pt": "Toluca",
+"tr": "Toluca"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"AR": [
+"DAZN App Gratis"
+],
+"AT": [
+"Noch zu bestätigen"
+],
+"AU": [
+"beIN Sports 3"
+],
+"BE": [
+"DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"BR": [
+"SporTV",
+"Rede Globo",
+"CazéTV YouTube",
+"CazeTV"
+],
+"CA": [
+"beIN Sport Canada Espanol"
+],
+"CH": [
+"Noch zu bestätigen"
+],
+"CL": [
+"DAZN App Gratis"
+],
+"CO": [
+"DAZN App Gratis"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"DZ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"EC": [
+"DAZN App Gratis"
+],
+"EG": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"ES": [
+"DAZN",
+"DAZN App Gratis"
+],
+"FR": [
+"beIN Sports 2 (FR)"
+],
+"GB": [
+"DAZN UK",
+"FIFA+ (UK)"
+],
+"GH": [
+"SuperSport 1 Africa"
+],
+"HR": [
+"Arena Sport 1",
+"Arena Sport 3 Croatia",
+"Arena Sport 5 Croatia"
+],
+"IQ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"IT": [
+"DAZN Italia"
+],
+"JO": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"JP": [
+"DAZN"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"MA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"MX": [
+"TUDN",
+"ViX Premium"
+],
+"NG": [
+"SuperSport Kickoff"
+],
+"NL": [
+"DAZN (NL)"
+],
+"NO": [
+"DAZN NO"
+],
+"NZ": [
+"beIN Sports Connect New Zealand"
+],
+"OM": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"PE": [
+"DAZN App Gratis"
+],
+"PT": [
+"Fanatiz"
+],
+"PY": [
+"DAZN App Gratis"
+],
+"QA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"TR": [
+"beIN CONNECT"
+],
+"US": [
+"beIN Sports 3",
+"beIN Sports (US)",
+"beIN Sports en Español (US)",
+"beIN Sports CONNECT (US)"
+],
+"UY": [
+"DAZN App Gratis"
+],
+"ZA": [
+"SuperSport Kickoff"
+]
+},
+"competition": {
+"ar": "FIFA Intercontinental Cup",
+"de": "FIFA Intercontinental Cup",
+"en": "FIFA Intercontinental Cup",
+"es": "FIFA Intercontinental Cup",
+"fr": "FIFA Intercontinental Cup",
+"it": "FIFA Intercontinental Cup",
+"pt": "FIFA Intercontinental Cup",
+"tr": "FIFA Intercontinental Cup"
+},
+"competitionId": "fm_10703",
+"home": "Palmeiras",
+"homeNames": {
+"ar": "بالميراس",
+"de": "Palmeiras",
+"en": "Palmeiras",
+"es": "Palmeiras",
+"fr": "Palmeiras",
+"it": "Palmeiras",
+"pt": "Palmeiras",
+"tr": "Palmeiras"
+},
+"id": "football-20261209-palmeiras-toluca",
+"kickoffUtc": "2026-12-09T17:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "palmeiras-toluca-2026-12-09"
 },
 "es:football-20261209-psv-atletico": {
 "lang": "es",
@@ -11006,6 +10694,170 @@
 },
 "slug": "vfb-stuttgart-lille-osc-2026-12-09"
 },
+"es:football-20261210-atletico-nacional-once-caldas": {
+"lang": "es",
+"m": {
+"away": "Once Caldas",
+"awayNames": {
+"ar": "أونسي كالداس",
+"de": "Once Caldas",
+"en": "Once Caldas",
+"es": "Once Caldas",
+"fr": "Once Caldas",
+"it": "Once Caldas",
+"pt": "Once Caldas",
+"tr": "Once Caldas"
+},
+"broadcasts": {
+"AR": [
+"RCN Nuestra Tele"
+],
+"BR": [
+"RCN Nuestra Tele"
+],
+"CL": [
+"RCN Nuestra Tele"
+],
+"CO": [
+"Win Sports",
+"Win Play"
+],
+"EC": [
+"RCN Nuestra Tele"
+],
+"ES": [
+"RCN Nuestra Tele"
+],
+"MX": [
+"RCN Nuestra Tele"
+],
+"PE": [
+"RCN Nuestra Tele"
+],
+"PT": [
+"Fanatiz"
+],
+"US": [
+"Fanatiz"
+],
+"UY": [
+"RCN Nuestra Tele"
+]
+},
+"competition": {
+"ar": "الدوري الكولومبي",
+"de": "Liga BetPlay DIMAYOR",
+"en": "Liga BetPlay DIMAYOR",
+"es": "Liga BetPlay DIMAYOR",
+"fr": "Liga BetPlay DIMAYOR",
+"it": "Liga BetPlay DIMAYOR",
+"pt": "Liga BetPlay DIMAYOR",
+"tr": "Kolombiya Liga BetPlay"
+},
+"competitionId": "liga_dimayor",
+"home": "Atletico Nacional",
+"homeNames": {
+"ar": "Atlético Nacional",
+"de": "Atlético Nacional",
+"en": "Atlético Nacional",
+"es": "Atlético Nacional",
+"fr": "Atlético Nacional",
+"it": "Atlético Nacional",
+"pt": "Atlético Nacional",
+"tr": "Atlético Nacional"
+},
+"id": "football-20261210-atletico-nacional-once-caldas",
+"kickoffUtc": "2026-12-10T00:30:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "atletico-nacional-once-caldas-2026-12-10"
+},
+"es:football-20261210-santa-fe-independiente-medellin": {
+"lang": "es",
+"m": {
+"away": "Independiente Medellin",
+"awayNames": {
+"ar": "Independiente Medellín",
+"de": "Independiente Medellín",
+"en": "Independiente Medellín",
+"es": "Independiente Medellín",
+"fr": "Independiente Medellín",
+"it": "Independiente Medellín",
+"pt": "Independiente Medellín",
+"tr": "Independiente Medellín"
+},
+"broadcasts": {
+"AR": [
+"RCN Nuestra Tele"
+],
+"BR": [
+"RCN Nuestra Tele"
+],
+"CL": [
+"RCN Nuestra Tele"
+],
+"CO": [
+"Win Fútbol +",
+"Win Play"
+],
+"EC": [
+"RCN Nuestra Tele"
+],
+"ES": [
+"RCN Nuestra Tele"
+],
+"MX": [
+"RCN Nuestra Tele"
+],
+"PE": [
+"RCN Nuestra Tele"
+],
+"PT": [
+"Fanatiz"
+],
+"US": [
+"Fanatiz"
+],
+"UY": [
+"RCN Nuestra Tele"
+]
+},
+"competition": {
+"ar": "الدوري الكولومبي",
+"de": "Liga BetPlay DIMAYOR",
+"en": "Liga BetPlay DIMAYOR",
+"es": "Liga BetPlay DIMAYOR",
+"fr": "Liga BetPlay DIMAYOR",
+"it": "Liga BetPlay DIMAYOR",
+"pt": "Liga BetPlay DIMAYOR",
+"tr": "Kolombiya Liga BetPlay"
+},
+"competitionId": "liga_dimayor",
+"home": "Santa Fe",
+"homeNames": {
+"ar": "سانتا في",
+"de": "Santa Fe",
+"en": "Santa Fe",
+"es": "Santa Fe",
+"fr": "Santa Fe",
+"it": "Santa Fe",
+"pt": "Santa Fe",
+"tr": "Santa Fe"
+},
+"id": "football-20261210-santa-fe-independiente-medellin",
+"kickoffUtc": "2026-12-10T00:30:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "santa-fe-independiente-medellin-2026-12-10"
+},
 "fr:basketball-20261206-cavaliers-magic": {
 "lang": "fr",
 "m": {
@@ -11260,264 +11112,6 @@
 "tier": "global"
 },
 "slug": "cleveland-cavaliers-orlando-magic-2026-12-07"
-},
-"fr:basketball-20261206-jazz-bucks": {
-"lang": "fr",
-"m": {
-"away": "Bucks",
-"awayNames": {
-"ar": "ميلووكي باكس",
-"de": "Milwaukee Bucks",
-"en": "Milwaukee Bucks",
-"es": "Milwaukee Bucks",
-"fr": "Milwaukee Bucks",
-"it": "Milwaukee Bucks",
-"pt": "Milwaukee Bucks",
-"tr": "Milwaukee Bucks"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"AR": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"AT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"AU": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"BE": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"BR": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"CA": [
-"TSN",
-"Sportsnet",
-"Prime Video",
-"NBA League Pass"
-],
-"CH": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"CL": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CO": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CZ": [
-"Nova Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DE": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DZ": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"EC": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"EG": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"ES": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"FR": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GB": [
-"Sky Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GH": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"HR": [
-"Sport Klub",
-"Prime Video",
-"NBA League Pass"
-],
-"IT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"JP": [
-"Lemino",
-"Prime Video",
-"WOWOW"
-],
-"KR": [
-"Coupang Play",
-"Prime Video",
-"NBA League Pass"
-],
-"MA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"MX": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"NG": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"NL": [
-"ESPN",
-"NBA League Pass"
-],
-"NO": [
-"HBO Max",
-"NBA League Pass"
-],
-"NZ": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"PE": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"PT": [
-"Sport TV",
-"Prime Video",
-"NBA League Pass"
-],
-"PY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"QA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SN": [
-"Canal+ Sport",
-"NBA League Pass"
-],
-"TN": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"TR": [
-"S Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"US": [
-"KJZZ-TV",
-"Jazz+",
-"MyMi",
-"Bucks App",
-"NBA League Pass"
-],
-"UY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"ZA": [
-"SuperSport",
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-]
-},
-"competition": {
-"ar": "دوري NBA",
-"de": "NBA",
-"en": "NBA",
-"es": "NBA",
-"fr": "NBA",
-"it": "NBA",
-"pt": "NBA",
-"tr": "NBA"
-},
-"competitionId": "nba",
-"home": "Jazz",
-"homeNames": {
-"ar": "يوتا جاز",
-"de": "Utah Jazz",
-"en": "Utah Jazz",
-"es": "Utah Jazz",
-"fr": "Utah Jazz",
-"it": "Utah Jazz",
-"pt": "Utah Jazz",
-"tr": "Utah Jazz"
-},
-"id": "basketball-20261206-jazz-bucks",
-"kickoffUtc": "2026-12-06T22:00:00Z",
-"sources": [
-"espn"
-],
-"sport": "basketball",
-"tier": "global"
-},
-"slug": "utah-jazz-milwaukee-bucks-2026-12-06"
 },
 "fr:basketball-20261206-knicks-wizards": {
 "lang": "fr",
@@ -17765,6 +17359,10 @@
 "Play Sports 3",
 "Pickx+ Sports 3"
 ],
+"BH": [
+"beIN Sports MENA 4",
+"TOD TV"
+],
 "BR": [
 "HBO Max"
 ],
@@ -17841,6 +17439,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 4",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -17978,6 +17580,10 @@
 "Play Sports 6",
 "Pickx+ Sports 7"
 ],
+"BH": [
+"beIN Sports MENA 7",
+"TOD TV"
+],
 "BR": [
 "HBO Max"
 ],
@@ -18052,6 +17658,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 7",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -18662,12 +18272,19 @@
 "beIN Sports MENA 2",
 "TOD TV"
 ],
+"ES": [
+"DAZN",
+"DAZN App Gratis"
+],
 "FR": [
 "beIN Sports 2 (FR)"
 ],
 "GB": [
 "DAZN UK",
 "FIFA+ (UK)"
+],
+"GH": [
+"SuperSport 1 Africa"
 ],
 "HR": [
 "Arena Sport 1",
@@ -18704,6 +18321,9 @@
 "TUDN",
 "ViX Premium"
 ],
+"NG": [
+"SuperSport Kickoff"
+],
 "NL": [
 "DAZN (NL)"
 ],
@@ -18720,6 +18340,9 @@
 "PE": [
 "DAZN App Gratis"
 ],
+"PT": [
+"Fanatiz"
+],
 "PY": [
 "DAZN App Gratis"
 ],
@@ -18735,6 +18358,9 @@
 "beIN Sports MENA 2",
 "TOD TV"
 ],
+"TR": [
+"beIN CONNECT"
+],
 "US": [
 "beIN Sports 3",
 "beIN Sports (US)",
@@ -18743,6 +18369,9 @@
 ],
 "UY": [
 "DAZN App Gratis"
+],
+"ZA": [
+"SuperSport Kickoff"
 ]
 },
 "competition": {
