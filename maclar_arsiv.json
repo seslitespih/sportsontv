@@ -767,260 +767,6 @@
 },
 "slug": "new-york-knicks-washington-wizards-2026-12-07"
 },
-"es:basketball-20261206-pistons-celtics": {
-"lang": "es",
-"m": {
-"away": "Celtics",
-"awayNames": {
-"ar": "بوسطن سيلتيكس",
-"de": "Boston Celtics",
-"en": "Boston Celtics",
-"es": "Boston Celtics",
-"fr": "Boston Celtics",
-"it": "Boston Celtics",
-"pt": "Boston Celtics",
-"tr": "Boston Celtics"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"AR": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"AT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"AU": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"BE": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"BR": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"CA": [
-"TSN",
-"Sportsnet",
-"Prime Video",
-"NBA League Pass"
-],
-"CH": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"CL": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CO": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CZ": [
-"Nova Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DE": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DZ": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"EC": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"EG": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"ES": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"FR": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GB": [
-"Sky Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GH": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"HR": [
-"Sport Klub",
-"Prime Video",
-"NBA League Pass"
-],
-"IT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"JP": [
-"Lemino",
-"Prime Video",
-"WOWOW"
-],
-"KR": [
-"Coupang Play",
-"Prime Video",
-"NBA League Pass"
-],
-"MA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"MX": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"NG": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"NL": [
-"ESPN",
-"NBA League Pass"
-],
-"NO": [
-"HBO Max",
-"NBA League Pass"
-],
-"NZ": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"PE": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"PT": [
-"Sport TV",
-"Prime Video",
-"NBA League Pass"
-],
-"PY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"QA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SN": [
-"Canal+ Sport",
-"NBA League Pass"
-],
-"TN": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"TR": [
-"S Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"US": [
-"Prime Video"
-],
-"UY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"ZA": [
-"SuperSport",
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-]
-},
-"competition": {
-"ar": "دوري NBA",
-"de": "NBA",
-"en": "NBA",
-"es": "NBA",
-"fr": "NBA",
-"it": "NBA",
-"pt": "NBA",
-"tr": "NBA"
-},
-"competitionId": "nba",
-"home": "Pistons",
-"homeNames": {
-"ar": "ديترويت بيستونز",
-"de": "Detroit Pistons",
-"en": "Detroit Pistons",
-"es": "Detroit Pistons",
-"fr": "Detroit Pistons",
-"it": "Detroit Pistons",
-"pt": "Detroit Pistons",
-"tr": "Detroit Pistons"
-},
-"id": "basketball-20261206-pistons-celtics",
-"kickoffUtc": "2026-12-06T00:30:00Z",
-"sources": [
-"espn"
-],
-"sport": "basketball",
-"tier": "global"
-},
-"slug": "detroit-pistons-boston-celtics-2026-12-06"
-},
 "es:basketball-20261207-nuggets-kings": {
 "lang": "es",
 "m": {
@@ -3385,85 +3131,6 @@
 },
 "slug": "barcelona-sc-csd-macara-2026-12-06"
 },
-"es:football-20261206-bucaramanga-millonarios": {
-"lang": "es",
-"m": {
-"away": "Millonarios",
-"awayNames": {
-"ar": "Millonarios",
-"de": "Millonarios",
-"en": "Millonarios",
-"es": "Millonarios",
-"fr": "Millonarios",
-"it": "Millonarios",
-"pt": "Millonarios",
-"tr": "Millonarios"
-},
-"broadcasts": {
-"AR": [
-"RCN Nuestra Tele"
-],
-"BR": [
-"RCN Nuestra Tele"
-],
-"CL": [
-"RCN Nuestra Tele"
-],
-"CO": [
-"Win Fútbol +",
-"Win Play"
-],
-"EC": [
-"RCN Nuestra Tele"
-],
-"ES": [
-"RCN Nuestra Tele"
-],
-"MX": [
-"RCN Nuestra Tele"
-],
-"PE": [
-"RCN Nuestra Tele"
-],
-"PT": [
-"Fanatiz"
-],
-"UY": [
-"RCN Nuestra Tele"
-]
-},
-"competition": {
-"ar": "الدوري الكولومبي",
-"de": "Liga BetPlay DIMAYOR",
-"en": "Liga BetPlay DIMAYOR",
-"es": "Liga BetPlay DIMAYOR",
-"fr": "Liga BetPlay DIMAYOR",
-"it": "Liga BetPlay DIMAYOR",
-"pt": "Liga BetPlay DIMAYOR",
-"tr": "Kolombiya Liga BetPlay"
-},
-"competitionId": "liga_dimayor",
-"home": "Bucaramanga",
-"homeNames": {
-"ar": "Atlético Bucaramanga",
-"de": "Atlético Bucaramanga",
-"en": "Atlético Bucaramanga",
-"es": "Atlético Bucaramanga",
-"fr": "Atlético Bucaramanga",
-"it": "Atlético Bucaramanga",
-"pt": "Atlético Bucaramanga",
-"tr": "Atlético Bucaramanga"
-},
-"id": "football-20261206-bucaramanga-millonarios",
-"kickoffUtc": "2026-12-06T00:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "atletico-bucaramanga-millonarios-2026-12-06"
-},
 "es:football-20261206-club-atletico-penarol-liverpool-fc": {
 "lang": "es",
 "m": {
@@ -3567,85 +3234,6 @@
 "tier": "regional"
 },
 "slug": "club-atletico-penarol-liverpool-fc-2026-12-06"
-},
-"es:football-20261206-deportivo-cali-america-de-cali": {
-"lang": "es",
-"m": {
-"away": "America de Cali",
-"awayNames": {
-"ar": "América de Cali",
-"de": "América de Cali",
-"en": "América de Cali",
-"es": "América de Cali",
-"fr": "América de Cali",
-"it": "América de Cali",
-"pt": "América de Cali",
-"tr": "América de Cali"
-},
-"broadcasts": {
-"AR": [
-"RCN Nuestra Tele"
-],
-"BR": [
-"RCN Nuestra Tele"
-],
-"CL": [
-"RCN Nuestra Tele"
-],
-"CO": [
-"Win Fútbol +",
-"Win Play"
-],
-"EC": [
-"RCN Nuestra Tele"
-],
-"ES": [
-"RCN Nuestra Tele"
-],
-"MX": [
-"RCN Nuestra Tele"
-],
-"PE": [
-"RCN Nuestra Tele"
-],
-"PT": [
-"Fanatiz"
-],
-"UY": [
-"RCN Nuestra Tele"
-]
-},
-"competition": {
-"ar": "الدوري الكولومبي",
-"de": "Liga BetPlay DIMAYOR",
-"en": "Liga BetPlay DIMAYOR",
-"es": "Liga BetPlay DIMAYOR",
-"fr": "Liga BetPlay DIMAYOR",
-"it": "Liga BetPlay DIMAYOR",
-"pt": "Liga BetPlay DIMAYOR",
-"tr": "Kolombiya Liga BetPlay"
-},
-"competitionId": "liga_dimayor",
-"home": "Deportivo Cali",
-"homeNames": {
-"ar": "ديبورتيفو كالي",
-"de": "Deportivo Cali",
-"en": "Deportivo Cali",
-"es": "Deportivo Cali",
-"fr": "Deportivo Cali",
-"it": "Deportivo Cali",
-"pt": "Deportivo Cali",
-"tr": "Deportivo Cali"
-},
-"id": "football-20261206-deportivo-cali-america-de-cali",
-"kickoffUtc": "2026-12-06T00:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "deportivo-cali-america-de-cali-2026-12-06"
 },
 "es:football-20261206-independiente-medellin-atletico-nacional": {
 "lang": "es",
@@ -8455,14 +8043,51 @@
 "tr": "Al-Taawoun"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 3"
+],
+"BH": [
+"beIN Sports MENA 3"
+],
+"DZ": [
+"beIN Sports MENA 3"
+],
+"EG": [
+"beIN Sports MENA 3"
+],
 "ES": [
 "The AFC Hub YouTube"
+],
+"IQ": [
+"beIN Sports MENA 3"
+],
+"JO": [
+"beIN Sports MENA 3"
 ],
 "JP": [
 "DAZN"
 ],
+"KW": [
+"beIN Sports MENA 3"
+],
+"LY": [
+"beIN Sports MENA 3"
+],
 "MA": [
 "beIN Sports 3"
+],
+"OM": [
+"beIN Sports MENA 3"
+],
+"QA": [
+"beIN Sports MENA 3",
+"ALKASS Five"
+],
+"SA": [
+"beIN Sports MENA 3"
+],
+"TN": [
+"beIN Sports MENA 3"
 ]
 },
 "competition": {
@@ -8629,6 +8254,10 @@
 "VTM GO",
 "VTM 2"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "HBO Max"
 ],
@@ -8714,6 +8343,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -8853,6 +8486,9 @@
 "Play Sports 3",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 4"
+],
 "BR": [
 "TNT",
 "HBO Max"
@@ -8934,6 +8570,9 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 4"
 ],
 "LY": [
 "beIN Sports"
@@ -9992,6 +9631,9 @@
 "Play Sports 7",
 "Pickx+ Sports 8"
 ],
+"BH": [
+"beIN Sports MENA 8"
+],
 "BR": [
 "HBO Max"
 ],
@@ -10066,6 +9708,9 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 8"
 ],
 "LY": [
 "beIN Sports"
@@ -10203,6 +9848,9 @@
 "Play Sports",
 "Play Sports 4"
 ],
+"BH": [
+"beIN Sports MENA 3"
+],
 "BR": [
 "TNT",
 "TNT Sports YouTube",
@@ -10285,6 +9933,9 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 3"
 ],
 "LY": [
 "beIN Sports"
@@ -10525,6 +10176,10 @@
 "Pickx+ Sports 4",
 "Play Sports 5"
 ],
+"BH": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "BR": [
 "Space",
 "HBO Max"
@@ -10605,6 +10260,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -10943,6 +10602,10 @@
 "Play Sports 4",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "BR": [
 "Space",
 "HBO Max"
@@ -11021,6 +10684,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -11156,6 +10823,10 @@
 "BE": [
 "Pickx+ Sports 6"
 ],
+"BH": [
+"beIN Sports MENA 6",
+"TOD TV"
+],
 "BR": [
 "HBO Max"
 ],
@@ -11232,6 +10903,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 6",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -12098,260 +11773,6 @@
 "tier": "global"
 },
 "slug": "new-york-knicks-washington-wizards-2026-12-07"
-},
-"fr:basketball-20261206-pistons-celtics": {
-"lang": "fr",
-"m": {
-"away": "Celtics",
-"awayNames": {
-"ar": "بوسطن سيلتيكس",
-"de": "Boston Celtics",
-"en": "Boston Celtics",
-"es": "Boston Celtics",
-"fr": "Boston Celtics",
-"it": "Boston Celtics",
-"pt": "Boston Celtics",
-"tr": "Boston Celtics"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"AR": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"AT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"AU": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"BE": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"BR": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"CA": [
-"TSN",
-"Sportsnet",
-"Prime Video",
-"NBA League Pass"
-],
-"CH": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"CL": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CO": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CZ": [
-"Nova Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DE": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DZ": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"EC": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"EG": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"ES": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"FR": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GB": [
-"Sky Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GH": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"HR": [
-"Sport Klub",
-"Prime Video",
-"NBA League Pass"
-],
-"IT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"JP": [
-"Lemino",
-"Prime Video",
-"WOWOW"
-],
-"KR": [
-"Coupang Play",
-"Prime Video",
-"NBA League Pass"
-],
-"MA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"MX": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"NG": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"NL": [
-"ESPN",
-"NBA League Pass"
-],
-"NO": [
-"HBO Max",
-"NBA League Pass"
-],
-"NZ": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"PE": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"PT": [
-"Sport TV",
-"Prime Video",
-"NBA League Pass"
-],
-"PY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"QA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SN": [
-"Canal+ Sport",
-"NBA League Pass"
-],
-"TN": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"TR": [
-"S Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"US": [
-"Prime Video"
-],
-"UY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"ZA": [
-"SuperSport",
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-]
-},
-"competition": {
-"ar": "دوري NBA",
-"de": "NBA",
-"en": "NBA",
-"es": "NBA",
-"fr": "NBA",
-"it": "NBA",
-"pt": "NBA",
-"tr": "NBA"
-},
-"competitionId": "nba",
-"home": "Pistons",
-"homeNames": {
-"ar": "ديترويت بيستونز",
-"de": "Detroit Pistons",
-"en": "Detroit Pistons",
-"es": "Detroit Pistons",
-"fr": "Detroit Pistons",
-"it": "Detroit Pistons",
-"pt": "Detroit Pistons",
-"tr": "Detroit Pistons"
-},
-"id": "basketball-20261206-pistons-celtics",
-"kickoffUtc": "2026-12-06T00:30:00Z",
-"sources": [
-"espn"
-],
-"sport": "basketball",
-"tier": "global"
-},
-"slug": "detroit-pistons-boston-celtics-2026-12-06"
 },
 "fr:basketball-20261207-nuggets-kings": {
 "lang": "fr",
@@ -14649,135 +14070,6 @@
 "tier": "global"
 },
 "slug": "atlanta-hawks-boston-celtics-2026-12-09"
-},
-"fr:football-20261206-new-england-revolution-columbus-crew": {
-"lang": "fr",
-"m": {
-"away": "Columbus Crew",
-"awayNames": {
-"ar": "Columbus Crew",
-"de": "Columbus Crew",
-"en": "Columbus Crew",
-"es": "Columbus Crew",
-"fr": "Columbus Crew",
-"it": "Columbus Crew",
-"pt": "Columbus Crew",
-"tr": "Columbus Crew"
-},
-"broadcasts": {
-"AR": [
-"Apple TV"
-],
-"BE": [
-"Apple TV (BE)"
-],
-"BR": [
-"Apple TV"
-],
-"CA": [
-"TSN2",
-"RDS 2",
-"TSN",
-"RDS"
-],
-"CL": [
-"Apple TV"
-],
-"CO": [
-"Apple TV"
-],
-"CZ": [
-"Apple TV"
-],
-"DE": [
-"Apple TV (DE)"
-],
-"EC": [
-"Apple TV"
-],
-"FR": [
-"Apple TV (FR)"
-],
-"GB": [
-"Apple TV (UK)"
-],
-"GH": [
-"MLS Pass on Apple TV"
-],
-"HR": [
-"Apple TV"
-],
-"IT": [
-"Apple TV (IT)"
-],
-"KR": [
-"MLS Pass on Apple TV"
-],
-"MA": [
-"Apple TV"
-],
-"MX": [
-"Apple TV"
-],
-"NG": [
-"Apple TV"
-],
-"NL": [
-"Apple TV (NL)"
-],
-"NO": [
-"Apple TV (NO)"
-],
-"NZ": [
-"MLS Pass on Apple TV"
-],
-"PE": [
-"Apple TV"
-],
-"PY": [
-"Apple TV"
-],
-"TR": [
-"Apple TV"
-],
-"US": [
-"Apple TV (US)"
-],
-"ZA": [
-"Apple TV"
-]
-},
-"competition": {
-"ar": "الدوري الأمريكي (MLS)",
-"de": "MLS",
-"en": "MLS",
-"es": "MLS",
-"fr": "MLS",
-"it": "MLS",
-"pt": "MLS",
-"tr": "MLS"
-},
-"competitionId": "mls",
-"home": "New England Revolution",
-"homeNames": {
-"ar": "نيو إنغلاند ريفولوشن",
-"de": "New England Revolution",
-"en": "New England Revolution",
-"es": "New England Revolution",
-"fr": "New England Revolution",
-"it": "New England Revolution",
-"pt": "New England Revolution",
-"tr": "New England Revolution"
-},
-"id": "football-20261206-new-england-revolution-columbus-crew",
-"kickoffUtc": "2026-12-06T00:30:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "new-england-revolution-columbus-crew-2026-12-06"
 },
 "fr:football-20261206-vancouver-whitecaps-san-jose-earthquakes": {
 "lang": "fr",
@@ -18012,6 +17304,10 @@
 "VTM GO",
 "VTM 2"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "HBO Max"
 ],
@@ -18097,6 +17393,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -18236,6 +17536,9 @@
 "Play Sports 3",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 4"
+],
 "BR": [
 "TNT",
 "HBO Max"
@@ -18317,6 +17620,9 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 4"
 ],
 "LY": [
 "beIN Sports"
@@ -18882,6 +18188,9 @@
 "Play Sports 7",
 "Pickx+ Sports 8"
 ],
+"BH": [
+"beIN Sports MENA 8"
+],
 "BR": [
 "HBO Max"
 ],
@@ -18956,6 +18265,9 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 8"
 ],
 "LY": [
 "beIN Sports"
@@ -19093,6 +18405,9 @@
 "Play Sports",
 "Play Sports 4"
 ],
+"BH": [
+"beIN Sports MENA 3"
+],
 "BR": [
 "TNT",
 "TNT Sports YouTube",
@@ -19175,6 +18490,9 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 3"
 ],
 "LY": [
 "beIN Sports"
@@ -19292,6 +18610,10 @@
 "tr": "Toluca"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "AR": [
 "DAZN App Gratis"
 ],
@@ -19303,6 +18625,10 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "BR": [
 "SporTV",
@@ -19325,8 +18651,16 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "EC": [
 "DAZN App Gratis"
+],
+"EG": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "FR": [
 "beIN Sports 2 (FR)"
@@ -19340,11 +18674,31 @@
 "Arena Sport 3 Croatia",
 "Arena Sport 5 Croatia"
 ],
+"IQ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"MA": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "MX": [
 "TUDN",
@@ -19359,11 +18713,27 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "PE": [
 "DAZN App Gratis"
 ],
 "PY": [
 "DAZN App Gratis"
+],
+"QA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "US": [
 "beIN Sports 3",
@@ -19442,6 +18812,10 @@
 "Play Sports",
 "Pickx+ Sports 4",
 "Play Sports 5"
+],
+"BH": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "BR": [
 "Space",
@@ -19523,6 +18897,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -19861,6 +19239,10 @@
 "Play Sports 4",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "BR": [
 "Space",
 "HBO Max"
@@ -19939,6 +19321,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -20056,11 +19442,19 @@
 "tr": "Burnley"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 9",
+"TOD TV"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AU": [
 "beIN Sports 3"
+],
+"BH": [
+"beIN Sports MENA 9",
+"TOD TV"
 ],
 "BR": [
 "ESPN 4",
@@ -20075,8 +19469,16 @@
 "CO": [
 "Disney+ Premium"
 ],
+"DZ": [
+"beIN Sports MENA 9",
+"TOD TV"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"beIN Sports MENA 9",
+"TOD TV"
 ],
 "FR": [
 "beIN Sports MAX 4 (FR)"
@@ -20093,8 +19495,24 @@
 "HR": [
 "Arena Sport 9 Croatia"
 ],
+"IQ": [
+"beIN Sports MENA 9",
+"TOD TV"
+],
+"JO": [
+"beIN Sports MENA 9",
+"TOD TV"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MENA 9",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 9",
+"TOD TV"
 ],
 "MA": [
 "beIN Sports English 2",
@@ -20118,6 +19536,10 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 9",
+"TOD TV"
+],
 "PE": [
 "Disney+ Premium"
 ],
@@ -20126,6 +19548,18 @@
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 9",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 9",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 9",
+"TOD TV"
 ],
 "TR": [
 "S Sport Plus"
@@ -20205,6 +19639,10 @@
 "BE": [
 "Pickx+ Sports 6"
 ],
+"BH": [
+"beIN Sports MENA 6",
+"TOD TV"
+],
 "BR": [
 "HBO Max"
 ],
@@ -20281,6 +19719,10 @@
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"beIN Sports MENA 6",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"

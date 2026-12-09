@@ -528,20 +528,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://sportstvtoday.com/ar/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sportstvtoday.com/about/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/es/partido/atletico-bucaramanga-millonarios-2026-12-06/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/deportivo-cali-america-de-cali-2026-12-06/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/detroit-pistons-boston-celtics-2026-12-06/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/detroit-pistons-boston-celtics-2026-12-06/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/detroit-pistons-boston-celtics-2026-12-06/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/detroit-pistons-boston-celtics-2026-12-06/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/detroit-pistons-boston-celtics-2026-12-06/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/detroit-pistons-boston-celtics-2026-12-06/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/new-england-revolution-columbus-crew-2026-12-06/</loc>
-  </url>
   <url><loc>https://sportstvtoday.com/es/partido/barcelona-sc-csd-macara-2026-12-06/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/utah-jazz-milwaukee-bucks-2026-12-06/</loc>
@@ -798,27 +784,19 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/real-betis-como-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/real-betis-como-2026-12-09/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/fr/match/real-betis-como-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/real-betis-como-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/real-betis-como-2026-12-09/"/>
-  </url>
   <url><loc>https://sportstvtoday.com/es/partido/slovan-bratislava-shakhtar-donetsk-2026-12-09/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/slovan-bratislava-shakhtar-donetsk-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/slovan-bratislava-chakhtar-donetsk-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/real-betis-como-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/real-betis-como-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/real-betis-como-2026-12-09/"/>
   </url>
   <url><loc>https://sportstvtoday.com/fr/match/slovan-bratislava-chakhtar-donetsk-2026-12-09/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/slovan-bratislava-shakhtar-donetsk-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/slovan-bratislava-chakhtar-donetsk-2026-12-09/"/>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/hellas-verona-avellino-2026-12-09/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/rayo-vallecano-athletic-club-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/rayo-vallecano-athletic-club-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/rayo-vallecano-athletic-club-2026-12-09/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/rayo-vallecano-athletic-club-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/rayo-vallecano-athletic-club-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/rayo-vallecano-athletic-club-2026-12-09/"/>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/arezzo-cesena-2026-12-09/</loc>
   </url>
@@ -828,59 +806,29 @@
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/palermo-cremonese-2026-12-09/</loc>
   </url>
-  <url><loc>https://sportstvtoday.com/fr/match/southampton-burnley-2026-12-09/</loc>
+  <url><loc>https://sportstvtoday.com/es/partido/rayo-vallecano-athletic-club-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/rayo-vallecano-athletic-club-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/rayo-vallecano-athletic-club-2026-12-09/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/es/partido/fc-andorra-mallorca-2026-12-09/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/castellon-eibar-2026-12-09/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/granada-cd-tenerife-2026-12-09/</loc>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/liverpool-fc-porto-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/liverpool-fc-porto-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/liverpool-fc-porto-2026-12-09/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/liverpool-fc-porto-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/liverpool-fc-porto-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/liverpool-fc-porto-2026-12-09/"/>
+  <url><loc>https://sportstvtoday.com/fr/match/rayo-vallecano-athletic-club-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/rayo-vallecano-athletic-club-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/rayo-vallecano-athletic-club-2026-12-09/"/>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/arsenal-real-madrid-2026-12-09/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/arsenal-real-madrid-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/arsenal-real-madrid-2026-12-09/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/fr/match/arsenal-real-madrid-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/arsenal-real-madrid-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/arsenal-real-madrid-2026-12-09/"/>
+  <url><loc>https://sportstvtoday.com/es/partido/castellon-eibar-2026-12-09/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/borussia-dortmund-inter-de-milan-2026-12-09/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/borussia-dortmund-inter-de-milan-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/borussia-dortmund-inter-milan-2026-12-09/"/>
   </url>
-  <url><loc>https://sportstvtoday.com/fr/match/borussia-dortmund-inter-milan-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/borussia-dortmund-inter-de-milan-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/borussia-dortmund-inter-milan-2026-12-09/"/>
+  <url><loc>https://sportstvtoday.com/es/partido/fc-andorra-mallorca-2026-12-09/</loc>
   </url>
-  <url><loc>https://sportstvtoday.com/es/partido/psv-eindhoven-atletico-de-madrid-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/psv-eindhoven-atletico-de-madrid-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/psv-eindhoven-atletico-madrid-2026-12-09/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/psv-eindhoven-atletico-madrid-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/psv-eindhoven-atletico-de-madrid-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/psv-eindhoven-atletico-madrid-2026-12-09/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/es/partido/vfb-stuttgart-lille-osc-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/vfb-stuttgart-lille-osc-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/vfb-stuttgart-lille-osc-2026-12-09/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/vfb-stuttgart-lille-osc-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/vfb-stuttgart-lille-osc-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/vfb-stuttgart-lille-osc-2026-12-09/"/>
+  <url><loc>https://sportstvtoday.com/es/partido/granada-cd-tenerife-2026-12-09/</loc>
   </url>
   <url><loc>https://sportstvtoday.com/es/partido/lask-fenerbahce-2026-12-09/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/lask-fenerbahce-2026-12-09/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/lask-fenerbahce-2026-12-09/"/>
-  </url>
-  <url><loc>https://sportstvtoday.com/fr/match/lask-fenerbahce-2026-12-09/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/lask-fenerbahce-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/lask-fenerbahce-2026-12-09/"/>
   </url>
@@ -888,9 +836,47 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/lens-bodo-glimt-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/rc-lens-bodo-glimt-2026-12-09/"/>
   </url>
+  <url><loc>https://sportstvtoday.com/es/partido/liverpool-fc-porto-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/liverpool-fc-porto-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/liverpool-fc-porto-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/psv-eindhoven-atletico-de-madrid-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/psv-eindhoven-atletico-de-madrid-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/psv-eindhoven-atletico-madrid-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/es/partido/vfb-stuttgart-lille-osc-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/vfb-stuttgart-lille-osc-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/vfb-stuttgart-lille-osc-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/arsenal-real-madrid-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/arsenal-real-madrid-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/arsenal-real-madrid-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/borussia-dortmund-inter-milan-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/borussia-dortmund-inter-de-milan-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/borussia-dortmund-inter-milan-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/lask-fenerbahce-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/lask-fenerbahce-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/lask-fenerbahce-2026-12-09/"/>
+  </url>
   <url><loc>https://sportstvtoday.com/fr/match/rc-lens-bodo-glimt-2026-12-09/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/lens-bodo-glimt-2026-12-09/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/rc-lens-bodo-glimt-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/liverpool-fc-porto-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/liverpool-fc-porto-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/liverpool-fc-porto-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/psv-eindhoven-atletico-madrid-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/psv-eindhoven-atletico-de-madrid-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/psv-eindhoven-atletico-madrid-2026-12-09/"/>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/southampton-burnley-2026-12-09/</loc>
+  </url>
+  <url><loc>https://sportstvtoday.com/fr/match/vfb-stuttgart-lille-osc-2026-12-09/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/partido/vfb-stuttgart-lille-osc-2026-12-09/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sportstvtoday.com/fr/match/vfb-stuttgart-lille-osc-2026-12-09/"/>
   </url>
   <url><loc>https://sportstvtoday.com/es/laliga/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://sportstvtoday.com/es/laliga/"/>
