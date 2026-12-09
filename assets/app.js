@@ -80,6 +80,18 @@
     ar:{res:"نتائج «{q}»: {n}",none:"لا توجد مباراة اليوم لـ«{q}».",hint:"نبحث في مباريات اليوم والليلة.",all:"عرض كل مباريات اليوم",clear:"مسح البحث"}
   };
   var qt = QT[LANG] || QT.en;
+  // Favori takım metinleri. {n} = takım adı.
+  var FT = {
+    en:{mine:"My teams",all:"All matches",noplay:"Your teams aren't playing today.",app:"Get the app to be notified on match day:",add:"Add to my teams",del:"Remove from my teams",added:"{n} added to your teams",removed:"{n} removed from your teams",sug:"Add to your teams, they'll show at the top on match day:"},
+    tr:{mine:"Takımlarım",all:"Tüm maçlar",noplay:"Takımların bugün oynamıyor.",app:"Maç günü haber almak için uygulamayı indir:",add:"Takımlarıma ekle",del:"Takımlarımdan çıkar",added:"{n} takımlarına eklendi",removed:"{n} takımlarından çıkarıldı",sug:"Takımlarına ekle, oynadığı gün en üstte görünsün:"},
+    de:{mine:"Meine Teams",all:"Alle Spiele",noplay:"Deine Teams spielen heute nicht.",app:"Hol dir die App für eine Erinnerung am Spieltag:",add:"Zu meinen Teams",del:"Aus meinen Teams entfernen",added:"{n} zu deinen Teams hinzugefügt",removed:"{n} aus deinen Teams entfernt",sug:"Zu deinen Teams hinzufügen – am Spieltag stehen sie oben:"},
+    es:{mine:"Mis equipos",all:"Todos los partidos",noplay:"Tus equipos no juegan hoy.",app:"Descarga la app para recibir un aviso el día del partido:",add:"Añadir a mis equipos",del:"Quitar de mis equipos",added:"{n} añadido a tus equipos",removed:"{n} quitado de tus equipos",sug:"Añádelo a tus equipos y aparecerá arriba el día del partido:"},
+    fr:{mine:"Mes équipes",all:"Tous les matchs",noplay:"Vos équipes ne jouent pas aujourd'hui.",app:"Téléchargez l'appli pour être prévenu le jour du match :",add:"Ajouter à mes équipes",del:"Retirer de mes équipes",added:"{n} ajouté à vos équipes",removed:"{n} retiré de vos équipes",sug:"Ajoutez-la à vos équipes, elle apparaîtra en haut le jour du match :"},
+    it:{mine:"Le mie squadre",all:"Tutte le partite",noplay:"Le tue squadre oggi non giocano.",app:"Scarica l'app per un avviso il giorno della partita:",add:"Aggiungi alle mie squadre",del:"Rimuovi dalle mie squadre",added:"{n} aggiunta alle tue squadre",removed:"{n} rimossa dalle tue squadre",sug:"Aggiungila alle tue squadre, il giorno della partita sarà in cima:"},
+    pt:{mine:"Meus times",all:"Todos os jogos",noplay:"Seus times não jogam hoje.",app:"Baixe o app para ser avisado no dia do jogo:",add:"Adicionar aos meus times",del:"Remover dos meus times",added:"{n} adicionado aos seus times",removed:"{n} removido dos seus times",sug:"Adicione aos seus times, no dia do jogo ele aparece no topo:"},
+    ar:{mine:"فرقي",all:"كل المباريات",noplay:"فرقك لا تلعب اليوم.",app:"نزّل التطبيق لتصلك تنبيهات يوم المباراة:",add:"أضف إلى فرقي",del:"أزل من فرقي",added:"تمت إضافة {n} إلى فرقك",removed:"تمت إزالة {n} من فرقك",sug:"أضفه إلى فرقك ليظهر في الأعلى يوم المباراة:"}
+  };
+  var ft = FT[LANG] || FT.en;
 
   // Remember an explicit language choice so the root page stops auto-redirecting.
   window.sotSetLang = function (sel) {
@@ -94,7 +106,8 @@
     tv:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13" rx="2.2"/><path d="M8 3.5l4 3.5 4-3.5"/></svg>',
     clock:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 1.9"/></svg>',
     bell:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.5 1.8 5.5 2 6H4c.2-.5 2-1.5 2-6z"/><path d="M10.2 20a2 2 0 0 0 3.6 0"/></svg>',
-    search:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>'
+    search:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>',
+    star:'<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>'
   };
 
   function flag(cc){ return cc.replace(/./g, function(c){ return String.fromCodePoint(127397 + c.charCodeAt(0)); }); }
@@ -174,14 +187,18 @@
   function names(m){ return { home:pick(m.homeNames, m.home), away:pick(m.awayNames, m.away) }; }
 
   // Yalnızca ziyaretçinin ülkesinin kanalını gösterir (dil→ülke; TR sayfası → Türkiye).
-  function matchCard(m, idx){
+  // sec: kartın bulunduğu bölüm ("f" Takımlarım, "r" ana liste). Yıldıza
+  // basınca sayfa kaymasın diye aynı kartı yeniden çizimden sonra bulmakta kullanılır.
+  function matchCard(m, idx, sec){
     var d = new Date(m.kickoffUtc), n = names(m);
     var comp = esc(pick(m.competition, m.competitionId || ""));
     var color = SPORT_COLOR[m.sport] || "#8892a6";
     var st = statusOf(m);
     var chans = (m.broadcasts && m.broadcasts[state.country]) || null;
     var left = '<div class="time"><div class="hm">'+fmtTime.format(d)+'</div><div class="day">'+fmtDay.format(d)+'</div></div>';
-    var teams = '<span>'+esc(n.home)+'</span><span class="vs">'+t.vs+'</span><span>'+esc(n.away)+'</span>';
+    var sp = m.sport || "football";
+    var teams = '<span class="tm">'+esc(n.home)+starBtn(teamKey(m.home), sp, n.home)+'</span><span class="vs">'+t.vs+'</span>'
+      + '<span class="tm">'+esc(n.away)+starBtn(teamKey(m.away), sp, n.away)+'</span>';
     var chanHtml = chans && chans.length
       ? '<span class="chan"><span class="cic">'+IC.tv+'</span>'+esc(chans.join(" · "))+'</span>'
       : '<span class="chan none">'+t.none+'</span>';
@@ -190,7 +207,7 @@
       '<div class="remind"><button class="rbtn" data-idx="'+idx+'" type="button">'+IC.bell+'<span>'+t.remind+'</span></button>'
       + '<div class="rmenu" hidden><a class="ritem gcal" target="_blank" rel="noopener">'+t.gcal+'</a>'
       + '<a class="ritem ics">'+t.ics+'</a></div></div>';
-    return '<article class="card">'+left
+    return '<article class="card" data-key="'+esc((m.id || idx) + '|' + (sec || 'r'))+'">'+left
       + '<div class="mid"><div class="teams">'+teams+'</div>'
       + '<div class="comp"><span class="sdot" style="background:'+color+'"></span>'+comp+'</div></div>'
       + '<div class="right">'+liveTag+chanHtml+remind+'</div></article>';
@@ -313,16 +330,17 @@
     return s.replace("{q}", function(){ return q; }).replace("{n}", function(){ return String(n); });
   }
   function renderSearch(box){
-    var list = search(state.q), qs = esc(state.q.trim());
+    var list = search(state.q), qs = esc(state.q.trim()), sug = suggestHtml(state.q);
     state.view = list;
     if (!list.length){
-      box.innerHTML = '<div class="state">' + IC.search + '<p>' + fill(qt.none, qs) + '</p>'
+      box.innerHTML = sug + '<div class="state">' + IC.search + '<p>' + fill(qt.none, qs) + '</p>'
         + '<p class="qhint">' + qt.hint + '</p>'
         + '<button class="tab" type="button" id="qall">' + esc(qt.all) + '</button></div>';
       $("#qall").addEventListener("click", function(){ setQuery(""); });
       return;
     }
-    box.innerHTML = '<p class="qinfo">' + fill(qt.res, qs, list.length) + '</p>' + list.map(matchCard).join("");
+    box.innerHTML = sug + '<p class="qinfo">' + fill(qt.res, qs, list.length) + '</p>'
+      + list.map(function(m, i){ return matchCard(m, i, "r"); }).join("");
     wireReminders();
   }
 
@@ -367,6 +385,138 @@
     try { var q0 = new URL(location.href).searchParams.get("q"); if (q0) setQuery(q0); } catch (e) {}
   }
 
+  // ── Favori takımlar (Ara 2026) ───────────────────────────
+  // Uygulamadaki "Takımlar" sekmesinin site karşılığı. Üyelik yok: seçimler bu
+  // tarayıcıda (localStorage "sot_favs") durur. Takım kimliği uygulamayla aynı
+  // kuralla bulunur (dailyMatchService.takimKimligi): ad sadeleştirilir, sonra
+  // uygulamanın takım listesindeki (assets/teams.json) kimliğe ya da takma ada
+  // çevrilir. Eşleşmede dal da tutmalı: futbolda Fenerbahçe seçen, basketbol
+  // maçını "Fenerbahçe" diye yazılmış görse bile listesine almasın.
+  var TEAMS = [], TEAM = Object.create(null), TAKMA = Object.create(null), teamsP = null;
+  var favs = (function(){
+    try {
+      var a = JSON.parse(localStorage.getItem("sot_favs") || "[]");
+      return Array.isArray(a) ? a.filter(function(f){ return f && typeof f.k === "string" && f.k && typeof f.s === "string"; }) : [];
+    } catch (e) { return []; }
+  })();
+  function saveFavs(){ try { localStorage.setItem("sot_favs", JSON.stringify(favs)); } catch (e) {} }
+  // Uygulamadaki norm(): yalnız a-z0-9, en çok 22 harf
+  function compact(s){ var n = norm(s), c = n.replace(/[^a-z0-9]/g, ""); return (c || n.replace(/ /g, "")).slice(0, 22); }
+  function teamKey(ad){ var n = compact(ad); return TEAM[n] ? n : (TAKMA[n] || n); }
+  function indexTeams(list){
+    if (!Array.isArray(list)) return;
+    TEAMS = list; TEAM = Object.create(null); TAKMA = Object.create(null);
+    list.forEach(function(tm){ TEAM[tm.i] = tm; });
+    list.forEach(function(tm){
+      [].concat(tm.a || [], [tm.n], vals(tm.l)).forEach(function(a){
+        var n = compact(a);
+        if (n.length >= 3 && !(n in TAKMA)) TAKMA[n] = tm.i;
+      });
+    });
+  }
+  function loadTeams(){
+    if (!teamsP) teamsP = fetch("/assets/teams.json").then(function(r){ return r.ok ? r.json() : []; })
+      .then(indexTeams).catch(function(){});
+    return teamsP;
+  }
+  function favIdx(k, s){ for (var i = 0; i < favs.length; i++) if (favs[i].k === k && favs[i].s === s) return i; return -1; }
+  function isFavMatch(m){
+    var s = m.sport || "football";
+    return favIdx(teamKey(m.home), s) >= 0 || favIdx(teamKey(m.away), s) >= 0;
+  }
+  function favName(f){ var tm = TEAM[f.k]; return tm ? ((tm.l && tm.l[LANG]) || tm.n) : f.n; }
+  function favAttrs(k, s, ad, on){
+    return ' data-fav="1" data-k="' + esc(k) + '" data-s="' + esc(s) + '" data-n="' + esc(ad) + '" aria-pressed="' + on + '"'
+      + ' aria-label="' + esc(ad + ": " + (on ? ft.del : ft.add)) + '" title="' + esc(on ? ft.del : ft.add) + '"';
+  }
+  function starBtn(k, s, ad){ return '<button type="button" class="fav"' + favAttrs(k, s, ad, favIdx(k, s) >= 0) + '>' + IC.star + '</button>'; }
+  function sportTag(s){ return s !== "football" ? ' <small>' + esc(t[s] || s) + '</small>' : ''; }
+
+  function toggleFav(k, s, n){
+    var i = favIdx(k, s), ad;
+    if (i >= 0) { ad = favName(favs[i]); favs.splice(i, 1); toast(fill(ft.removed, "", ad)); }
+    else { favs.push({ k:k, s:s, n:n }); ad = favName(favs[favs.length - 1]); toast(fill(ft.added, "", ad)); }
+    saveFavs();
+    // Hangi takımlar seçiliyor? GA4'te fav_add / fav_remove
+    try { if (typeof window.gtag === "function") window.gtag("event", i >= 0 ? "fav_remove" : "fav_add", { team: k, sport: s }); } catch (e) {}
+  }
+  function storeLinks(){
+    var a = document.querySelectorAll(".cta a.store");
+    if (a.length < 2) return "";
+    return ' <a href="' + esc(a[0].href) + '" rel="nofollow">App Store</a> · <a href="' + esc(a[1].href) + '" rel="nofollow">Google Play</a>';
+  }
+  function favBar(oynuyor){
+    var chips = favs.map(function(f){
+      var ad = favName(f);
+      return '<button type="button" class="chip on"' + favAttrs(f.k, f.s, ad, true) + '>' + esc(ad) + sportTag(f.s)
+        + '<span class="x" aria-hidden="true">&times;</span></button>';
+    }).join("");
+    // Takımlar bugün oynamıyorsa: uygulama maç günü haber verir — sitenin asıl amacı
+    var not = oynuyor ? "" : '<p class="fnote">' + esc(ft.noplay) + " " + esc(ft.app) + storeLinks() + '</p>';
+    return '<div class="favbar"><h2 class="fbh">' + IC.star + '<span>' + esc(ft.mine) + '</span></h2>'
+      + '<div class="chips">' + chips + '</div>' + not + '</div>';
+  }
+  // Aramada takım önerisi: bugün oynamayan takım da buradan eklenir ("fene" → Fenerbahçe)
+  function teamSuggest(q){
+    var toks = norm(q).split(" ").filter(Boolean);
+    if (!TEAMS.length || !toks.length) return [];
+    if (toks.join("").length < 3 && !toks.some(function(tk){ return ALIAS[tk]; })) return [];
+    var out = [];
+    TEAMS.forEach(function(tm){
+      if (tm._h == null) tm._h = " " + norm([tm.n].concat(vals(tm.l), tm.a || []).join(" ")) + " ";
+      for (var i = 0; i < toks.length; i++) if (!hit(tm._h, toks[i])) return;
+      out.push({ tm:tm, s:(ALIAS[toks[0]] || tm._h.indexOf(" " + toks[0]) >= 0 ? 0 : 1) });
+    });
+    out.sort(function(a, b){ return a.s - b.s || a.tm.n.localeCompare(b.tm.n); });
+    return out.slice(0, 6).map(function(o){ return o.tm; });
+  }
+  function suggestHtml(q){
+    var list = teamSuggest(q);
+    if (!list.length) return "";
+    var chips = list.map(function(tm){
+      var s = tm.s || "football", ad = (tm.l && tm.l[LANG]) || tm.n, on = favIdx(tm.i, s) >= 0;
+      return '<button type="button" class="chip' + (on ? ' on' : '') + '"' + favAttrs(tm.i, s, ad, on) + '>' + IC.star + esc(ad) + sportTag(s) + '</button>';
+    }).join("");
+    return '<div class="favbar sug"><p class="fnote">' + esc(ft.sug) + '</p><div class="chips">' + chips + '</div></div>';
+  }
+
+  var toastT;
+  function toast(msg){
+    var el = document.getElementById("sot-toast");
+    if (!el) {
+      el = document.createElement("div"); el.id = "sot-toast"; el.className = "toast";
+      el.setAttribute("role", "status"); document.body.appendChild(el);
+    }
+    el.textContent = msg; el.hidden = false;
+    clearTimeout(toastT); toastT = setTimeout(function(){ el.hidden = true; }, 2200);
+  }
+  function wireFavs(){
+    var box = $("#matchlist"); if (!box) return;
+    box.addEventListener("click", function(e){
+      var b = e.target && e.target.closest ? e.target.closest("[data-fav]") : null;
+      if (!b || !box.contains(b)) return;
+      e.preventDefault(); e.stopPropagation();
+      var k = b.getAttribute("data-k"), s = b.getAttribute("data-s");
+      // Yeniden çizimde "Takımlarım" bölümü büyüyüp küçülür; tıklanan kart
+      // ekranda aynı yerde kalsın, odak da aynı yıldıza dönsün.
+      var card = b.closest(".card"), key = card && card.getAttribute("data-key");
+      var top = card ? card.getBoundingClientRect().top : 0;
+      toggleFav(k, s, b.getAttribute("data-n"));
+      render();
+      if (!key) return;
+      var cards = box.querySelectorAll(".card");
+      for (var i = 0; i < cards.length; i++) {
+        if (cards[i].getAttribute("data-key") !== key) continue;
+        // "instant": html'de scroll-behavior:smooth var; yumuşak kayma telafiyi geciktirip kartı oynatıyordu
+        window.scrollBy({ top: cards[i].getBoundingClientRect().top - top, left: 0, behavior: "instant" });
+        var st = cards[i].querySelectorAll("[data-fav]");
+        for (var j = 0; j < st.length; j++)
+          if (st[j].getAttribute("data-k") === k && st[j].getAttribute("data-s") === s) { st[j].focus({ preventScroll:true }); break; }
+        break;
+      }
+    });
+  }
+
   function render(){
     var box = $("#matchlist"); if (!box) return;
     var main = document.querySelector("main");
@@ -405,9 +555,25 @@
     // Turnuva sayfaları (/es/laliga/ gibi) yalnız o turnuvanın maçlarını gösterir.
     if (state.comp) list = list.filter(function(m){ return m.competitionId === state.comp; });
     list.sort(function(a,b){ return new Date(a.kickoffUtc)-new Date(b.kickoffUtc); });
-    state.view = list;
-    if (!list.length){ box.innerHTML = window.__EMPTY__ || ('<div class="state">'+IC.clock+'<p>'+t.empty+'</p></div>'); return; }
-    box.innerHTML = list.map(matchCard).join("");
+    var bos = window.__EMPTY__ || ('<div class="state">'+IC.clock+'<p>'+t.empty+'</p></div>');
+    if (!favs.length){
+      state.view = list;
+      box.innerHTML = list.length ? list.map(function(m, i){ return matchCard(m, i, "r"); }).join("") : bos;
+      wireReminders();
+      return;
+    }
+    // Takımlarım: ülke ve gün süzgecine takılmaz (Türkiye'de yayını olmayan
+    // takımını da görsün), yalnız spor sekmesine uyar. Maç ana listede de kalır.
+    var oynayan = state.matches.filter(function(m){ return statusOf(m) !== "finished" && isFavMatch(m); });
+    var fl = oynayan.filter(function(m){ return state.filter === "all" || m.sport === state.filter; })
+      .sort(function(a,b){ return new Date(a.kickoffUtc)-new Date(b.kickoffUtc); });
+    state.view = fl.concat(list);
+    var html = favBar(oynayan.length > 0) + fl.map(function(m, i){ return matchCard(m, i, "f"); }).join("");
+    if (list.length) {
+      if (fl.length) html += '<h2 class="lh">' + esc(ft.all) + '</h2>';
+      html += list.map(function(m, j){ return matchCard(m, fl.length + j, "r"); }).join("");
+    } else if (!fl.length) html += bos;
+    box.innerHTML = html;
     wireReminders();
   }
 
@@ -464,7 +630,10 @@
     buildFilters();
     var box = $("#matchlist");
     if (box) box.innerHTML = '<div class="state"><div class="spinner"></div><p>'+t.loading+'</p></div>';
+    loadTeams();   // maç akışıyla paralel; ikisi de gelince çizilir
     fetchData().then(function(payload){
+      return loadTeams().then(function(){ return payload; });
+    }).then(function(payload){
       state.matches = Array.isArray(payload.matches) ? payload.matches : [];
       state.loaded = true;
       render(); showUpdated(payload); injectJsonLd();
@@ -487,6 +656,6 @@
     });
   }
 
-  if (document.readyState !== "loading") { initTheme(); wireSearch(); boot(); }
-  else document.addEventListener("DOMContentLoaded", function(){ initTheme(); wireSearch(); boot(); });
+  if (document.readyState !== "loading") { initTheme(); wireSearch(); wireFavs(); boot(); }
+  else document.addEventListener("DOMContentLoaded", function(){ initTheme(); wireSearch(); wireFavs(); boot(); });
 })();

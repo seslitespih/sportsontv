@@ -23,6 +23,7 @@ except OSError:
 
 import prerender   # mac listesini HTML e gomer (SEO)
 import mac_sayfalari   # her maca ayri sayfa (es/fr)
+import takimlar        # uygulamanin takim listesi -> assets/teams.json (favoriler)
 MAC_BAG = {}          # dil -> yaklasan mac sayfasi baglantilari; yazma dongusunden once dolar
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
@@ -897,6 +898,9 @@ def about_page(lang):
         home=path_for(lang), logo_svg=LOGO_SVG, opts=opts, theme_svg=THEME_SVG,
         h1=a["h1"], secs=secs, cta=CTA[lang], apple=APPLE+"?ct=web_"+lang+"_about", google=GOOGLE,
         apple_svg=APPLE_SVG, google_svg=GOOGLE_SVG, langlinks=langlinks, footlinks=foot_links(lang))
+
+# ── takım listesi (favoriler + arama önerisi için) — uygulamanın teams.ts'inden ──
+print(takimlar.guncelle())
 
 # ── maç sayfaları (es/fr) — diğer sayfalardan ÖNCE, çünkü onlar bu listeye bağlantı verir ──
 MAC_SITEMAP, MAC_BAG = mac_sayfalari.yaz(OUT, dict(

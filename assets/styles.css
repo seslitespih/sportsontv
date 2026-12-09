@@ -281,6 +281,45 @@ footer.site .frow { display: flex; gap: 18px; flex-wrap: wrap; align-items: cent
 .qinfo { margin: 0; color: var(--text-soft); font-size: .92rem; font-weight: 650; }
 .qhint { font-size: .86rem; margin: -6px 0 14px; }
 .searching .filters, .searching .daysum { opacity: .45; }
+/* Favori takımlar (Ara 2026) */
+:root { --gold: #e0a100; }
+@media (prefers-color-scheme: dark) { :root { --gold: #ffc53d; } }
+:root[data-theme="dark"] { --gold: #ffc53d; }
+:root[data-theme="light"] { --gold: #e0a100; }
+.card .teams .tm { display: inline-flex; align-items: center; gap: 1px; }
+.fav {
+  background: none; border: 0; padding: 6px; margin: -6px -4px -6px 0; cursor: pointer;
+  color: var(--text-mut); opacity: .6; display: inline-grid; place-items: center; border-radius: 8px; line-height: 0;
+}
+.star { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; flex: none; }
+.fav:hover, .fav:focus-visible { opacity: 1; color: var(--gold); }
+.fav[aria-pressed="true"] { opacity: 1; color: var(--gold); }
+.fav[aria-pressed="true"] .star, .chip.on .star, .fbh .star { fill: currentColor; }
+.favbar { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; }
+.favbar .fbh { display: flex; align-items: center; gap: 7px; margin: 0; font-size: 1rem; font-weight: 800; }
+.favbar .fbh .star { color: var(--gold); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--bg-soft); color: var(--text);
+  border-radius: 999px; padding: 5px 12px; font: inherit; font-size: .86rem; font-weight: 650;
+}
+.chip small { color: var(--text-mut); font-weight: 600; }
+.chip .star { width: 15px; height: 15px; color: var(--text-mut); }
+.chip.on { border-color: color-mix(in srgb, var(--gold) 55%, var(--border)); }
+.chip.on .star { color: var(--gold); }
+.chip .x { color: var(--text-mut); font-size: 1.05rem; line-height: 1; margin-inline-start: 2px; }
+.chip:hover .x { color: var(--live); }
+.favbar .fnote { margin: 8px 0 0; color: var(--text-soft); font-size: .9rem; }
+.favbar.sug .fnote { margin-top: 0; }
+.favbar .fnote a { color: var(--brand); font-weight: 650; }
+.lh { margin: 10px 0 0; font-size: 1rem; font-weight: 800; letter-spacing: -.01em; }
+.toast {
+  position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 100;
+  background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 12px;
+  font-weight: 650; font-size: .9rem; box-shadow: var(--shadow); max-width: 90vw;
+}
+.toast[hidden] { display: none; }
 /* Maç sayfaları + maç bağlantı listesi (Eki 2026) */
 .ulkeler, .matchlinks ul { columns: 2; column-gap: 28px; padding-left: 18px; color: var(--text-soft); }
 .ulkeler li, .matchlinks li { break-inside: avoid; margin: 0 0 6px; }
