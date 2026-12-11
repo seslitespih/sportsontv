@@ -5595,108 +5595,6 @@
 },
 "slug": "bayern-munich-slavia-praga-2026-12-08"
 },
-"es:football-20261208-benevento-padova": {
-"lang": "es",
-"m": {
-"away": "Padova",
-"awayNames": {
-"ar": "بادوفا",
-"de": "Padova",
-"en": "Padova",
-"es": "Padova",
-"fr": "Padoue",
-"it": "Padova",
-"pt": "Padova",
-"tr": "Padova"
-},
-"broadcasts": {
-"AR": [
-"OneFootball PPV"
-],
-"AT": [
-"OneFootball PPV"
-],
-"AU": [
-"OneFootball PPV"
-],
-"BR": [
-"OneFootball PPV"
-],
-"CH": [
-"Blue Sport 1 Live",
-"OneFootball PPV",
-"Blue Sport 2 Direct"
-],
-"CL": [
-"OneFootball PPV"
-],
-"CO": [
-"OneFootball PPV"
-],
-"DE": [
-"OneFootball Deutschland"
-],
-"EC": [
-"OneFootball PPV"
-],
-"ES": [
-"OneFootball PPV"
-],
-"JP": [
-"OneFootball PPV"
-],
-"MX": [
-"OneFootball PPV"
-],
-"PE": [
-"OneFootball PPV"
-],
-"PT": [
-"OneFootball PPV"
-],
-"PY": [
-"OneFootball PPV"
-],
-"US": [
-"FOX Soccer Plus",
-"Fox Sports online"
-],
-"UY": [
-"OneFootball PPV"
-]
-},
-"competition": {
-"ar": "الدوري الإيطالي الدرجة الثانية",
-"de": "Serie B (Italien)",
-"en": "Serie B",
-"es": "Serie B (Italia)",
-"fr": "Serie B (Italie)",
-"it": "Serie B",
-"pt": "Serie B (Itália)",
-"tr": "İtalya Serie B"
-},
-"competitionId": "seriebit",
-"home": "Benevento",
-"homeNames": {
-"ar": "بينفينتو",
-"de": "Benevento",
-"en": "Benevento",
-"es": "Benevento",
-"fr": "Benevento",
-"it": "Benevento",
-"pt": "Benevento",
-"tr": "Benevento"
-},
-"id": "football-20261208-benevento-padova",
-"kickoffUtc": "2026-12-08T11:30:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "benevento-padova-2026-12-08"
-},
 "es:football-20261208-carrarese-pisa": {
 "lang": "es",
 "m": {
@@ -17005,17 +16903,65 @@
 "tr": "Albacete"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"BH": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"DZ": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"EG": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
 "ES": [
 "DAZN",
 "LaLiga TV M2",
 "LaLiga TV M5",
 "LALIGA TV Hypermotion"
 ],
+"IQ": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"JO": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"KW": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
 "MA": [
 "beIN Sports 3"
 ],
 "NZ": [
 "beIN Sports Connect New Zealand"
+],
+"OM": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"QA": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 3",
+"TOD TV"
 ],
 "US": [
 "ESPN Select",
@@ -17479,6 +17425,9 @@
 "tr": "Schalke 04"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "ESPN 3",
 "Disney+ Premium"
@@ -17497,6 +17446,9 @@
 "RTL Play",
 "Play Sports 1",
 "Play Sports"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "SporTV",
@@ -17531,9 +17483,15 @@
 "Sky Bundesliga",
 "Sky Sport News"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "DAZN",
@@ -17543,11 +17501,23 @@
 "BBC iPlayer",
 "BBC Sport online"
 ],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
 ],
 "MA": [
 "Shahid",
@@ -17566,6 +17536,9 @@
 "V sport 1 NO",
 "TV 2 Play (NO)"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "ESPN 5",
 "Disney+ Premium"
@@ -17576,6 +17549,15 @@
 "PY": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "TR": [
 "S Sport Plus"
@@ -34049,11 +34031,27 @@
 "tr": "Amed SK"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "Disney+ Premium"
 ],
 "DE": [
 "Digiturk Euro"
+],
+"DZ": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
+"EG": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "FR": [
 "beIN Sports",
@@ -34062,14 +34060,50 @@
 "GH": [
 "ESPN 2 Africa"
 ],
+"IQ": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
+"JO": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
+"MA": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "NG": [
 "ESPN 2 Africa"
 ],
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "PT": [
 "Fanatiz"
+],
+"QA": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "TR": [
 "beIN Sports 1"
@@ -34342,8 +34376,47 @@
 "tr": "Dijon"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 4"
+],
+"BH": [
+"beIN Sports MAX 4"
+],
+"DZ": [
+"beIN Sports MAX 4"
+],
+"EG": [
+"beIN Sports MAX 4"
+],
 "FR": [
 "beIN Sports MAX 4 (FR)"
+],
+"IQ": [
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MAX 4"
+],
+"KW": [
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MAX 4"
+],
+"MA": [
+"beIN Sports MAX 4"
+],
+"OM": [
+"beIN Sports MAX 4"
+],
+"QA": [
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MAX 4"
 ]
 },
 "competition": {
