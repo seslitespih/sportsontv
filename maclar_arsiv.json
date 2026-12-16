@@ -1,512 +1,4 @@
 {
-"es:basketball-20261212-celtics-spurs": {
-"lang": "es",
-"m": {
-"away": "Spurs",
-"awayNames": {
-"ar": "سان أنتونيو سبيرز",
-"de": "San Antonio Spurs",
-"en": "San Antonio Spurs",
-"es": "San Antonio Spurs",
-"fr": "San Antonio Spurs",
-"it": "San Antonio Spurs",
-"pt": "San Antonio Spurs",
-"tr": "San Antonio Spurs"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"AR": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"AT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"AU": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"BE": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"BR": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"CA": [
-"TSN",
-"Sportsnet",
-"Prime Video",
-"NBA League Pass"
-],
-"CH": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"CL": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CO": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CZ": [
-"Nova Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DE": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DZ": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"EC": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"EG": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"ES": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"FR": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GB": [
-"Sky Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GH": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"HR": [
-"Sport Klub",
-"Prime Video",
-"NBA League Pass"
-],
-"IT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"JP": [
-"Lemino",
-"Prime Video",
-"WOWOW"
-],
-"KR": [
-"Coupang Play",
-"Prime Video",
-"NBA League Pass"
-],
-"MA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"MX": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"NG": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"NL": [
-"ESPN",
-"NBA League Pass"
-],
-"NO": [
-"HBO Max",
-"NBA League Pass"
-],
-"NZ": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"PE": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"PT": [
-"Sport TV",
-"Prime Video",
-"NBA League Pass"
-],
-"PY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"QA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SN": [
-"Canal+ Sport",
-"NBA League Pass"
-],
-"TN": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"TR": [
-"S Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"US": [
-"Prime Video"
-],
-"UY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"ZA": [
-"SuperSport",
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-]
-},
-"competition": {
-"ar": "دوري NBA",
-"de": "NBA",
-"en": "NBA",
-"es": "NBA",
-"fr": "NBA",
-"it": "NBA",
-"pt": "NBA",
-"tr": "NBA"
-},
-"competitionId": "nba",
-"home": "Celtics",
-"homeNames": {
-"ar": "بوسطن سيلتيكس",
-"de": "Boston Celtics",
-"en": "Boston Celtics",
-"es": "Boston Celtics",
-"fr": "Boston Celtics",
-"it": "Boston Celtics",
-"pt": "Boston Celtics",
-"tr": "Boston Celtics"
-},
-"id": "basketball-20261212-celtics-spurs",
-"kickoffUtc": "2026-12-12T01:00:00Z",
-"sources": [
-"espn"
-],
-"sport": "basketball",
-"tier": "global"
-},
-"slug": "boston-celtics-san-antonio-spurs-2026-12-12"
-},
-"es:basketball-20261212-tbd-tbd": {
-"lang": "es",
-"m": {
-"away": "TBD",
-"awayNames": {
-"ar": "TBD",
-"de": "TBD",
-"en": "TBD",
-"es": "TBD",
-"fr": "TBD",
-"it": "TBD",
-"pt": "TBD",
-"tr": "TBD"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"AR": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"AT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"AU": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"BE": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"BR": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"CA": [
-"TSN",
-"Sportsnet",
-"Prime Video",
-"NBA League Pass"
-],
-"CH": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"CL": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CO": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CZ": [
-"Nova Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DE": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DZ": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"EC": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"EG": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"ES": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
-],
-"FR": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GB": [
-"Sky Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GH": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"HR": [
-"Sport Klub",
-"Prime Video",
-"NBA League Pass"
-],
-"IT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"JP": [
-"Lemino",
-"Prime Video",
-"WOWOW"
-],
-"KR": [
-"Coupang Play",
-"Prime Video",
-"NBA League Pass"
-],
-"MA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"MX": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"NG": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"NL": [
-"ESPN",
-"NBA League Pass"
-],
-"NO": [
-"HBO Max",
-"NBA League Pass"
-],
-"NZ": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"PE": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"PT": [
-"Sport TV",
-"Prime Video",
-"NBA League Pass"
-],
-"PY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"QA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SN": [
-"Canal+ Sport",
-"NBA League Pass"
-],
-"TN": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"TR": [
-"S Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"US": [
-"Prime Video"
-],
-"UY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"ZA": [
-"SuperSport",
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-]
-},
-"competition": {
-"ar": "دوري NBA",
-"de": "NBA",
-"en": "NBA",
-"es": "NBA",
-"fr": "NBA",
-"it": "NBA",
-"pt": "NBA",
-"tr": "NBA"
-},
-"competitionId": "nba",
-"home": "TBD",
-"homeNames": {
-"ar": "TBD",
-"de": "TBD",
-"en": "TBD",
-"es": "TBD",
-"fr": "TBD",
-"it": "TBD",
-"pt": "TBD",
-"tr": "TBD"
-},
-"id": "basketball-20261212-tbd-tbd",
-"kickoffUtc": "2026-12-12T01:00:00Z",
-"sources": [
-"espn"
-],
-"sport": "basketball",
-"tier": "global"
-},
-"slug": "tbd-tbd-2026-12-12"
-},
 "es:basketball-20261214-kings-pelicans": {
 "lang": "es",
 "m": {
@@ -3571,1236 +3063,3836 @@
 },
 "slug": "phoenix-suns-atlanta-hawks-2026-12-15"
 },
-"es:football-20261211-al-ittihad-al-ahli": {
+"es:basketball-20261216-cavaliers-spurs": {
 "lang": "es",
 "m": {
-"away": "Al-Ahli",
+"away": "Spurs",
 "awayNames": {
-"ar": "Al-Ahli",
-"de": "Al-Ahli",
-"en": "Al-Ahli",
-"es": "Al-Ahli",
-"fr": "Al-Ahli",
-"it": "Al-Ahli",
-"pt": "Al-Ahli",
-"tr": "Al-Ahli"
+"ar": "سان أنتونيو سبيرز",
+"de": "San Antonio Spurs",
+"en": "San Antonio Spurs",
+"es": "San Antonio Spurs",
+"fr": "San Antonio Spurs",
+"it": "San Antonio Spurs",
+"pt": "San Antonio Spurs",
+"tr": "San Antonio Spurs"
 },
 "broadcasts": {
 "AE": [
-"Thmanyah"
-],
-"AT": [
-"DAZN",
-"Sportdigital Fussball 2",
-"Sportdigital+ App",
-"Sportdigital.de"
-],
-"AU": [
-"OneFootball PPV"
-],
-"BH": [
-"Thmanyah"
-],
-"BR": [
-"Canal GOAT",
-"BandSports",
-"Xsports"
-],
-"CH": [
-"DAZN",
-"Sportdigital Fussball 2",
-"SI Solocalcio"
-],
-"DE": [
-"DAZN Deutschland",
-"Sportdigital+",
-"Sportdigital FUSSBALL2"
-],
-"DZ": [
-"Thmanyah"
-],
-"EG": [
-"Thmanyah"
-],
-"ES": [
-"M+ #Vamos Bar 2",
-"M+ Vamos 2"
-],
-"FR": [
-"DAZN 1 (FR)",
-"DAZN.com (FR)"
-],
-"GH": [
-"ESPN Africa"
-],
-"IQ": [
-"Thmanyah"
-],
-"JO": [
-"Thmanyah"
-],
-"KW": [
-"Thmanyah"
-],
-"LY": [
-"Thmanyah"
-],
-"MA": [
-"Thmanyah"
-],
-"NG": [
-"ESPN Africa"
-],
-"OM": [
-"Thmanyah"
-],
-"PT": [
-"Sport TV 1"
-],
-"QA": [
-"Thmanyah"
-],
-"SA": [
-"Thmanyah",
-"STC TV"
-],
-"TN": [
-"Thmanyah"
-],
-"TR": [
-"HT Spor",
-"S Sport Plus"
-],
-"US": [
-"FOX Soccer Plus",
-"Fox Sports online"
-],
-"ZA": [
-"ESPN Africa"
-]
-},
-"competition": {
-"ar": "دوري روشن السعودي",
-"de": "Saudi Pro League",
-"en": "Saudi Pro League",
-"es": "Liga Profesional Saudí",
-"fr": "Saudi Pro League",
-"it": "Saudi Pro League",
-"pt": "Liga Saudita",
-"tr": "Suudi Pro Lig"
-},
-"competitionId": "saudi_pl",
-"home": "Al Ittihad",
-"homeNames": {
-"ar": "الاتحاد",
-"de": "Al-Ittihad",
-"en": "Al Ittihad",
-"es": "Al Ittihad",
-"fr": "Al-Ittihad",
-"it": "Al Ittihad",
-"pt": "Al-Ittihad",
-"tr": "Al Ittihad"
-},
-"id": "football-20261211-al-ittihad-al-ahli",
-"kickoffUtc": "2026-12-11T17:30:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "al-ittihad-al-ahli-2026-12-11"
-},
-"es:football-20261211-al-kholood-al-hilal": {
-"lang": "es",
-"m": {
-"away": "Al Hilal",
-"awayNames": {
-"ar": "الهلال",
-"de": "Al-Hilal",
-"en": "Al Hilal",
-"es": "Al Hilal",
-"fr": "Al-Hilal",
-"it": "Al Hilal",
-"pt": "Al-Hilal",
-"tr": "Al Hilal"
-},
-"broadcasts": {
-"AE": [
-"Thmanyah"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "AR": [
-"OneFootball",
-"Somos FOX YouTube"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "AT": [
-"DAZN",
-"Sportdigital Fussball",
-"OneFootball",
-"OneFootball PPV"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "AU": [
-"OneFootball"
-],
-"BH": [
-"Thmanyah"
-],
-"BR": [
-"Canal GOAT",
-"BandSports",
-"OneFootball",
-"Somos FOX YouTube"
-],
-"CH": [
-"DAZN",
-"Sportdigital Fussball",
-"OneFootball",
-"OneFootball PPV"
-],
-"CL": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"CO": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"DE": [
-"DAZN Deutschland",
-"Sportdigital FUSSBALL",
-"OneFootball Deutschland",
-"Sportdigital+"
-],
-"DZ": [
-"Thmanyah"
-],
-"EC": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"EG": [
-"Thmanyah"
-],
-"ES": [
-"M+ #Vamos Bar 2",
-"OneFootball",
-"M+ Vamos 2"
-],
-"FR": [
-"DAZN 1 (FR)",
-"DAZN.com (FR)"
-],
-"GH": [
-"ESPN Africa"
-],
-"HR": [
-"Arena Sport 1",
-"Arena Sport 3 Croatia",
-"Arena Sport 5 Croatia"
-],
-"IQ": [
-"Thmanyah"
-],
-"JO": [
-"Thmanyah"
-],
-"JP": [
-"OneFootball"
-],
-"KW": [
-"Thmanyah"
-],
-"LY": [
-"Thmanyah"
-],
-"MA": [
-"Thmanyah"
-],
-"MX": [
-"OneFootball",
-"FOX",
-"FOX One"
-],
-"NG": [
-"ESPN Africa"
-],
-"OM": [
-"Thmanyah"
-],
-"PE": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"PT": [
-"Sport TV 1",
-"OneFootball"
-],
-"PY": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"QA": [
-"Thmanyah"
-],
-"SA": [
-"Thmanyah",
-"STC TV"
-],
-"TN": [
-"Thmanyah"
-],
-"TR": [
-"HT Spor",
-"S Sport Plus"
-],
-"US": [
-"FOX Deportes",
-"FOX Sports 2",
-"FOX One",
-"Sling TV"
-],
-"UY": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"ZA": [
-"ESPN Africa"
-]
-},
-"competition": {
-"ar": "دوري روشن السعودي",
-"de": "Saudi Pro League",
-"en": "Saudi Pro League",
-"es": "Liga Profesional Saudí",
-"fr": "Saudi Pro League",
-"it": "Saudi Pro League",
-"pt": "Liga Saudita",
-"tr": "Suudi Pro Lig"
-},
-"competitionId": "saudi_pl",
-"home": "Al Kholood",
-"homeNames": {
-"ar": "الخلود",
-"de": "Al Kholood",
-"en": "Al Kholood",
-"es": "Al Kholood",
-"fr": "Al Kholood",
-"it": "Al Kholood",
-"pt": "Al Kholood",
-"tr": "Al Kholood"
-},
-"id": "football-20261211-al-kholood-al-hilal",
-"kickoffUtc": "2026-12-11T14:50:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "al-kholood-al-hilal-2026-12-11"
-},
-"es:football-20261211-almeria-albacete": {
-"lang": "es",
-"m": {
-"away": "Albacete",
-"awayNames": {
-"ar": "Albacete",
-"de": "Albacete",
-"en": "Albacete",
-"es": "Albacete",
-"fr": "Albacete",
-"it": "Albacete",
-"pt": "Albacete",
-"tr": "Albacete"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"BH": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"DZ": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"EG": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"ES": [
-"DAZN",
-"LaLiga TV M2",
-"LaLiga TV M5",
-"LALIGA TV Hypermotion"
-],
-"IQ": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"JO": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"KW": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"LY": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"MA": [
-"beIN Sports 3"
-],
-"NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"QA": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"SA": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"TN": [
-"beIN Sports MENA 3",
-"TOD TV"
-],
-"US": [
-"ESPN Select",
-"ESPN Unlimited"
-]
-},
-"competition": {
-"ar": "دوري الدرجة الثانية الإسباني",
-"de": "LaLiga Hypermotion",
-"en": "LaLiga Hypermotion",
-"es": "LaLiga Hypermotion",
-"fr": "LaLiga Hypermotion",
-"it": "LaLiga Hypermotion",
-"pt": "LaLiga Hypermotion",
-"tr": "LaLiga Hypermotion"
-},
-"competitionId": "laliga2",
-"home": "Almeria",
-"homeNames": {
-"ar": "UD Almería",
-"de": "UD Almería",
-"en": "UD Almería",
-"es": "UD Almería",
-"fr": "UD Almería",
-"it": "UD Almería",
-"pt": "UD Almería",
-"tr": "UD Almería"
-},
-"id": "football-20261211-almeria-albacete",
-"kickoffUtc": "2026-12-11T19:30:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "ud-almeria-albacete-2026-12-11"
-},
-"es:football-20261211-auxerre-toulouse": {
-"lang": "es",
-"m": {
-"away": "Toulouse",
-"awayNames": {
-"ar": "تولوز",
-"de": "FC Toulouse",
-"en": "Toulouse",
-"es": "Toulouse",
-"fr": "Toulouse FC",
-"it": "Tolosa",
-"pt": "Toulouse",
-"tr": "Toulouse"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports"
-],
-"AR": [
-"Disney+ Premium"
-],
-"AT": [
-"DAZN"
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ],
 "BE": [
-"DAZN (BE)"
-],
-"BH": [
-"beIN Sports MENA 2",
-"TOD TV"
+"DAZN",
+"Prime Video",
+"NBA League Pass"
 ],
 "BR": [
-"CazéTV YouTube",
-"CazeTV"
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
 ],
 "CA": [
-"beIN Sport Canada",
-"beIN Sport Canada Espanol"
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
 ],
 "CH": [
-"DAZN"
-],
-"CI": [
-"Canal+"
-],
-"CL": [
-"Disney+ Premium"
-],
-"CO": [
-"Disney+ Premium"
-],
-"CZ": [
-"Nova Sport 4"
-],
-"DE": [
-"DAZN Deutschland"
-],
-"DZ": [
-"beIN Sports"
-],
-"EC": [
-"Disney+ Premium"
-],
-"EG": [
-"beIN Sports"
-],
-"ES": [
-"DAZN"
-],
-"FR": [
-"DAZN.com (FR)",
-"Ligue 1+"
-],
-"GB": [
-"Ligue 1+ (UK/ROI)"
-],
-"GH": [
-"SuperSport 1 Africa"
-],
-"HR": [
-"Arena Sport 3 Croatia",
-"Arena Sport 3"
-],
-"IQ": [
-"beIN Sports"
-],
-"JO": [
-"beIN Sports"
-],
-"JP": [
-"DAZN"
-],
-"KR": [
-"Coupang Play"
-],
-"KW": [
-"beIN Sports MENA 2",
-"TOD TV"
-],
-"LY": [
-"beIN Sports"
-],
-"MA": [
-"beIN Sports 2",
-"beIN CONNECT",
-"TOD"
-],
-"ML": [
-"Canal+"
-],
-"MX": [
-"Tubi",
-"FOX One"
-],
-"NG": [
-"SuperSport Kickoff"
-],
-"NL": [
-"Viaplay NL"
-],
-"NO": [
-"Viaplay NO",
-"TV 2 Play (NO)"
-],
-"OM": [
-"beIN Sports"
-],
-"PE": [
-"Disney+ Premium"
-],
-"PT": [
-"Sport TV 3",
-"Fanatiz"
-],
-"PY": [
-"Disney+ Premium"
-],
-"QA": [
-"beIN Sports"
-],
-"SA": [
-"beIN Sports"
-],
-"SN": [
-"Canal+"
-],
-"TN": [
-"beIN Sports"
-],
-"TR": [
-"beIN CONNECT"
-],
-"US": [
-"beIN Sports 3",
-"beIN Sports (US)",
-"beIN Sports en Español (US)",
-"beIN Sports CONNECT (US)"
-],
-"UY": [
-"Disney+ Premium"
-],
-"ZA": [
-"SuperSport Kickoff"
-]
-},
-"competition": {
-"ar": "الدوري الفرنسي",
-"de": "Ligue 1",
-"en": "Ligue 1",
-"es": "Ligue 1",
-"fr": "Ligue 1",
-"it": "Ligue 1",
-"pt": "Ligue 1",
-"tr": "Fransa Ligue 1"
-},
-"competitionId": "ligue1",
-"home": "Auxerre",
-"homeNames": {
-"ar": "أوكسير",
-"de": "AJ Auxerre",
-"en": "AJ Auxerre",
-"es": "Auxerre",
-"fr": "Auxerre",
-"it": "Auxerre",
-"pt": "Auxerre",
-"tr": "Auxerre"
-},
-"id": "football-20261211-auxerre-toulouse",
-"kickoffUtc": "2026-12-11T19:45:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "auxerre-toulouse-2026-12-11"
-},
-"es:football-20261211-elche-sevilla": {
-"lang": "es",
-"m": {
-"away": "Sevilla",
-"awayNames": {
-"ar": "إشبيلية",
-"de": "FC Sevilla",
-"en": "Sevilla FC",
-"es": "Sevilla FC",
-"fr": "Séville FC",
-"it": "Siviglia",
-"pt": "Sevilla FC",
-"tr": "Sevilla"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports"
-],
-"AR": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"AT": [
-"DAZN"
-],
-"AU": [
-"beIN CONNECT"
-],
-"BE": [
-"DAZN (BE)"
-],
-"BH": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"BR": [
-"CazéTV YouTube",
-"CazeTV"
-],
-"CA": [
-"TSN+"
-],
-"CH": [
-"DAZN"
-],
-"CI": [
-"Canal+"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "CL": [
 "ESPN",
-"Disney+ Premium"
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CO": [
-"ESPN 2",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CZ": [
-"Nova Sport 5"
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "DE": [
-"DAZN Deutschland"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "DZ": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "EC": [
-"ESPN 2",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "EG": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "ES": [
-"LaLiga TV Bar",
-"M+ LALIGA",
-"M+ LALIGA HDR"
+"DAZN",
+"Prime Video",
+"NBA League Pass"
 ],
 "FR": [
-"DAZN 1 (FR)",
-"DAZN.com (FR)",
-"Disney+ (FR)"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "GB": [
-"Premier Sports Player",
-"LaLigaTV"
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "GH": [
-"SuperSport Laliga ROA"
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
 ],
-"IQ": [
-"beIN Sports"
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
 ],
 "IT": [
-"DAZN Italia"
-],
-"JO": [
-"beIN Sports"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "JP": [
-"DAZN",
-"U-NEXT"
+"Lemino",
+"Prime Video",
+"WOWOW"
 ],
 "KR": [
-"Coupang Play"
-],
-"KW": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"LY": [
-"beIN Sports"
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
 ],
 "MA": [
-"beIN Sports 1",
-"beIN CONNECT",
-"beIN Sports English"
-],
-"ML": [
-"Canal+"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "MX": [
-"Canal 5",
-"SKY Sports",
-"ViX Premium"
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
 ],
 "NG": [
-"SuperSport Laliga Nigeria"
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
 ],
 "NL": [
-"Ziggo Sport 2"
+"ESPN",
+"NBA League Pass"
 ],
 "NO": [
-"TV 2 Play (NO)",
-"Viaplay NO",
-"TV 2 Sport 1"
+"HBO Max",
+"NBA League Pass"
 ],
 "NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports"
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ],
 "PE": [
-"ESPN 2",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "PT": [
-"DAZN 1"
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
 ],
 "PY": [
-"ESPN 2",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "QA": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "SA": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "SN": [
-"Canal+"
+"Canal+ Sport",
+"NBA League Pass"
 ],
 "TN": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "TR": [
-"S Sport Plus"
+"S Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "US": [
-"ESPN Deportes",
-"ESPN Select",
-"ESPN Unlimited"
+"NBC"
 ],
 "UY": [
-"ESPN 2",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "ZA": [
-"SuperSport Laliga"
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ]
 },
 "competition": {
-"ar": "الدوري الإسباني",
-"de": "LaLiga",
-"en": "LaLiga",
-"es": "LaLiga",
-"fr": "LaLiga",
-"it": "LaLiga",
-"pt": "LaLiga",
-"tr": "İspanya LaLiga"
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
 },
-"competitionId": "laliga",
-"home": "Elche",
+"competitionId": "nba",
+"home": "Cavaliers",
 "homeNames": {
-"ar": "إلتشي",
-"de": "Elche",
-"en": "Elche",
-"es": "Elche",
-"fr": "Elche",
-"it": "Elche",
-"pt": "Elche",
-"tr": "Elche"
+"ar": "كليفلاند كافالييرز",
+"de": "Cleveland Cavaliers",
+"en": "Cleveland Cavaliers",
+"es": "Cleveland Cavaliers",
+"fr": "Cleveland Cavaliers",
+"it": "Cleveland Cavaliers",
+"pt": "Cleveland Cavaliers",
+"tr": "Cleveland Cavaliers"
 },
-"id": "football-20261211-elche-sevilla",
-"kickoffUtc": "2026-12-11T20:00:00Z",
+"id": "basketball-20261216-cavaliers-spurs",
+"kickoffUtc": "2026-12-16T01:00:00Z",
 "sources": [
-"fotmob"
+"espn"
 ],
-"sport": "football",
+"sport": "basketball",
 "tier": "global"
 },
-"slug": "elche-sevilla-fc-2026-12-11"
+"slug": "cleveland-cavaliers-san-antonio-spurs-2026-12-16"
 },
-"es:football-20261211-hamburger-sv-schalke-04": {
+"es:basketball-20261216-trail-blazers-nuggets": {
 "lang": "es",
 "m": {
-"away": "Schalke 04",
+"away": "Nuggets",
 "awayNames": {
-"ar": "Schalke 04",
-"de": "Schalke 04",
-"en": "Schalke 04",
-"es": "Schalke 04",
-"fr": "Schalke 04",
-"it": "Schalke 04",
-"pt": "Schalke 04",
-"tr": "Schalke 04"
+"ar": "دنفر ناجتس",
+"de": "Denver Nuggets",
+"en": "Denver Nuggets",
+"es": "Denver Nuggets",
+"fr": "Denver Nuggets",
+"it": "Denver Nuggets",
+"pt": "Denver Nuggets",
+"tr": "Denver Nuggets"
 },
 "broadcasts": {
 "AE": [
-"MBC Shahid"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "AR": [
-"ESPN 3",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "AT": [
-"Sky Sport Bundesliga 1",
-"Sky Sport News",
-"Sky Sport Bundesliga UHD",
-"Sky Sport Bundesliga"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "AU": [
-"beIN CONNECT"
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ],
 "BE": [
-"RTL TVI",
-"RTL Play",
-"Play Sports 1",
-"Play Sports"
-],
-"BH": [
-"MBC Shahid"
+"DAZN",
+"Prime Video",
+"NBA League Pass"
 ],
 "BR": [
-"SporTV",
-"SporTV 3",
-"OneFootball",
-"OneFootball PPV"
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
 ],
 "CA": [
-"DAZN Canada",
-"OneSoccer"
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
 ],
 "CH": [
-"Sky Sport Bundesliga 1",
-"Sky Sport Bundesliga",
-"Sky Sport Bundesliga UHD",
-"RTL"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "CL": [
-"ESPN Premium",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CO": [
-"ESPN 5",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CZ": [
-"Nova Sport 3"
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "DE": [
-"Sky Bundesliga UHD",
-"Sky Showcase",
-"Sky Bundesliga",
-"Sky Sport News"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "DZ": [
-"MBC Shahid"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "EC": [
-"ESPN 5",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "EG": [
-"MBC Shahid"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "ES": [
 "DAZN",
-"LaLiga TV M3"
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "GB": [
-"BBC iPlayer",
-"BBC Sport online"
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
 ],
-"IQ": [
-"MBC Shahid"
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
 ],
-"JO": [
-"MBC Shahid"
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "JP": [
-"DAZN"
+"Lemino",
+"Prime Video",
+"WOWOW"
 ],
 "KR": [
-"Coupang Play"
-],
-"KW": [
-"MBC Shahid"
-],
-"LY": [
-"MBC Shahid"
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
 ],
 "MA": [
-"Shahid",
-"beIN CONNECT",
-"TOD"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "MX": [
-"FOX",
-"FOX One"
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
 ],
 "NL": [
-"Viaplay NL"
+"ESPN",
+"NBA League Pass"
 ],
 "NO": [
-"Viaplay NO",
-"V sport 1 NO",
-"TV 2 Play (NO)"
+"HBO Max",
+"NBA League Pass"
 ],
-"OM": [
-"MBC Shahid"
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ],
 "PE": [
-"ESPN 5",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "PT": [
-"DAZN 2"
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
 ],
 "PY": [
-"ESPN 5",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "QA": [
-"MBC Shahid"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "SA": [
-"MBC Shahid"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
 ],
 "TN": [
-"MBC Shahid"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "TR": [
-"S Sport Plus"
+"S Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "US": [
-"Peacock (Español)",
-"USA Network",
-"Sling TV"
+"NBC"
 ],
 "UY": [
-"ESPN 5",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ]
 },
 "competition": {
-"ar": "الدوري الألماني",
-"de": "Bundesliga",
-"en": "Bundesliga",
-"es": "Bundesliga",
-"fr": "Bundesliga",
-"it": "Bundesliga",
-"pt": "Bundesliga",
-"tr": "Almanya Bundesliga"
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
 },
-"competitionId": "bundesliga",
-"home": "Hamburger SV",
+"competitionId": "nba",
+"home": "Trail Blazers",
 "homeNames": {
-"ar": "Hamburger SV",
-"de": "Hamburger SV",
-"en": "Hamburger SV",
-"es": "Hamburger SV",
-"fr": "Hamburger SV",
-"it": "Hamburger SV",
-"pt": "Hamburger SV",
-"tr": "Hamburger SV"
+"ar": "بورتلاند ترايل بليزرز",
+"de": "Portland Trail Blazers",
+"en": "Portland Trail Blazers",
+"es": "Portland Trail Blazers",
+"fr": "Portland Trail Blazers",
+"it": "Portland Trail Blazers",
+"pt": "Portland Trail Blazers",
+"tr": "Portland Trail Blazers"
 },
-"id": "football-20261211-hamburger-sv-schalke-04",
-"kickoffUtc": "2026-12-11T19:30:00Z",
+"id": "basketball-20261216-trail-blazers-nuggets",
+"kickoffUtc": "2026-12-16T04:00:00Z",
 "sources": [
-"fotmob"
+"espn"
 ],
-"sport": "football",
+"sport": "basketball",
 "tier": "global"
 },
-"slug": "hamburger-sv-schalke-04-2026-12-11"
+"slug": "portland-trail-blazers-denver-nuggets-2026-12-16"
 },
-"es:football-20261211-magdeburg-1-fc-nurnberg": {
+"es:basketball-20261217-bulls-jazz": {
 "lang": "es",
 "m": {
-"away": "1. FC Nurnberg",
+"away": "Jazz",
 "awayNames": {
-"ar": "1. FC Nürnberg",
-"de": "1. FC Nürnberg",
-"en": "1. FC Nürnberg",
-"es": "1. FC Nürnberg",
-"fr": "1. FC Nürnberg",
-"it": "1. FC Nürnberg",
-"pt": "1. FC Nürnberg",
-"tr": "1. FC Nürnberg"
+"ar": "يوتا جاز",
+"de": "Utah Jazz",
+"en": "Utah Jazz",
+"es": "Utah Jazz",
+"fr": "Utah Jazz",
+"it": "Utah Jazz",
+"pt": "Utah Jazz",
+"tr": "Utah Jazz"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
 "AR": [
-"FOX Sports 3",
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "AT": [
-"Sky Sport Bundesliga 2",
-"Sky Sport Top Event",
-"Sky Stream",
-"OneFootball PPV"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "AU": [
-"beIN Sports 2"
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
 ],
 "BR": [
-"OneFootball",
-"OneFootball PPV"
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
 ],
 "CA": [
-"DAZN Canada"
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
 ],
 "CH": [
-"Sky Sport Bundesliga 4",
-"OneFootball PPV"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "CL": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CO": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CZ": [
-"Nova Sport 4"
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "DE": [
-"Sky Bundesliga 3",
-"OneFootball Deutschland",
-"WOW"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "EC": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "ES": [
-"DAZN"
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "GB": [
-"Bundesliga App"
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "MX": [
-"Bundesliga YouTube"
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
 ],
 "NL": [
-"Viaplay NL"
+"ESPN",
+"NBA League Pass"
 ],
 "NO": [
-"Viaplay NO",
-"V sport 2 NO",
-"TV 2 Play (NO)"
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ],
 "PE": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "PT": [
-"DAZN 1"
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
 ],
 "PY": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "TR": [
-"S Sport Plus"
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"KJZZ-TV",
+"Jazz+",
+"NBA League Pass"
 ],
 "UY": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ]
 },
 "competition": {
-"ar": "الدوري الألماني الدرجة الثانية",
-"de": "2. Bundesliga",
-"en": "2. Bundesliga",
-"es": "2. Bundesliga",
-"fr": "2. Bundesliga",
-"it": "2. Bundesliga",
-"pt": "2. Bundesliga",
-"tr": "Almanya 2. Bundesliga"
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
 },
-"competitionId": "bundesliga2",
-"home": "Magdeburg",
+"competitionId": "nba",
+"home": "Bulls",
 "homeNames": {
-"ar": "ماغديبورغ",
-"de": "1. FC Magdeburg",
-"en": "Magdeburg",
-"es": "Magdeburgo",
-"fr": "Magdebourg",
-"it": "Magdeburgo",
-"pt": "Magdeburg",
-"tr": "Magdeburg"
+"ar": "شيكاغو بولز",
+"de": "Chicago Bulls",
+"en": "Chicago Bulls",
+"es": "Chicago Bulls",
+"fr": "Chicago Bulls",
+"it": "Chicago Bulls",
+"pt": "Chicago Bulls",
+"tr": "Chicago Bulls"
 },
-"id": "football-20261211-magdeburg-1-fc-nurnberg",
-"kickoffUtc": "2026-12-11T17:30:00Z",
+"id": "basketball-20261217-bulls-jazz",
+"kickoffUtc": "2026-12-17T01:00:00Z",
 "sources": [
-"fotmob"
+"espn"
 ],
-"sport": "football",
-"tier": "regional"
+"sport": "basketball",
+"tier": "global"
 },
-"slug": "magdeburgo-1-fc-nurnberg-2026-12-11"
+"slug": "chicago-bulls-utah-jazz-2026-12-17"
 },
-"es:football-20261211-mushuc-runa-deportivo-cuenca": {
+"es:basketball-20261217-celtics-wizards": {
 "lang": "es",
 "m": {
-"away": "Deportivo Cuenca",
+"away": "Wizards",
 "awayNames": {
-"ar": "ديبورتيفو كوينكا",
-"de": "Deportivo Cuenca",
-"en": "Deportivo Cuenca",
-"es": "Deportivo Cuenca",
-"fr": "Deportivo Cuenca",
-"it": "Deportivo Cuenca",
-"pt": "Deportivo Cuenca",
-"tr": "Deportivo Cuenca"
+"ar": "واشنطن ويزاردز",
+"de": "Washington Wizards",
+"en": "Washington Wizards",
+"es": "Washington Wizards",
+"fr": "Washington Wizards",
+"it": "Washington Wizards",
+"pt": "Washington Wizards",
+"tr": "Washington Wizards"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
 "AR": [
-"Zapping Internacional"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CO": [
-"Zapping Internacional"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "EC": [
-"Zapping Sports + Plus"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "ES": [
-"Zapping Internacional"
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ],
 "PE": [
-"Zapping Internacional"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"ESPN",
+"MNMT"
 ],
 "UY": [
-"Zapping Internacional"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ]
 },
 "competition": {
-"ar": "الدوري الإكوادوري",
-"de": "LigaPro Serie A",
-"en": "LigaPro Serie A",
-"es": "LigaPro Serie A",
-"fr": "LigaPro Serie A",
-"it": "LigaPro Serie A",
-"pt": "LigaPro Série A",
-"tr": "Ekvador Ligi"
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
 },
-"competitionId": "liga_pro_ec",
-"home": "Mushuc Runa",
+"competitionId": "nba",
+"home": "Celtics",
 "homeNames": {
-"ar": "موشوك رونا",
-"de": "Mushuc Runa",
-"en": "Mushuc Runa",
-"es": "Mushuc Runa",
-"fr": "Mushuc Runa",
-"it": "Mushuc Runa",
-"pt": "Mushuc Runa",
-"tr": "Mushuc Runa"
+"ar": "بوسطن سيلتيكس",
+"de": "Boston Celtics",
+"en": "Boston Celtics",
+"es": "Boston Celtics",
+"fr": "Boston Celtics",
+"it": "Boston Celtics",
+"pt": "Boston Celtics",
+"tr": "Boston Celtics"
 },
-"id": "football-20261211-mushuc-runa-deportivo-cuenca",
-"kickoffUtc": "2026-12-11T20:30:00Z",
+"id": "basketball-20261217-celtics-wizards",
+"kickoffUtc": "2026-12-17T00:00:00Z",
 "sources": [
-"fotmob"
+"espn"
 ],
-"sport": "football",
-"tier": "regional"
+"sport": "basketball",
+"tier": "global"
 },
-"slug": "mushuc-runa-deportivo-cuenca-2026-12-11"
+"slug": "boston-celtics-washington-wizards-2026-12-17"
+},
+"es:basketball-20261217-grizzlies-heat": {
+"lang": "es",
+"m": {
+"away": "Heat",
+"awayNames": {
+"ar": "ميامي هيت",
+"de": "Miami Heat",
+"en": "Miami Heat",
+"es": "Miami Heat",
+"fr": "Miami Heat",
+"it": "Miami Heat",
+"pt": "Miami Heat",
+"tr": "Miami Heat"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Grizzlies",
+"homeNames": {
+"ar": "ممفيس غريزليز",
+"de": "Memphis Grizzlies",
+"en": "Memphis Grizzlies",
+"es": "Memphis Grizzlies",
+"fr": "Memphis Grizzlies",
+"it": "Memphis Grizzlies",
+"pt": "Memphis Grizzlies",
+"tr": "Memphis Grizzlies"
+},
+"id": "basketball-20261217-grizzlies-heat",
+"kickoffUtc": "2026-12-17T01:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "memphis-grizzlies-miami-heat-2026-12-17"
+},
+"es:basketball-20261217-hornets-clippers": {
+"lang": "es",
+"m": {
+"away": "Clippers",
+"awayNames": {
+"ar": "لوس أنجلوس كليبرز",
+"de": "LA Clippers",
+"en": "LA Clippers",
+"es": "LA Clippers",
+"fr": "LA Clippers",
+"it": "LA Clippers",
+"pt": "LA Clippers",
+"tr": "LA Clippers"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"ClipperVision",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Hornets",
+"homeNames": {
+"ar": "شارلوت هورنتس",
+"de": "Charlotte Hornets",
+"en": "Charlotte Hornets",
+"es": "Charlotte Hornets",
+"fr": "Charlotte Hornets",
+"it": "Charlotte Hornets",
+"pt": "Charlotte Hornets",
+"tr": "Charlotte Hornets"
+},
+"id": "basketball-20261217-hornets-clippers",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "charlotte-hornets-la-clippers-2026-12-17"
+},
+"es:basketball-20261217-magic-cavaliers": {
+"lang": "es",
+"m": {
+"away": "Cavaliers",
+"awayNames": {
+"ar": "كليفلاند كافالييرز",
+"de": "Cleveland Cavaliers",
+"en": "Cleveland Cavaliers",
+"es": "Cleveland Cavaliers",
+"fr": "Cleveland Cavaliers",
+"it": "Cleveland Cavaliers",
+"pt": "Cleveland Cavaliers",
+"tr": "Cleveland Cavaliers"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"DAZN CLE",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Magic",
+"homeNames": {
+"ar": "أورلاندو ماجيك",
+"de": "Orlando Magic",
+"en": "Orlando Magic",
+"es": "Orlando Magic",
+"fr": "Orlando Magic",
+"it": "Orlando Magic",
+"pt": "Orlando Magic",
+"tr": "Orlando Magic"
+},
+"id": "basketball-20261217-magic-cavaliers",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "orlando-magic-cleveland-cavaliers-2026-12-17"
+},
+"es:basketball-20261217-nets-mavericks": {
+"lang": "es",
+"m": {
+"away": "Mavericks",
+"awayNames": {
+"ar": "دالاس مافريكس",
+"de": "Dallas Mavericks",
+"en": "Dallas Mavericks",
+"es": "Dallas Mavericks",
+"fr": "Dallas Mavericks",
+"it": "Dallas Mavericks",
+"pt": "Dallas Mavericks",
+"tr": "Dallas Mavericks"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"DAZN (YES)",
+"KFAA-TV",
+"MavsTV",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Nets",
+"homeNames": {
+"ar": "بروكلين نتس",
+"de": "Brooklyn Nets",
+"en": "Brooklyn Nets",
+"es": "Brooklyn Nets",
+"fr": "Brooklyn Nets",
+"it": "Brooklyn Nets",
+"pt": "Brooklyn Nets",
+"tr": "Brooklyn Nets"
+},
+"id": "basketball-20261217-nets-mavericks",
+"kickoffUtc": "2026-12-17T00:30:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "brooklyn-nets-dallas-mavericks-2026-12-17"
+},
+"es:basketball-20261217-pacers-warriors": {
+"lang": "es",
+"m": {
+"away": "Warriors",
+"awayNames": {
+"ar": "غولدن ستايت ووريورز",
+"de": "Golden State Warriors",
+"en": "Golden State Warriors",
+"es": "Golden State Warriors",
+"fr": "Golden State Warriors",
+"it": "Golden State Warriors",
+"pt": "Golden State Warriors",
+"tr": "Golden State Warriors"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"DAZN IND",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Pacers",
+"homeNames": {
+"ar": "إنديانا بيسرز",
+"de": "Indiana Pacers",
+"en": "Indiana Pacers",
+"es": "Indiana Pacers",
+"fr": "Indiana Pacers",
+"it": "Indiana Pacers",
+"pt": "Indiana Pacers",
+"tr": "Indiana Pacers"
+},
+"id": "basketball-20261217-pacers-warriors",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "indiana-pacers-golden-state-warriors-2026-12-17"
+},
+"es:basketball-20261217-pelicans-knicks": {
+"lang": "es",
+"m": {
+"away": "Knicks",
+"awayNames": {
+"ar": "نيويورك نيكس",
+"de": "New York Knicks",
+"en": "New York Knicks",
+"es": "New York Knicks",
+"fr": "New York Knicks",
+"it": "New York Knicks",
+"pt": "New York Knicks",
+"tr": "New York Knicks"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"GCSEN",
+"Pelicans.com",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Pelicans",
+"homeNames": {
+"ar": "نيو أورلينز بيليكانز",
+"de": "New Orleans Pelicans",
+"en": "New Orleans Pelicans",
+"es": "New Orleans Pelicans",
+"fr": "New Orleans Pelicans",
+"it": "New Orleans Pelicans",
+"pt": "New Orleans Pelicans",
+"tr": "New Orleans Pelicans"
+},
+"id": "basketball-20261217-pelicans-knicks",
+"kickoffUtc": "2026-12-17T01:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "new-orleans-pelicans-new-york-knicks-2026-12-17"
+},
+"es:basketball-20261217-pistons-suns": {
+"lang": "es",
+"m": {
+"away": "Suns",
+"awayNames": {
+"ar": "فينيكس صنز",
+"de": "Phoenix Suns",
+"en": "Phoenix Suns",
+"es": "Phoenix Suns",
+"fr": "Phoenix Suns",
+"it": "Phoenix Suns",
+"pt": "Phoenix Suns",
+"tr": "Phoenix Suns"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"Suns Live",
+"Arizona's Family 3TV",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Pistons",
+"homeNames": {
+"ar": "ديترويت بيستونز",
+"de": "Detroit Pistons",
+"en": "Detroit Pistons",
+"es": "Detroit Pistons",
+"fr": "Detroit Pistons",
+"it": "Detroit Pistons",
+"pt": "Detroit Pistons",
+"tr": "Detroit Pistons"
+},
+"id": "basketball-20261217-pistons-suns",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "detroit-pistons-phoenix-suns-2026-12-17"
+},
+"es:basketball-20261217-raptors-spurs": {
+"lang": "es",
+"m": {
+"away": "Spurs",
+"awayNames": {
+"ar": "سان أنتونيو سبيرز",
+"de": "San Antonio Spurs",
+"en": "San Antonio Spurs",
+"es": "San Antonio Spurs",
+"fr": "San Antonio Spurs",
+"it": "San Antonio Spurs",
+"pt": "San Antonio Spurs",
+"tr": "San Antonio Spurs"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"DAZN SAS",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Raptors",
+"homeNames": {
+"ar": "تورونتو رابتورز",
+"de": "Toronto Raptors",
+"en": "Toronto Raptors",
+"es": "Toronto Raptors",
+"fr": "Toronto Raptors",
+"it": "Toronto Raptors",
+"pt": "Toronto Raptors",
+"tr": "Toronto Raptors"
+},
+"id": "basketball-20261217-raptors-spurs",
+"kickoffUtc": "2026-12-17T00:30:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "toronto-raptors-san-antonio-spurs-2026-12-17"
+},
+"es:basketball-20261217-rockets-bucks": {
+"lang": "es",
+"m": {
+"away": "Bucks",
+"awayNames": {
+"ar": "ميلووكي باكس",
+"de": "Milwaukee Bucks",
+"en": "Milwaukee Bucks",
+"es": "Milwaukee Bucks",
+"fr": "Milwaukee Bucks",
+"it": "Milwaukee Bucks",
+"pt": "Milwaukee Bucks",
+"tr": "Milwaukee Bucks"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"MyMi",
+"Bucks App",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Rockets",
+"homeNames": {
+"ar": "هيوستن روكتس",
+"de": "Houston Rockets",
+"en": "Houston Rockets",
+"es": "Houston Rockets",
+"fr": "Houston Rockets",
+"it": "Houston Rockets",
+"pt": "Houston Rockets",
+"tr": "Houston Rockets"
+},
+"id": "basketball-20261217-rockets-bucks",
+"kickoffUtc": "2026-12-17T01:30:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "houston-rockets-milwaukee-bucks-2026-12-17"
+},
+"es:basketball-20261217-thunder-kings": {
+"lang": "es",
+"m": {
+"away": "Kings",
+"awayNames": {
+"ar": "ساكرامنتو كينغز",
+"de": "Sacramento Kings",
+"en": "Sacramento Kings",
+"es": "Sacramento Kings",
+"fr": "Sacramento Kings",
+"it": "Sacramento Kings",
+"pt": "Sacramento Kings",
+"tr": "Sacramento Kings"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"KSBI",
+"Thunder App",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Thunder",
+"homeNames": {
+"ar": "أوكلاهوما سيتي ثاندر",
+"de": "Oklahoma City Thunder",
+"en": "Oklahoma City Thunder",
+"es": "Oklahoma City Thunder",
+"fr": "Oklahoma City Thunder",
+"it": "Oklahoma City Thunder",
+"pt": "Oklahoma City Thunder",
+"tr": "Oklahoma City Thunder"
+},
+"id": "basketball-20261217-thunder-kings",
+"kickoffUtc": "2026-12-17T01:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "oklahoma-city-thunder-sacramento-kings-2026-12-17"
+},
+"es:basketball-20261217-timberwolves-lakers": {
+"lang": "es",
+"m": {
+"away": "Lakers",
+"awayNames": {
+"ar": "لوس أنجلوس ليكرز",
+"de": "Los Angeles Lakers",
+"en": "Los Angeles Lakers",
+"es": "Los Angeles Lakers",
+"fr": "Los Angeles Lakers",
+"it": "Los Angeles Lakers",
+"pt": "Los Angeles Lakers",
+"tr": "Los Angeles Lakers"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"ESPN",
+"Spectrum Sports Net",
+"Spectrum Sports Net +",
+"DAZN MIN"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Timberwolves",
+"homeNames": {
+"ar": "مينيسوتا تمبروولفز",
+"de": "Minnesota Timberwolves",
+"en": "Minnesota Timberwolves",
+"es": "Minnesota Timberwolves",
+"fr": "Minnesota Timberwolves",
+"it": "Minnesota Timberwolves",
+"pt": "Minnesota Timberwolves",
+"tr": "Minnesota Timberwolves"
+},
+"id": "basketball-20261217-timberwolves-lakers",
+"kickoffUtc": "2026-12-17T02:30:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "minnesota-timberwolves-los-angeles-lakers-2026-12-17"
 },
 "es:football-20261214-atalanta-genoa": {
 "lang": "es",
@@ -6011,513 +8103,1336 @@
 },
 "slug": "juventus-monza-2026-12-14"
 },
-"fr:basketball-20261212-celtics-spurs": {
-"lang": "fr",
+"es:football-20261216-al-fayha-al-nassr-fc": {
+"lang": "es",
 "m": {
-"away": "Spurs",
+"away": "Al Nassr FC",
 "awayNames": {
-"ar": "سان أنتونيو سبيرز",
-"de": "San Antonio Spurs",
-"en": "San Antonio Spurs",
-"es": "San Antonio Spurs",
-"fr": "San Antonio Spurs",
-"it": "San Antonio Spurs",
-"pt": "San Antonio Spurs",
-"tr": "San Antonio Spurs"
+"ar": "Al Nassr FC",
+"de": "Al Nassr FC",
+"en": "Al Nassr FC",
+"es": "Al Nassr FC",
+"fr": "Al Nassr FC",
+"it": "Al Nassr FC",
+"pt": "Al Nassr FC",
+"tr": "Al Nassr FC"
 },
 "broadcasts": {
-"AE": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
 "AR": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
+"Fox One MX YouTube"
 ],
 "AT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
+"DAZN",
+"Sportdigital Fussball",
+"OneFootball PPV",
+"Sportdigital+ App"
 ],
 "AU": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"BE": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
+"OneFootball PPV",
+"FOX Sports 3"
 ],
 "BR": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"CA": [
-"TSN",
-"Sportsnet",
-"Prime Video",
-"NBA League Pass"
+"Canal GOAT",
+"SporTV 2",
+"OneFootball",
+"Fox One MX YouTube"
 ],
 "CH": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
+"DAZN",
+"Sportdigital Fussball",
+"OneFootball PPV",
+"SI Solocalcio"
 ],
 "CL": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
+"Fox One MX YouTube"
 ],
 "CO": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CZ": [
-"Nova Sport",
-"Prime Video",
-"NBA League Pass"
+"Fox One MX YouTube"
 ],
 "DE": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DZ": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"DAZN Deutschland",
+"Sportdigital FUSSBALL",
+"OneFootball Deutschland",
+"Sportdigital+"
 ],
 "EC": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"EG": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"Fox One MX YouTube"
 ],
 "ES": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
+"M+ Liga de Campeones 3",
+"M+ #Vamos Bar 2",
+"M+ Vamos 2"
 ],
 "FR": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"GB": [
-"Sky Sports",
-"Prime Video",
-"NBA League Pass"
+"DAZN.com (FR)"
 ],
 "GH": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
+"ESPN Africa",
+"Startimes World Football"
 ],
 "HR": [
-"Sport Klub",
-"Prime Video",
-"NBA League Pass"
-],
-"IT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"JP": [
-"Lemino",
-"Prime Video",
-"WOWOW"
-],
-"KR": [
-"Coupang Play",
-"Prime Video",
-"NBA League Pass"
-],
-"MA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"Arena Sport 1",
+"Arena Sport 3 Croatia",
+"Arena Sport 5 Croatia"
 ],
 "MX": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
+"FOX",
+"FOX One"
 ],
 "NG": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
-],
-"NL": [
-"ESPN",
-"NBA League Pass"
-],
-"NO": [
-"HBO Max",
-"NBA League Pass"
-],
-"NZ": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
+"ESPN Africa",
+"Startimes World Football"
 ],
 "PE": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
+"Fox One MX YouTube"
 ],
 "PT": [
-"Sport TV",
-"Prime Video",
-"NBA League Pass"
+"Sport TV 2"
 ],
 "PY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"QA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"Fox One MX YouTube"
 ],
 "SA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SN": [
-"Canal+ Sport",
-"NBA League Pass"
-],
-"TN": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"Thmanyah",
+"STC TV"
 ],
 "TR": [
-"S Sport",
-"Prime Video",
-"NBA League Pass"
+"HT Spor",
+"S Sport Plus"
 ],
 "US": [
-"Prime Video"
+"Sling TV",
+"FOX Sports 2",
+"FOX Deportes",
+"FOX One"
 ],
 "UY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
+"Fox One MX YouTube"
 ],
 "ZA": [
-"SuperSport",
-"ESPN",
-"Prime Video",
-"NBA League Pass"
+"ESPN Africa"
 ]
 },
 "competition": {
-"ar": "دوري NBA",
-"de": "NBA",
-"en": "NBA",
-"es": "NBA",
-"fr": "NBA",
-"it": "NBA",
-"pt": "NBA",
-"tr": "NBA"
+"ar": "دوري روشن السعودي",
+"de": "Saudi Pro League",
+"en": "Saudi Pro League",
+"es": "Liga Profesional Saudí",
+"fr": "Saudi Pro League",
+"it": "Saudi Pro League",
+"pt": "Liga Saudita",
+"tr": "Suudi Pro Lig"
 },
-"competitionId": "nba",
-"home": "Celtics",
+"competitionId": "saudi_pl",
+"home": "Al-Fayha",
 "homeNames": {
-"ar": "بوسطن سيلتيكس",
-"de": "Boston Celtics",
-"en": "Boston Celtics",
-"es": "Boston Celtics",
-"fr": "Boston Celtics",
-"it": "Boston Celtics",
-"pt": "Boston Celtics",
-"tr": "Boston Celtics"
+"ar": "Al-Fayha",
+"de": "Al-Fayha",
+"en": "Al-Fayha",
+"es": "Al-Fayha",
+"fr": "Al-Fayha",
+"it": "Al-Fayha",
+"pt": "Al-Fayha",
+"tr": "Al-Fayha"
 },
-"id": "basketball-20261212-celtics-spurs",
-"kickoffUtc": "2026-12-12T01:00:00Z",
+"id": "football-20261216-al-fayha-al-nassr-fc",
+"kickoffUtc": "2026-12-16T16:00:00Z",
 "sources": [
-"espn"
+"fotmob"
 ],
-"sport": "basketball",
+"sport": "football",
 "tier": "global"
 },
-"slug": "boston-celtics-san-antonio-spurs-2026-12-12"
+"slug": "al-fayha-al-nassr-fc-2026-12-16"
 },
-"fr:basketball-20261212-tbd-tbd": {
-"lang": "fr",
+"es:football-20261216-arosa-sc-atletico": {
+"lang": "es",
 "m": {
-"away": "TBD",
+"away": "Atletico",
 "awayNames": {
-"ar": "TBD",
-"de": "TBD",
-"en": "TBD",
-"es": "TBD",
-"fr": "TBD",
-"it": "TBD",
-"pt": "TBD",
-"tr": "TBD"
+"ar": "أتلتيكو مدريد",
+"de": "Atlético Madrid",
+"en": "Atlético Madrid",
+"es": "Atlético de Madrid",
+"fr": "Atlético Madrid",
+"it": "Atlético Madrid",
+"pt": "Atlético de Madrid",
+"tr": "Atletico Madrid"
 },
 "broadcasts": {
-"AE": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
 "AR": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
+"ESPN 2",
+"Disney+ Premium"
 ],
 "AT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"AU": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
-],
-"BE": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
+"DAZN"
 ],
 "BR": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
-],
-"CA": [
-"TSN",
-"Sportsnet",
-"Prime Video",
-"NBA League Pass"
+"ESPN 4",
+"Disney+ Premium"
 ],
 "CH": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
+"DAZN"
 ],
 "CL": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
+"ESPN 2",
+"Disney+ Premium"
 ],
 "CO": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"CZ": [
-"Nova Sport",
-"Prime Video",
-"NBA League Pass"
+"ESPN 2",
+"Disney+ Premium"
 ],
 "DE": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
-],
-"DZ": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"DAZN Deutschland"
 ],
 "EC": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"EG": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"ESPN 2",
+"Disney+ Premium"
 ],
 "ES": [
-"DAZN",
-"Prime Video",
-"NBA League Pass"
+"LaLiga TV Bar",
+"M+ LALIGA"
 ],
 "FR": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"DAZN.com (FR)"
 ],
 "GB": [
-"Sky Sports",
-"Prime Video",
-"NBA League Pass"
+"Premier Sports 1 UK",
+"Premier Sports Player"
 ],
 "GH": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
+"StarTimes Sports Life"
 ],
 "HR": [
-"Sport Klub",
-"Prime Video",
-"NBA League Pass"
+"Arena Sport 7"
 ],
 "IT": [
-"Sky Sport",
-"Prime Video",
-"NBA League Pass"
+"DAZN Italia"
 ],
 "JP": [
-"Lemino",
-"Prime Video",
-"WOWOW"
-],
-"KR": [
-"Coupang Play",
-"Prime Video",
-"NBA League Pass"
-],
-"MA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
+"U-NEXT"
 ],
 "MX": [
-"ESPN",
-"Disney+",
-"Prime Video",
-"NBA League Pass"
+"SKY Sports"
 ],
 "NG": [
-"ESPN",
-"Sporty TV",
-"NBA League Pass"
+"StarTimes Sports Life"
 ],
 "NL": [
-"ESPN",
-"NBA League Pass"
-],
-"NO": [
-"HBO Max",
-"NBA League Pass"
-],
-"NZ": [
-"ESPN",
-"Prime Video",
-"NBA League Pass"
+"Ziggo Sport 2"
 ],
 "PE": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"PT": [
-"Sport TV",
-"Prime Video",
-"NBA League Pass"
+"ESPN 2",
+"Disney+ Premium"
 ],
 "PY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"QA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SA": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"SN": [
-"Canal+ Sport",
-"NBA League Pass"
-],
-"TN": [
-"beIN Sports",
-"Prime Video",
-"NBA League Pass"
-],
-"TR": [
-"S Sport",
-"Prime Video",
-"NBA League Pass"
+"ESPN 2",
+"Disney+ Premium"
 ],
 "US": [
-"Prime Video"
+"ESPN Select",
+"ESPN Unlimited"
 ],
 "UY": [
-"ESPN",
-"Prime Video",
-"HBO Max",
-"NBA League Pass"
-],
-"ZA": [
-"SuperSport",
-"ESPN",
-"Prime Video",
-"NBA League Pass"
+"ESPN 2",
+"Disney+ Premium"
 ]
 },
 "competition": {
-"ar": "دوري NBA",
-"de": "NBA",
-"en": "NBA",
-"es": "NBA",
-"fr": "NBA",
-"it": "NBA",
-"pt": "NBA",
-"tr": "NBA"
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
 },
-"competitionId": "nba",
-"home": "TBD",
+"competitionId": "copa_del_rey",
+"home": "Arosa SC",
 "homeNames": {
-"ar": "TBD",
-"de": "TBD",
-"en": "TBD",
-"es": "TBD",
-"fr": "TBD",
-"it": "TBD",
-"pt": "TBD",
-"tr": "TBD"
+"ar": "Arosa SC",
+"de": "Arosa SC",
+"en": "Arosa SC",
+"es": "Arosa SC",
+"fr": "Arosa SC",
+"it": "Arosa SC",
+"pt": "Arosa SC",
+"tr": "Arosa SC"
 },
-"id": "basketball-20261212-tbd-tbd",
-"kickoffUtc": "2026-12-12T01:00:00Z",
+"id": "football-20261216-arosa-sc-atletico",
+"kickoffUtc": "2026-12-16T20:00:00Z",
 "sources": [
-"espn"
+"fotmob"
 ],
-"sport": "basketball",
+"sport": "football",
+"tier": "regional"
+},
+"slug": "arosa-sc-atletico-de-madrid-2026-12-16"
+},
+"es:football-20261216-castellon-albacete": {
+"lang": "es",
+"m": {
+"away": "Albacete",
+"awayNames": {
+"ar": "Albacete",
+"de": "Albacete",
+"en": "Albacete",
+"es": "Albacete",
+"fr": "Albacete",
+"it": "Albacete",
+"pt": "Albacete",
+"tr": "Albacete"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV M3",
+"M+ LALIGA 4"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Castellon",
+"homeNames": {
+"ar": "Castellón",
+"de": "Castellón",
+"en": "Castellón",
+"es": "Castellón",
+"fr": "Castellón",
+"it": "Castellón",
+"pt": "Castellón",
+"tr": "Castellón"
+},
+"id": "football-20261216-castellon-albacete",
+"kickoffUtc": "2026-12-16T18:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "castellon-albacete-2026-12-16"
+},
+"es:football-20261216-cd-mirandes-deportivo-a-coruna": {
+"lang": "es",
+"m": {
+"away": "Deportivo A Coruna",
+"awayNames": {
+"ar": "Deportivo A Coruña",
+"de": "Deportivo A Coruña",
+"en": "Deportivo A Coruña",
+"es": "Deportivo A Coruña",
+"fr": "Deportivo A Coruña",
+"it": "Deportivo A Coruña",
+"pt": "Deportivo A Coruña",
+"tr": "Deportivo A Coruña"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV M3",
+"M+ LALIGA 3"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "CD Mirandes",
+"homeNames": {
+"ar": "CD Mirandés",
+"de": "CD Mirandés",
+"en": "CD Mirandés",
+"es": "CD Mirandés",
+"fr": "CD Mirandés",
+"it": "CD Mirandés",
+"pt": "CD Mirandés",
+"tr": "CD Mirandés"
+},
+"id": "football-20261216-cd-mirandes-deportivo-a-coruna",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "cd-mirandes-deportivo-a-coruna-2026-12-16"
+},
+"es:football-20261216-girona-deportivo-alaves": {
+"lang": "es",
+"m": {
+"away": "Deportivo Alaves",
+"awayNames": {
+"ar": "Deportivo Alavés",
+"de": "Deportivo Alavés",
+"en": "Deportivo Alavés",
+"es": "Deportivo Alavés",
+"fr": "Deportivo Alavés",
+"it": "Deportivo Alavés",
+"pt": "Deportivo Alavés",
+"tr": "Deportivo Alavés"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"AT": [
+"DAZN"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CH": [
+"DAZN"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV M2",
+"M+ Liga de Campeones 2"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"GB": [
+"Premier Sports Player",
+"Premier Sports Events"
+],
+"HR": [
+"Arena Sport 8"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"NL": [
+"Ziggo Sport 5"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Girona",
+"homeNames": {
+"ar": "Girona",
+"de": "Girona",
+"en": "Girona",
+"es": "Girona",
+"fr": "Girona",
+"it": "Girona",
+"pt": "Girona",
+"tr": "Girona"
+},
+"id": "football-20261216-girona-deportivo-alaves",
+"kickoffUtc": "2026-12-16T18:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "girona-deportivo-alaves-2026-12-16"
+},
+"es:football-20261216-napoli-fiorentina": {
+"lang": "es",
+"m": {
+"away": "Fiorentina",
+"awayNames": {
+"ar": "فيورنتينا",
+"de": "Fiorentina",
+"en": "Fiorentina",
+"es": "Fiorentina",
+"fr": "Fiorentina",
+"it": "Fiorentina",
+"pt": "Fiorentina",
+"tr": "Fiorentina"
+},
+"broadcasts": {
+"AR": [
+"DSports",
+"DGO",
+"Amazon Prime Video",
+"Paramount+"
+],
+"AT": [
+"DAZN"
+],
+"AU": [
+"Paramount+"
+],
+"BE": [
+"DAZN (BE)",
+"DAZN 1 (BE)"
+],
+"BR": [
+"SportyNet YouTube"
+],
+"CA": [
+"DAZN Canada",
+"TLN"
+],
+"CH": [
+"DAZN",
+"Italia 1"
+],
+"CL": [
+"DAZN",
+"DSports",
+"DGO",
+"Paramount+"
+],
+"CO": [
+"DAZN",
+"DSports",
+"Win Play",
+"DGO"
+],
+"CZ": [
+"Sport 1"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"DAZN",
+"DSports",
+"DGO",
+"Paramount+"
+],
+"ES": [
+"DAZN",
+"DAZN 1",
+"DAZN 1 Bar"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"GB": [
+"Premier Sports Player",
+"Premier Sports 2 UK"
+],
+"HR": [
+"Arena Sport 3 Croatia",
+"Arena Sport 3"
+],
+"IT": [
+"Italia 1"
+],
+"JP": [
+"DAZN"
+],
+"KR": [
+"SPOTV NOW"
+],
+"MX": [
+"FOX",
+"FOX One"
+],
+"NL": [
+"Ziggo Sport Kanaal 14",
+"Ziggo Sport",
+"Ziggo Sport 3"
+],
+"NO": [
+"VG TV"
+],
+"PE": [
+"DAZN",
+"DSports",
+"DGO",
+"Paramount+"
+],
+"PT": [
+"Sport TV 4"
+],
+"TR": [
+"TRT Spor"
+],
+"US": [
+"Paramount+ (US)"
+],
+"UY": [
+"DAZN",
+"DSports",
+"DGO",
+"Paramount+"
+]
+},
+"competition": {
+"ar": "كأس إيطاليا",
+"de": "Coppa Italia",
+"en": "Coppa Italia",
+"es": "Copa Italia",
+"fr": "Coupe d'Italie",
+"it": "Coppa Italia",
+"pt": "Taça de Itália",
+"tr": "İtalya Kupası"
+},
+"competitionId": "coppa_italia",
+"home": "Napoli",
+"homeNames": {
+"ar": "نابولي",
+"de": "SSC Neapel",
+"en": "SSC Napoli",
+"es": "Nápoles",
+"fr": "Naples",
+"it": "SSC Napoli",
+"pt": "Nápoles",
+"tr": "Napoli"
+},
+"id": "football-20261216-napoli-fiorentina",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
 "tier": "global"
 },
-"slug": "tbd-tbd-2026-12-12"
+"slug": "napoles-fiorentina-2026-12-16"
+},
+"es:football-20261216-psg-mamelodi-sundowns-fc": {
+"lang": "es",
+"m": {
+"away": "Mamelodi Sundowns FC",
+"awayNames": {
+"ar": "Mamelodi Sundowns FC",
+"de": "Mamelodi Sundowns FC",
+"en": "Mamelodi Sundowns FC",
+"es": "Mamelodi Sundowns FC",
+"fr": "Mamelodi Sundowns FC",
+"it": "Mamelodi Sundowns FC",
+"pt": "Mamelodi Sundowns FC",
+"tr": "Mamelodi Sundowns FC"
+},
+"broadcasts": {
+"AR": [
+"DAZN App Gratis"
+],
+"AT": [
+"Noch zu bestätigen"
+],
+"AU": [
+"beIN Sports 1"
+],
+"BE": [
+"DAZN (BE)"
+],
+"BR": [
+"SporTV",
+"Rede Globo",
+"CazéTV YouTube",
+"CazeTV"
+],
+"CA": [
+"beIN Sport Canada Espanol"
+],
+"CH": [
+"Noch zu bestätigen"
+],
+"CL": [
+"DAZN App Gratis"
+],
+"CO": [
+"DAZN App Gratis"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"DAZN App Gratis"
+],
+"ES": [
+"DAZN",
+"DAZN App Gratis"
+],
+"FR": [
+"beIN Sports 1 (FR)",
+"M6"
+],
+"GB": [
+"DAZN UK"
+],
+"GH": [
+"SuperSport 1 Africa"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"確認予定"
+],
+"MX": [
+"TUDN",
+"ViX Premium"
+],
+"NG": [
+"SuperSport Kickoff"
+],
+"NL": [
+"DAZN (NL)"
+],
+"NO": [
+"VG TV"
+],
+"NZ": [
+"beIN Sports Connect New Zealand"
+],
+"PE": [
+"DAZN App Gratis"
+],
+"PY": [
+"DAZN App Gratis"
+],
+"TR": [
+"beIN Sports 2"
+],
+"US": [
+"beIN Sports 3",
+"beIN Sports (US)",
+"beIN Sports en Español (US)",
+"beIN Sports CONNECT (US)"
+],
+"UY": [
+"DAZN App Gratis"
+],
+"ZA": [
+"SuperSport Kickoff"
+]
+},
+"competition": {
+"ar": "FIFA Intercontinental Cup",
+"de": "FIFA Intercontinental Cup",
+"en": "FIFA Intercontinental Cup",
+"es": "FIFA Intercontinental Cup",
+"fr": "FIFA Intercontinental Cup",
+"it": "FIFA Intercontinental Cup",
+"pt": "FIFA Intercontinental Cup",
+"tr": "FIFA Intercontinental Cup"
+},
+"competitionId": "fm_10703",
+"home": "PSG",
+"homeNames": {
+"ar": "باريس سان جيرمان",
+"de": "Paris Saint-Germain",
+"en": "Paris Saint-Germain",
+"es": "PSG",
+"fr": "Paris Saint-Germain",
+"it": "PSG",
+"pt": "PSG",
+"tr": "PSG"
+},
+"id": "football-20261216-psg-mamelodi-sundowns-fc",
+"kickoffUtc": "2026-12-16T16:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "psg-mamelodi-sundowns-fc-2026-12-16"
+},
+"es:football-20261216-rayo-majadahonda-osasuna": {
+"lang": "es",
+"m": {
+"away": "Osasuna",
+"awayNames": {
+"ar": "أوساسونا",
+"de": "CA Osasuna",
+"en": "Osasuna",
+"es": "Osasuna",
+"fr": "Osasuna",
+"it": "Osasuna",
+"pt": "Osasuna",
+"tr": "Osasuna"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV M2",
+"M+ Liga de Campeones 3"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Rayo Majadahonda",
+"homeNames": {
+"ar": "Rayo Majadahonda",
+"de": "Rayo Majadahonda",
+"en": "Rayo Majadahonda",
+"es": "Rayo Majadahonda",
+"fr": "Rayo Majadahonda",
+"it": "Rayo Majadahonda",
+"pt": "Rayo Majadahonda",
+"tr": "Rayo Majadahonda"
+},
+"id": "football-20261216-rayo-majadahonda-osasuna",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "rayo-majadahonda-osasuna-2026-12-16"
+},
+"es:football-20261216-reus-real-sociedad": {
+"lang": "es",
+"m": {
+"away": "Real Sociedad",
+"awayNames": {
+"ar": "ريال سوسيداد",
+"de": "Real Sociedad",
+"en": "Real Sociedad",
+"es": "Real Sociedad",
+"fr": "Real Sociedad",
+"it": "Real Sociedad",
+"pt": "Real Sociedad",
+"tr": "Real Sociedad"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"AT": [
+"DAZN"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CH": [
+"DAZN"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV Bar",
+"M+ Liga de Campeones"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"GB": [
+"Premier Sports Player",
+"Premier Sports Events"
+],
+"GH": [
+"StarTimes Sports Premium"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"NG": [
+"StarTimes Sports Premium"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Reus",
+"homeNames": {
+"ar": "Reus",
+"de": "Reus",
+"en": "Reus",
+"es": "Reus",
+"fr": "Reus",
+"it": "Reus",
+"pt": "Reus",
+"tr": "Reus"
+},
+"id": "football-20261216-reus-real-sociedad",
+"kickoffUtc": "2026-12-16T18:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "reus-real-sociedad-2026-12-16"
+},
+"es:football-20261216-sant-andreu-valencia": {
+"lang": "es",
+"m": {
+"away": "Valencia",
+"awayNames": {
+"ar": "فالنسيا",
+"de": "FC Valencia",
+"en": "Valencia CF",
+"es": "Valencia CF",
+"fr": "Valence CF",
+"it": "Valencia",
+"pt": "Valencia CF",
+"tr": "Valencia"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"AT": [
+"DAZN"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CH": [
+"DAZN"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"RTVE Play",
+"LaLiga TV M4",
+"M+ LALIGA 2",
+"Teledeporte"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"MX": [
+"SKY Sports"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Sant Andreu",
+"homeNames": {
+"ar": "Sant Andreu",
+"de": "Sant Andreu",
+"en": "Sant Andreu",
+"es": "Sant Andreu",
+"fr": "Sant Andreu",
+"it": "Sant Andreu",
+"pt": "Sant Andreu",
+"tr": "Sant Andreu"
+},
+"id": "football-20261216-sant-andreu-valencia",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "sant-andreu-valencia-cf-2026-12-16"
+},
+"es:football-20261216-sporting-cp-atletico": {
+"lang": "es",
+"m": {
+"away": "Atletico",
+"awayNames": {
+"ar": "أتلتيكو مدريد",
+"de": "Atlético Madrid",
+"en": "Atlético Madrid",
+"es": "Atlético de Madrid",
+"fr": "Atlético Madrid",
+"it": "Atlético Madrid",
+"pt": "Atlético de Madrid",
+"tr": "Atletico Madrid"
+},
+"broadcasts": {
+"AR": [
+"FOX Sports",
+"RTP Internacional"
+],
+"BR": [
+"RTP Internacional"
+],
+"CA": [
+"beIN Sport Canada Espanol"
+],
+"CL": [
+"RTP Internacional"
+],
+"CO": [
+"RTP Internacional"
+],
+"EC": [
+"RTP Internacional"
+],
+"ES": [
+"RTP Play África"
+],
+"GH": [
+"StarTimes Sports Premium"
+],
+"HR": [
+"Sportklub 2 Croatia"
+],
+"NG": [
+"StarTimes Sports Premium"
+],
+"PE": [
+"RTP Internacional"
+],
+"PT": [
+"Sport TV 1",
+"RTP1",
+"Fanatiz"
+],
+"US": [
+"beIN Sports 3",
+"beIN Sports (US)",
+"beIN Sports en Español (US)",
+"RTPi America"
+],
+"UY": [
+"RTP Internacional"
+]
+},
+"competition": {
+"ar": "Taca de Portugal",
+"de": "Taca de Portugal",
+"en": "Taca de Portugal",
+"es": "Taca de Portugal",
+"fr": "Taca de Portugal",
+"it": "Taca de Portugal",
+"pt": "Taca de Portugal",
+"tr": "Taca de Portugal"
+},
+"competitionId": "fm_186",
+"home": "Sporting CP",
+"homeNames": {
+"ar": "سبورتينغ لشبونة",
+"de": "Sporting Lissabon",
+"en": "Sporting CP",
+"es": "Sporting de Portugal",
+"fr": "Sporting CP",
+"it": "Sporting Lisbona",
+"pt": "Sporting",
+"tr": "Sporting Lizbon"
+},
+"id": "football-20261216-sporting-cp-atletico",
+"kickoffUtc": "2026-12-16T20:45:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "sporting-de-portugal-atletico-de-madrid-2026-12-16"
+},
+"es:football-20261217-bucaramanga-santa-fe": {
+"lang": "es",
+"m": {
+"away": "Santa Fe",
+"awayNames": {
+"ar": "سانتا في",
+"de": "Santa Fe",
+"en": "Santa Fe",
+"es": "Santa Fe",
+"fr": "Santa Fe",
+"it": "Santa Fe",
+"pt": "Santa Fe",
+"tr": "Santa Fe"
+},
+"broadcasts": {
+"AR": [
+"RCN Nuestra Tele"
+],
+"BR": [
+"RCN Nuestra Tele"
+],
+"CL": [
+"RCN Nuestra Tele"
+],
+"CO": [
+"Win Fútbol +",
+"Win Play"
+],
+"EC": [
+"RCN Nuestra Tele"
+],
+"ES": [
+"RCN Nuestra Tele"
+],
+"MX": [
+"RCN Nuestra Tele"
+],
+"PE": [
+"RCN Nuestra Tele"
+],
+"PT": [
+"Fanatiz"
+],
+"US": [
+"FOX Deportes",
+"Fox Sports online",
+"FOX One"
+],
+"UY": [
+"RCN Nuestra Tele"
+]
+},
+"competition": {
+"ar": "الدوري الكولومبي",
+"de": "Liga BetPlay DIMAYOR",
+"en": "Liga BetPlay DIMAYOR",
+"es": "Liga BetPlay DIMAYOR",
+"fr": "Liga BetPlay DIMAYOR",
+"it": "Liga BetPlay DIMAYOR",
+"pt": "Liga BetPlay DIMAYOR",
+"tr": "Kolombiya Liga BetPlay"
+},
+"competitionId": "liga_dimayor",
+"home": "Bucaramanga",
+"homeNames": {
+"ar": "Atlético Bucaramanga",
+"de": "Atlético Bucaramanga",
+"en": "Atlético Bucaramanga",
+"es": "Atlético Bucaramanga",
+"fr": "Atlético Bucaramanga",
+"it": "Atlético Bucaramanga",
+"pt": "Atlético Bucaramanga",
+"tr": "Atlético Bucaramanga"
+},
+"id": "football-20261217-bucaramanga-santa-fe",
+"kickoffUtc": "2026-12-17T00:30:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "atletico-bucaramanga-santa-fe-2026-12-17"
 },
 "fr:basketball-20261214-kings-pelicans": {
 "lang": "fr",
@@ -9583,1586 +12498,3836 @@
 },
 "slug": "phoenix-suns-atlanta-hawks-2026-12-15"
 },
-"fr:football-20261211-al-ittihad-al-ahli": {
+"fr:basketball-20261216-cavaliers-spurs": {
 "lang": "fr",
 "m": {
-"away": "Al-Ahli",
+"away": "Spurs",
 "awayNames": {
-"ar": "Al-Ahli",
-"de": "Al-Ahli",
-"en": "Al-Ahli",
-"es": "Al-Ahli",
-"fr": "Al-Ahli",
-"it": "Al-Ahli",
-"pt": "Al-Ahli",
-"tr": "Al-Ahli"
+"ar": "سان أنتونيو سبيرز",
+"de": "San Antonio Spurs",
+"en": "San Antonio Spurs",
+"es": "San Antonio Spurs",
+"fr": "San Antonio Spurs",
+"it": "San Antonio Spurs",
+"pt": "San Antonio Spurs",
+"tr": "San Antonio Spurs"
 },
 "broadcasts": {
 "AE": [
-"Thmanyah"
-],
-"AT": [
-"DAZN",
-"Sportdigital Fussball 2",
-"Sportdigital+ App",
-"Sportdigital.de"
-],
-"AU": [
-"OneFootball PPV"
-],
-"BH": [
-"Thmanyah"
-],
-"BR": [
-"Canal GOAT",
-"BandSports",
-"Xsports"
-],
-"CH": [
-"DAZN",
-"Sportdigital Fussball 2",
-"SI Solocalcio"
-],
-"DE": [
-"DAZN Deutschland",
-"Sportdigital+",
-"Sportdigital FUSSBALL2"
-],
-"DZ": [
-"Thmanyah"
-],
-"EG": [
-"Thmanyah"
-],
-"ES": [
-"M+ #Vamos Bar 2",
-"M+ Vamos 2"
-],
-"FR": [
-"DAZN 1 (FR)",
-"DAZN.com (FR)"
-],
-"GH": [
-"ESPN Africa"
-],
-"IQ": [
-"Thmanyah"
-],
-"JO": [
-"Thmanyah"
-],
-"KW": [
-"Thmanyah"
-],
-"LY": [
-"Thmanyah"
-],
-"MA": [
-"Thmanyah"
-],
-"NG": [
-"ESPN Africa"
-],
-"OM": [
-"Thmanyah"
-],
-"PT": [
-"Sport TV 1"
-],
-"QA": [
-"Thmanyah"
-],
-"SA": [
-"Thmanyah",
-"STC TV"
-],
-"TN": [
-"Thmanyah"
-],
-"TR": [
-"HT Spor",
-"S Sport Plus"
-],
-"US": [
-"FOX Soccer Plus",
-"Fox Sports online"
-],
-"ZA": [
-"ESPN Africa"
-]
-},
-"competition": {
-"ar": "دوري روشن السعودي",
-"de": "Saudi Pro League",
-"en": "Saudi Pro League",
-"es": "Liga Profesional Saudí",
-"fr": "Saudi Pro League",
-"it": "Saudi Pro League",
-"pt": "Liga Saudita",
-"tr": "Suudi Pro Lig"
-},
-"competitionId": "saudi_pl",
-"home": "Al Ittihad",
-"homeNames": {
-"ar": "الاتحاد",
-"de": "Al-Ittihad",
-"en": "Al Ittihad",
-"es": "Al Ittihad",
-"fr": "Al-Ittihad",
-"it": "Al Ittihad",
-"pt": "Al-Ittihad",
-"tr": "Al Ittihad"
-},
-"id": "football-20261211-al-ittihad-al-ahli",
-"kickoffUtc": "2026-12-11T17:30:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "al-ittihad-al-ahli-2026-12-11"
-},
-"fr:football-20261211-al-kholood-al-hilal": {
-"lang": "fr",
-"m": {
-"away": "Al Hilal",
-"awayNames": {
-"ar": "الهلال",
-"de": "Al-Hilal",
-"en": "Al Hilal",
-"es": "Al Hilal",
-"fr": "Al-Hilal",
-"it": "Al Hilal",
-"pt": "Al-Hilal",
-"tr": "Al Hilal"
-},
-"broadcasts": {
-"AE": [
-"Thmanyah"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "AR": [
-"OneFootball",
-"Somos FOX YouTube"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "AT": [
-"DAZN",
-"Sportdigital Fussball",
-"OneFootball",
-"OneFootball PPV"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "AU": [
-"OneFootball"
-],
-"BH": [
-"Thmanyah"
-],
-"BR": [
-"Canal GOAT",
-"BandSports",
-"OneFootball",
-"Somos FOX YouTube"
-],
-"CH": [
-"DAZN",
-"Sportdigital Fussball",
-"OneFootball",
-"OneFootball PPV"
-],
-"CL": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"CO": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"DE": [
-"DAZN Deutschland",
-"Sportdigital FUSSBALL",
-"OneFootball Deutschland",
-"Sportdigital+"
-],
-"DZ": [
-"Thmanyah"
-],
-"EC": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"EG": [
-"Thmanyah"
-],
-"ES": [
-"M+ #Vamos Bar 2",
-"OneFootball",
-"M+ Vamos 2"
-],
-"FR": [
-"DAZN 1 (FR)",
-"DAZN.com (FR)"
-],
-"GH": [
-"ESPN Africa"
-],
-"HR": [
-"Arena Sport 1",
-"Arena Sport 3 Croatia",
-"Arena Sport 5 Croatia"
-],
-"IQ": [
-"Thmanyah"
-],
-"JO": [
-"Thmanyah"
-],
-"JP": [
-"OneFootball"
-],
-"KW": [
-"Thmanyah"
-],
-"LY": [
-"Thmanyah"
-],
-"MA": [
-"Thmanyah"
-],
-"MX": [
-"OneFootball",
-"FOX",
-"FOX One"
-],
-"NG": [
-"ESPN Africa"
-],
-"OM": [
-"Thmanyah"
-],
-"PE": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"PT": [
-"Sport TV 1",
-"OneFootball"
-],
-"PY": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"QA": [
-"Thmanyah"
-],
-"SA": [
-"Thmanyah",
-"STC TV"
-],
-"TN": [
-"Thmanyah"
-],
-"TR": [
-"HT Spor",
-"S Sport Plus"
-],
-"US": [
-"FOX Deportes",
-"FOX Sports 2",
-"FOX One",
-"Sling TV"
-],
-"UY": [
-"OneFootball",
-"Somos FOX YouTube"
-],
-"ZA": [
-"ESPN Africa"
-]
-},
-"competition": {
-"ar": "دوري روشن السعودي",
-"de": "Saudi Pro League",
-"en": "Saudi Pro League",
-"es": "Liga Profesional Saudí",
-"fr": "Saudi Pro League",
-"it": "Saudi Pro League",
-"pt": "Liga Saudita",
-"tr": "Suudi Pro Lig"
-},
-"competitionId": "saudi_pl",
-"home": "Al Kholood",
-"homeNames": {
-"ar": "الخلود",
-"de": "Al Kholood",
-"en": "Al Kholood",
-"es": "Al Kholood",
-"fr": "Al Kholood",
-"it": "Al Kholood",
-"pt": "Al Kholood",
-"tr": "Al Kholood"
-},
-"id": "football-20261211-al-kholood-al-hilal",
-"kickoffUtc": "2026-12-11T14:50:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "al-kholood-al-hilal-2026-12-11"
-},
-"fr:football-20261211-auxerre-toulouse": {
-"lang": "fr",
-"m": {
-"away": "Toulouse",
-"awayNames": {
-"ar": "تولوز",
-"de": "FC Toulouse",
-"en": "Toulouse",
-"es": "Toulouse",
-"fr": "Toulouse FC",
-"it": "Tolosa",
-"pt": "Toulouse",
-"tr": "Toulouse"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports"
-],
-"AR": [
-"Disney+ Premium"
-],
-"AT": [
-"DAZN"
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ],
 "BE": [
-"DAZN (BE)"
-],
-"BH": [
-"beIN Sports MENA 2",
-"TOD TV"
+"DAZN",
+"Prime Video",
+"NBA League Pass"
 ],
 "BR": [
-"CazéTV YouTube",
-"CazeTV"
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
 ],
 "CA": [
-"beIN Sport Canada",
-"beIN Sport Canada Espanol"
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
 ],
 "CH": [
-"DAZN"
-],
-"CI": [
-"Canal+"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "CL": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CO": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "CZ": [
-"Nova Sport 4"
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "DE": [
-"DAZN Deutschland"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "DZ": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "EC": [
-"Disney+ Premium"
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "EG": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "ES": [
-"DAZN"
-],
-"FR": [
-"DAZN.com (FR)",
-"Ligue 1+"
-],
-"GB": [
-"Ligue 1+ (UK/ROI)"
-],
-"GH": [
-"SuperSport 1 Africa"
-],
-"HR": [
-"Arena Sport 3 Croatia",
-"Arena Sport 3"
-],
-"IQ": [
-"beIN Sports"
-],
-"JO": [
-"beIN Sports"
-],
-"JP": [
-"DAZN"
-],
-"KR": [
-"Coupang Play"
-],
-"KW": [
-"beIN Sports MENA 2",
-"TOD TV"
-],
-"LY": [
-"beIN Sports"
-],
-"MA": [
-"beIN Sports 2",
-"beIN CONNECT",
-"TOD"
-],
-"ML": [
-"Canal+"
-],
-"MX": [
-"Tubi",
-"FOX One"
-],
-"NG": [
-"SuperSport Kickoff"
-],
-"NL": [
-"Viaplay NL"
-],
-"NO": [
-"Viaplay NO",
-"TV 2 Play (NO)"
-],
-"OM": [
-"beIN Sports"
-],
-"PE": [
-"Disney+ Premium"
-],
-"PT": [
-"Sport TV 3",
-"Fanatiz"
-],
-"PY": [
-"Disney+ Premium"
-],
-"QA": [
-"beIN Sports"
-],
-"SA": [
-"beIN Sports"
-],
-"SN": [
-"Canal+"
-],
-"TN": [
-"beIN Sports"
-],
-"TR": [
-"beIN CONNECT"
-],
-"US": [
-"beIN Sports 3",
-"beIN Sports (US)",
-"beIN Sports en Español (US)",
-"beIN Sports CONNECT (US)"
-],
-"UY": [
-"Disney+ Premium"
-],
-"ZA": [
-"SuperSport Kickoff"
-]
-},
-"competition": {
-"ar": "الدوري الفرنسي",
-"de": "Ligue 1",
-"en": "Ligue 1",
-"es": "Ligue 1",
-"fr": "Ligue 1",
-"it": "Ligue 1",
-"pt": "Ligue 1",
-"tr": "Fransa Ligue 1"
-},
-"competitionId": "ligue1",
-"home": "Auxerre",
-"homeNames": {
-"ar": "أوكسير",
-"de": "AJ Auxerre",
-"en": "AJ Auxerre",
-"es": "Auxerre",
-"fr": "Auxerre",
-"it": "Auxerre",
-"pt": "Auxerre",
-"tr": "Auxerre"
-},
-"id": "football-20261211-auxerre-toulouse",
-"kickoffUtc": "2026-12-11T19:45:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "auxerre-toulouse-fc-2026-12-11"
-},
-"fr:football-20261211-boulogne-rodez": {
-"lang": "fr",
-"m": {
-"away": "Rodez",
-"awayNames": {
-"ar": "روديز",
-"de": "Rodez AF",
-"en": "Rodez",
-"es": "Rodez",
-"fr": "Rodez AF",
-"it": "Rodez",
-"pt": "Rodez",
-"tr": "Rodez"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MAX 6"
-],
-"BH": [
-"beIN Sports MAX 6"
-],
-"DZ": [
-"beIN Sports MAX 6"
-],
-"EG": [
-"beIN Sports MAX 6"
-],
-"FR": [
-"beIN Sports MAX 6 (FR)"
-],
-"IQ": [
-"beIN Sports MAX 6"
-],
-"JO": [
-"beIN Sports MAX 6"
-],
-"KW": [
-"beIN Sports MAX 6"
-],
-"LY": [
-"beIN Sports MAX 6"
-],
-"MA": [
-"beIN Sports MAX 6"
-],
-"OM": [
-"beIN Sports MAX 6"
-],
-"QA": [
-"beIN Sports MAX 6"
-],
-"SA": [
-"beIN Sports MAX 6"
-],
-"TN": [
-"beIN Sports MAX 6"
-]
-},
-"competition": {
-"ar": "الدوري الفرنسي الدرجة الثانية",
-"de": "Ligue 2",
-"en": "Ligue 2",
-"es": "Ligue 2",
-"fr": "Ligue 2",
-"it": "Ligue 2",
-"pt": "Ligue 2",
-"tr": "Fransa Ligue 2"
-},
-"competitionId": "ligue2",
-"home": "Boulogne",
-"homeNames": {
-"ar": "بولوني",
-"de": "Boulogne",
-"en": "Boulogne",
-"es": "Boulogne",
-"fr": "Boulogne",
-"it": "Boulogne",
-"pt": "Boulogne",
-"tr": "Boulogne"
-},
-"id": "football-20261211-boulogne-rodez",
-"kickoffUtc": "2026-12-11T19:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "boulogne-rodez-af-2026-12-11"
-},
-"fr:football-20261211-corum-fk-amedspor": {
-"lang": "fr",
-"m": {
-"away": "Amedspor",
-"awayNames": {
-"ar": "آمد سبور",
-"de": "Amed SK",
-"en": "Amed SK",
-"es": "Amed SK",
-"fr": "Amed SK",
-"it": "Amed SK",
-"pt": "Amed SK",
-"tr": "Amed SK"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"BH": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"BR": [
-"Disney+ Premium"
-],
-"DE": [
-"Digiturk Euro"
-],
-"DZ": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"EG": [
-"beIN Sports MENA 1",
-"TOD TV"
+"DAZN",
+"Prime Video",
+"NBA League Pass"
 ],
 "FR": [
 "beIN Sports",
-"beIN Sports Connect"
-],
-"GH": [
-"ESPN 2 Africa"
-],
-"IQ": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"JO": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"KW": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"LY": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"MA": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"NG": [
-"ESPN 2 Africa"
-],
-"NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"PT": [
-"Fanatiz"
-],
-"QA": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"SA": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"TN": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"TR": [
-"beIN Sports 1"
-],
-"US": [
-"beIN Sports 3",
-"beIN Sports CONNECT (US)"
-],
-"ZA": [
-"ESPN 2 Africa"
-]
-},
-"competition": {
-"ar": "الدوري التركي الممتاز",
-"de": "Süper Lig",
-"en": "Süper Lig",
-"es": "Superliga de Turquía",
-"fr": "Süper Lig",
-"it": "Süper Lig",
-"pt": "Liga Turca",
-"tr": "Trendyol Süper Lig"
-},
-"competitionId": "superlig",
-"home": "Corum FK",
-"homeNames": {
-"ar": "تشوروم",
-"de": "Çorum FK",
-"en": "Çorum FK",
-"es": "Çorum FK",
-"fr": "Çorum FK",
-"it": "Çorum FK",
-"pt": "Çorum FK",
-"tr": "Çorum FK"
-},
-"id": "football-20261211-corum-fk-amedspor",
-"kickoffUtc": "2026-12-11T17:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "corum-fk-amed-sk-2026-12-11"
-},
-"fr:football-20261211-elche-sevilla": {
-"lang": "fr",
-"m": {
-"away": "Sevilla",
-"awayNames": {
-"ar": "إشبيلية",
-"de": "FC Sevilla",
-"en": "Sevilla FC",
-"es": "Sevilla FC",
-"fr": "Séville FC",
-"it": "Siviglia",
-"pt": "Sevilla FC",
-"tr": "Sevilla"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports"
-],
-"AR": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"AT": [
-"DAZN"
-],
-"AU": [
-"beIN CONNECT"
-],
-"BE": [
-"DAZN (BE)"
-],
-"BH": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"BR": [
-"CazéTV YouTube",
-"CazeTV"
-],
-"CA": [
-"TSN+"
-],
-"CH": [
-"DAZN"
-],
-"CI": [
-"Canal+"
-],
-"CL": [
-"ESPN",
-"Disney+ Premium"
-],
-"CO": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"CZ": [
-"Nova Sport 5"
-],
-"DE": [
-"DAZN Deutschland"
-],
-"DZ": [
-"beIN Sports"
-],
-"EC": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"EG": [
-"beIN Sports"
-],
-"ES": [
-"LaLiga TV Bar",
-"M+ LALIGA",
-"M+ LALIGA HDR"
-],
-"FR": [
-"DAZN 1 (FR)",
-"DAZN.com (FR)",
-"Disney+ (FR)"
+"Prime Video",
+"NBA League Pass"
 ],
 "GB": [
-"Premier Sports Player",
-"LaLigaTV"
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "GH": [
-"SuperSport Laliga ROA"
-],
-"IQ": [
-"beIN Sports"
-],
-"IT": [
-"DAZN Italia"
-],
-"JO": [
-"beIN Sports"
-],
-"JP": [
-"DAZN",
-"U-NEXT"
-],
-"KR": [
-"Coupang Play"
-],
-"KW": [
-"beIN Sports MENA 1",
-"TOD TV"
-],
-"LY": [
-"beIN Sports"
-],
-"MA": [
-"beIN Sports 1",
-"beIN CONNECT",
-"beIN Sports English"
-],
-"ML": [
-"Canal+"
-],
-"MX": [
-"Canal 5",
-"SKY Sports",
-"ViX Premium"
-],
-"NG": [
-"SuperSport Laliga Nigeria"
-],
-"NL": [
-"Ziggo Sport 2"
-],
-"NO": [
-"TV 2 Play (NO)",
-"Viaplay NO",
-"TV 2 Sport 1"
-],
-"NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports"
-],
-"PE": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"PT": [
-"DAZN 1"
-],
-"PY": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"QA": [
-"beIN Sports"
-],
-"SA": [
-"beIN Sports"
-],
-"SN": [
-"Canal+"
-],
-"TN": [
-"beIN Sports"
-],
-"TR": [
-"S Sport Plus"
-],
-"US": [
-"ESPN Deportes",
-"ESPN Select",
-"ESPN Unlimited"
-],
-"UY": [
-"ESPN 2",
-"Disney+ Premium"
-],
-"ZA": [
-"SuperSport Laliga"
-]
-},
-"competition": {
-"ar": "الدوري الإسباني",
-"de": "LaLiga",
-"en": "LaLiga",
-"es": "LaLiga",
-"fr": "LaLiga",
-"it": "LaLiga",
-"pt": "LaLiga",
-"tr": "İspanya LaLiga"
-},
-"competitionId": "laliga",
-"home": "Elche",
-"homeNames": {
-"ar": "إلتشي",
-"de": "Elche",
-"en": "Elche",
-"es": "Elche",
-"fr": "Elche",
-"it": "Elche",
-"pt": "Elche",
-"tr": "Elche"
-},
-"id": "football-20261211-elche-sevilla",
-"kickoffUtc": "2026-12-11T20:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "global"
-},
-"slug": "elche-seville-fc-2026-12-11"
-},
-"fr:football-20261211-guingamp-dijon": {
-"lang": "fr",
-"m": {
-"away": "Dijon",
-"awayNames": {
-"ar": "ديجون",
-"de": "Dijon",
-"en": "Dijon",
-"es": "Dijon",
-"fr": "Dijon",
-"it": "Dijon",
-"pt": "Dijon",
-"tr": "Dijon"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MAX 4"
-],
-"BH": [
-"beIN Sports MAX 4"
-],
-"DZ": [
-"beIN Sports MAX 4"
-],
-"EG": [
-"beIN Sports MAX 4"
-],
-"FR": [
-"beIN Sports MAX 4 (FR)"
-],
-"IQ": [
-"beIN Sports MAX 4"
-],
-"JO": [
-"beIN Sports MAX 4"
-],
-"KW": [
-"beIN Sports MAX 4"
-],
-"LY": [
-"beIN Sports MAX 4"
-],
-"MA": [
-"beIN Sports MAX 4"
-],
-"OM": [
-"beIN Sports MAX 4"
-],
-"QA": [
-"beIN Sports MAX 4"
-],
-"SA": [
-"beIN Sports MAX 4"
-],
-"TN": [
-"beIN Sports MAX 4"
-]
-},
-"competition": {
-"ar": "الدوري الفرنسي الدرجة الثانية",
-"de": "Ligue 2",
-"en": "Ligue 2",
-"es": "Ligue 2",
-"fr": "Ligue 2",
-"it": "Ligue 2",
-"pt": "Ligue 2",
-"tr": "Fransa Ligue 2"
-},
-"competitionId": "ligue2",
-"home": "Guingamp",
-"homeNames": {
-"ar": "غانغان",
-"de": "Guingamp",
-"en": "Guingamp",
-"es": "Guingamp",
-"fr": "Guingamp",
-"it": "Guingamp",
-"pt": "Guingamp",
-"tr": "Guingamp"
-},
-"id": "football-20261211-guingamp-dijon",
-"kickoffUtc": "2026-12-11T19:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "guingamp-dijon-2026-12-11"
-},
-"fr:football-20261211-laval-dunkerque": {
-"lang": "fr",
-"m": {
-"away": "Dunkerque",
-"awayNames": {
-"ar": "دونكيرك",
-"de": "Dunkerque",
-"en": "Dunkerque",
-"es": "Dunkerque",
-"fr": "Dunkerque",
-"it": "Dunkerque",
-"pt": "Dunkerque",
-"tr": "Dunkerque"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MAX 8"
-],
-"BH": [
-"beIN Sports MAX 8"
-],
-"DZ": [
-"beIN Sports MAX 8"
-],
-"EG": [
-"beIN Sports MAX 8"
-],
-"FR": [
-"beIN Sports MAX 8 (FR)"
-],
-"IQ": [
-"beIN Sports MAX 8"
-],
-"JO": [
-"beIN Sports MAX 8"
-],
-"KW": [
-"beIN Sports MAX 8"
-],
-"LY": [
-"beIN Sports MAX 8"
-],
-"MA": [
-"beIN Sports MAX 8"
-],
-"OM": [
-"beIN Sports MAX 8"
-],
-"QA": [
-"beIN Sports MAX 8"
-],
-"SA": [
-"beIN Sports MAX 8"
-],
-"TN": [
-"beIN Sports MAX 8"
-]
-},
-"competition": {
-"ar": "الدوري الفرنسي الدرجة الثانية",
-"de": "Ligue 2",
-"en": "Ligue 2",
-"es": "Ligue 2",
-"fr": "Ligue 2",
-"it": "Ligue 2",
-"pt": "Ligue 2",
-"tr": "Fransa Ligue 2"
-},
-"competitionId": "ligue2",
-"home": "Laval",
-"homeNames": {
-"ar": "لافال",
-"de": "Laval",
-"en": "Laval",
-"es": "Laval",
-"fr": "Laval",
-"it": "Laval",
-"pt": "Laval",
-"tr": "Laval"
-},
-"id": "football-20261211-laval-dunkerque",
-"kickoffUtc": "2026-12-11T19:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "laval-dunkerque-2026-12-11"
-},
-"fr:football-20261211-nancy-clermont": {
-"lang": "fr",
-"m": {
-"away": "Clermont",
-"awayNames": {
-"ar": "كليرمون",
-"de": "Clermont Foot",
-"en": "Clermont Foot",
-"es": "Clermont",
-"fr": "Clermont Foot",
-"it": "Clermont",
-"pt": "Clermont",
-"tr": "Clermont"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MAX 5"
-],
-"BH": [
-"beIN Sports MAX 5"
-],
-"DZ": [
-"beIN Sports MAX 5"
-],
-"EG": [
-"beIN Sports MAX 5"
-],
-"FR": [
-"beIN Sports MAX 5 (FR)"
-],
-"IQ": [
-"beIN Sports MAX 5"
-],
-"JO": [
-"beIN Sports MAX 5"
-],
-"KW": [
-"beIN Sports MAX 5"
-],
-"LY": [
-"beIN Sports MAX 5"
-],
-"MA": [
-"beIN Sports MAX 5"
-],
-"OM": [
-"beIN Sports MAX 5"
-],
-"QA": [
-"beIN Sports MAX 5"
-],
-"SA": [
-"beIN Sports MAX 5"
-],
-"TN": [
-"beIN Sports MAX 5"
-]
-},
-"competition": {
-"ar": "الدوري الفرنسي الدرجة الثانية",
-"de": "Ligue 2",
-"en": "Ligue 2",
-"es": "Ligue 2",
-"fr": "Ligue 2",
-"it": "Ligue 2",
-"pt": "Ligue 2",
-"tr": "Fransa Ligue 2"
-},
-"competitionId": "ligue2",
-"home": "Nancy",
-"homeNames": {
-"ar": "نانسي",
-"de": "Nancy",
-"en": "Nancy",
-"es": "Nancy",
-"fr": "Nancy",
-"it": "Nancy",
-"pt": "Nancy",
-"tr": "Nancy"
-},
-"id": "football-20261211-nancy-clermont",
-"kickoffUtc": "2026-12-11T19:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "nancy-clermont-foot-2026-12-11"
-},
-"fr:football-20261211-nantes-annecy-fc": {
-"lang": "fr",
-"m": {
-"away": "Annecy FC",
-"awayNames": {
-"ar": "Annecy FC",
-"de": "Annecy FC",
-"en": "Annecy FC",
-"es": "Annecy FC",
-"fr": "Annecy FC",
-"it": "Annecy FC",
-"pt": "Annecy FC",
-"tr": "Annecy FC"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports MAX 7"
-],
-"BH": [
-"beIN Sports MAX 7"
-],
-"DZ": [
-"beIN Sports MAX 7"
-],
-"EG": [
-"beIN Sports MAX 7"
-],
-"FR": [
-"beIN Sports MAX 7 (FR)"
-],
-"IQ": [
-"beIN Sports MAX 7"
-],
-"JO": [
-"beIN Sports MAX 7"
-],
-"KW": [
-"beIN Sports MAX 7"
-],
-"LY": [
-"beIN Sports MAX 7"
-],
-"MA": [
-"beIN Sports MAX 7"
-],
-"OM": [
-"beIN Sports MAX 7"
-],
-"QA": [
-"beIN Sports MAX 7"
-],
-"SA": [
-"beIN Sports MAX 7"
-],
-"TN": [
-"beIN Sports MAX 7"
-]
-},
-"competition": {
-"ar": "الدوري الفرنسي الدرجة الثانية",
-"de": "Ligue 2",
-"en": "Ligue 2",
-"es": "Ligue 2",
-"fr": "Ligue 2",
-"it": "Ligue 2",
-"pt": "Ligue 2",
-"tr": "Fransa Ligue 2"
-},
-"competitionId": "ligue2",
-"home": "Nantes",
-"homeNames": {
-"ar": "نانت",
-"de": "FC Nantes",
-"en": "Nantes",
-"es": "Nantes",
-"fr": "FC Nantes",
-"it": "Nantes",
-"pt": "Nantes",
-"tr": "Nantes"
-},
-"id": "football-20261211-nantes-annecy-fc",
-"kickoffUtc": "2026-12-11T19:00:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "fc-nantes-annecy-fc-2026-12-11"
-},
-"fr:football-20261211-udinese-frosinone": {
-"lang": "fr",
-"m": {
-"away": "Frosinone",
-"awayNames": {
-"ar": "فروزينوني",
-"de": "Frosinone",
-"en": "Frosinone",
-"es": "Frosinone",
-"fr": "Frosinone",
-"it": "Frosinone",
-"pt": "Frosinone",
-"tr": "Frosinone"
-},
-"broadcasts": {
-"AE": [
-"beIN Sports"
-],
-"AR": [
 "ESPN",
-"Disney+"
-],
-"BE": [
-"DAZN (BE)"
-],
-"BR": [
-"ESPN",
-"Disney+"
-],
-"CA": [
-"DAZN Canada"
-],
-"CI": [
-"Canal+"
-],
-"CL": [
-"ESPN",
-"Disney+"
-],
-"CO": [
-"ESPN",
-"Disney+"
-],
-"CZ": [
-"Sport 1"
-],
-"DE": [
-"DAZN Deutschland"
-],
-"DZ": [
-"beIN Sports"
-],
-"EC": [
-"ESPN",
-"Disney+"
-],
-"EG": [
-"beIN Sports"
-],
-"FR": [
-"DAZN 1 (FR)",
-"DAZN.com (FR)"
-],
-"GB": [
-"DAZN UK"
-],
-"GH": [
-"SuperSport Football"
-],
-"GT": [
-"ESPN",
-"Disney+"
+"Sporty TV",
+"NBA League Pass"
 ],
 "HR": [
-"Arena Sport 1"
-],
-"IQ": [
-"beIN Sports"
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
 ],
 "IT": [
-"DAZN Italia"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
 ],
-"JO": [
-"beIN Sports"
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
 ],
 "KR": [
-"SPOTV NOW"
-],
-"LY": [
-"beIN Sports"
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
 ],
 "MA": [
-"STARZPLAY"
-],
-"ML": [
-"Canal+"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "MX": [
 "ESPN",
-"Disney+"
+"Disney+",
+"Prime Video",
+"NBA League Pass"
 ],
 "NG": [
-"SuperSport Football"
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
 ],
 "NO": [
-"VG TV"
+"HBO Max",
+"NBA League Pass"
 ],
 "NZ": [
-"beIN Sports Connect New Zealand"
-],
-"OM": [
-"beIN Sports"
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ],
 "PE": [
 "ESPN",
-"Disney+"
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
 ],
 "PY": [
 "ESPN",
-"Disney+"
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "QA": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "SA": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "SN": [
-"Canal+"
+"Canal+ Sport",
+"NBA League Pass"
 ],
 "TN": [
-"beIN Sports"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "TR": [
 "S Sport",
-"S Sport Plus"
+"Prime Video",
+"NBA League Pass"
 ],
 "US": [
-"Paramount+ (US)",
-"Universo",
-"TeleXitos",
-"Peacock (Español)"
+"NBC"
 ],
 "UY": [
 "ESPN",
-"Disney+"
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
 ],
 "ZA": [
-"SuperSport Football"
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ]
 },
 "competition": {
-"ar": "الدوري الإيطالي",
-"de": "Serie A",
-"en": "Serie A",
-"es": "Serie A",
-"fr": "Serie A",
-"it": "Serie A",
-"pt": "Serie A",
-"tr": "İtalya Serie A"
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
 },
-"competitionId": "seriea",
-"home": "Udinese",
+"competitionId": "nba",
+"home": "Cavaliers",
 "homeNames": {
-"ar": "Udinese",
-"de": "Udinese",
-"en": "Udinese",
-"es": "Udinese",
-"fr": "Udinese",
-"it": "Udinese",
-"pt": "Udinese",
-"tr": "Udinese"
+"ar": "كليفلاند كافالييرز",
+"de": "Cleveland Cavaliers",
+"en": "Cleveland Cavaliers",
+"es": "Cleveland Cavaliers",
+"fr": "Cleveland Cavaliers",
+"it": "Cleveland Cavaliers",
+"pt": "Cleveland Cavaliers",
+"tr": "Cleveland Cavaliers"
 },
-"id": "football-20261211-udinese-frosinone",
-"kickoffUtc": "2026-12-11T19:45:00Z",
+"id": "basketball-20261216-cavaliers-spurs",
+"kickoffUtc": "2026-12-16T01:00:00Z",
 "sources": [
-"fotmob"
+"espn"
 ],
-"sport": "football",
+"sport": "basketball",
 "tier": "global"
 },
-"slug": "udinese-frosinone-2026-12-11"
+"slug": "cleveland-cavaliers-san-antonio-spurs-2026-12-16"
 },
-"fr:football-20261211-winner-qf-1-winner-qf-2": {
+"fr:basketball-20261216-trail-blazers-nuggets": {
 "lang": "fr",
 "m": {
-"away": "Winner QF 2",
+"away": "Nuggets",
 "awayNames": {
-"ar": "Winner QF 2",
-"de": "Winner QF 2",
-"en": "Winner QF 2",
-"es": "Winner QF 2",
-"fr": "Winner QF 2",
-"it": "Winner QF 2",
-"pt": "Winner QF 2",
-"tr": "Winner QF 2"
+"ar": "دنفر ناجتس",
+"de": "Denver Nuggets",
+"en": "Denver Nuggets",
+"es": "Denver Nuggets",
+"fr": "Denver Nuggets",
+"it": "Denver Nuggets",
+"pt": "Denver Nuggets",
+"tr": "Denver Nuggets"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
 "BE": [
-"Apple TV (BE)"
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
 ],
 "CA": [
-"Apple TV (US)"
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "DE": [
-"Apple TV (DE)"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
 ],
 "FR": [
-"Apple TV (FR)"
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
 ],
 "GB": [
-"Apple TV (UK)"
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
 ],
 "HR": [
-"Apple TV"
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
 ],
 "IT": [
-"Apple TV (IT)"
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
 ],
 "NL": [
-"Apple TV (NL)"
+"ESPN",
+"NBA League Pass"
 ],
 "NO": [
-"Apple TV (NO)"
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
 ],
 "US": [
-"Apple TV (US)"
+"NBC"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
 ]
 },
 "competition": {
-"ar": "الدوري الأمريكي (MLS)",
-"de": "MLS",
-"en": "MLS",
-"es": "MLS",
-"fr": "MLS",
-"it": "MLS",
-"pt": "MLS",
-"tr": "MLS"
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
 },
-"competitionId": "mls",
-"home": "Winner QF 1",
+"competitionId": "nba",
+"home": "Trail Blazers",
 "homeNames": {
-"ar": "Winner QF 1",
-"de": "Winner QF 1",
-"en": "Winner QF 1",
-"es": "Winner QF 1",
-"fr": "Winner QF 1",
-"it": "Winner QF 1",
-"pt": "Winner QF 1",
-"tr": "Winner QF 1"
+"ar": "بورتلاند ترايل بليزرز",
+"de": "Portland Trail Blazers",
+"en": "Portland Trail Blazers",
+"es": "Portland Trail Blazers",
+"fr": "Portland Trail Blazers",
+"it": "Portland Trail Blazers",
+"pt": "Portland Trail Blazers",
+"tr": "Portland Trail Blazers"
 },
-"id": "football-20261211-winner-qf-1-winner-qf-2",
-"kickoffUtc": "2026-12-11T21:00:00Z",
+"id": "basketball-20261216-trail-blazers-nuggets",
+"kickoffUtc": "2026-12-16T04:00:00Z",
 "sources": [
-"fotmob"
+"espn"
 ],
-"sport": "football",
-"tier": "regional"
+"sport": "basketball",
+"tier": "global"
 },
-"slug": "winner-qf-1-winner-qf-2-2026-12-11"
+"slug": "portland-trail-blazers-denver-nuggets-2026-12-16"
+},
+"fr:basketball-20261217-bulls-jazz": {
+"lang": "fr",
+"m": {
+"away": "Jazz",
+"awayNames": {
+"ar": "يوتا جاز",
+"de": "Utah Jazz",
+"en": "Utah Jazz",
+"es": "Utah Jazz",
+"fr": "Utah Jazz",
+"it": "Utah Jazz",
+"pt": "Utah Jazz",
+"tr": "Utah Jazz"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"KJZZ-TV",
+"Jazz+",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Bulls",
+"homeNames": {
+"ar": "شيكاغو بولز",
+"de": "Chicago Bulls",
+"en": "Chicago Bulls",
+"es": "Chicago Bulls",
+"fr": "Chicago Bulls",
+"it": "Chicago Bulls",
+"pt": "Chicago Bulls",
+"tr": "Chicago Bulls"
+},
+"id": "basketball-20261217-bulls-jazz",
+"kickoffUtc": "2026-12-17T01:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "chicago-bulls-utah-jazz-2026-12-17"
+},
+"fr:basketball-20261217-celtics-wizards": {
+"lang": "fr",
+"m": {
+"away": "Wizards",
+"awayNames": {
+"ar": "واشنطن ويزاردز",
+"de": "Washington Wizards",
+"en": "Washington Wizards",
+"es": "Washington Wizards",
+"fr": "Washington Wizards",
+"it": "Washington Wizards",
+"pt": "Washington Wizards",
+"tr": "Washington Wizards"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"ESPN",
+"MNMT"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Celtics",
+"homeNames": {
+"ar": "بوسطن سيلتيكس",
+"de": "Boston Celtics",
+"en": "Boston Celtics",
+"es": "Boston Celtics",
+"fr": "Boston Celtics",
+"it": "Boston Celtics",
+"pt": "Boston Celtics",
+"tr": "Boston Celtics"
+},
+"id": "basketball-20261217-celtics-wizards",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "boston-celtics-washington-wizards-2026-12-17"
+},
+"fr:basketball-20261217-grizzlies-heat": {
+"lang": "fr",
+"m": {
+"away": "Heat",
+"awayNames": {
+"ar": "ميامي هيت",
+"de": "Miami Heat",
+"en": "Miami Heat",
+"es": "Miami Heat",
+"fr": "Miami Heat",
+"it": "Miami Heat",
+"pt": "Miami Heat",
+"tr": "Miami Heat"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Grizzlies",
+"homeNames": {
+"ar": "ممفيس غريزليز",
+"de": "Memphis Grizzlies",
+"en": "Memphis Grizzlies",
+"es": "Memphis Grizzlies",
+"fr": "Memphis Grizzlies",
+"it": "Memphis Grizzlies",
+"pt": "Memphis Grizzlies",
+"tr": "Memphis Grizzlies"
+},
+"id": "basketball-20261217-grizzlies-heat",
+"kickoffUtc": "2026-12-17T01:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "memphis-grizzlies-miami-heat-2026-12-17"
+},
+"fr:basketball-20261217-hornets-clippers": {
+"lang": "fr",
+"m": {
+"away": "Clippers",
+"awayNames": {
+"ar": "لوس أنجلوس كليبرز",
+"de": "LA Clippers",
+"en": "LA Clippers",
+"es": "LA Clippers",
+"fr": "LA Clippers",
+"it": "LA Clippers",
+"pt": "LA Clippers",
+"tr": "LA Clippers"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"ClipperVision",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Hornets",
+"homeNames": {
+"ar": "شارلوت هورنتس",
+"de": "Charlotte Hornets",
+"en": "Charlotte Hornets",
+"es": "Charlotte Hornets",
+"fr": "Charlotte Hornets",
+"it": "Charlotte Hornets",
+"pt": "Charlotte Hornets",
+"tr": "Charlotte Hornets"
+},
+"id": "basketball-20261217-hornets-clippers",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "charlotte-hornets-la-clippers-2026-12-17"
+},
+"fr:basketball-20261217-magic-cavaliers": {
+"lang": "fr",
+"m": {
+"away": "Cavaliers",
+"awayNames": {
+"ar": "كليفلاند كافالييرز",
+"de": "Cleveland Cavaliers",
+"en": "Cleveland Cavaliers",
+"es": "Cleveland Cavaliers",
+"fr": "Cleveland Cavaliers",
+"it": "Cleveland Cavaliers",
+"pt": "Cleveland Cavaliers",
+"tr": "Cleveland Cavaliers"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"DAZN CLE",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Magic",
+"homeNames": {
+"ar": "أورلاندو ماجيك",
+"de": "Orlando Magic",
+"en": "Orlando Magic",
+"es": "Orlando Magic",
+"fr": "Orlando Magic",
+"it": "Orlando Magic",
+"pt": "Orlando Magic",
+"tr": "Orlando Magic"
+},
+"id": "basketball-20261217-magic-cavaliers",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "orlando-magic-cleveland-cavaliers-2026-12-17"
+},
+"fr:basketball-20261217-nets-mavericks": {
+"lang": "fr",
+"m": {
+"away": "Mavericks",
+"awayNames": {
+"ar": "دالاس مافريكس",
+"de": "Dallas Mavericks",
+"en": "Dallas Mavericks",
+"es": "Dallas Mavericks",
+"fr": "Dallas Mavericks",
+"it": "Dallas Mavericks",
+"pt": "Dallas Mavericks",
+"tr": "Dallas Mavericks"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"DAZN (YES)",
+"KFAA-TV",
+"MavsTV",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Nets",
+"homeNames": {
+"ar": "بروكلين نتس",
+"de": "Brooklyn Nets",
+"en": "Brooklyn Nets",
+"es": "Brooklyn Nets",
+"fr": "Brooklyn Nets",
+"it": "Brooklyn Nets",
+"pt": "Brooklyn Nets",
+"tr": "Brooklyn Nets"
+},
+"id": "basketball-20261217-nets-mavericks",
+"kickoffUtc": "2026-12-17T00:30:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "brooklyn-nets-dallas-mavericks-2026-12-17"
+},
+"fr:basketball-20261217-pacers-warriors": {
+"lang": "fr",
+"m": {
+"away": "Warriors",
+"awayNames": {
+"ar": "غولدن ستايت ووريورز",
+"de": "Golden State Warriors",
+"en": "Golden State Warriors",
+"es": "Golden State Warriors",
+"fr": "Golden State Warriors",
+"it": "Golden State Warriors",
+"pt": "Golden State Warriors",
+"tr": "Golden State Warriors"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"DAZN IND",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Pacers",
+"homeNames": {
+"ar": "إنديانا بيسرز",
+"de": "Indiana Pacers",
+"en": "Indiana Pacers",
+"es": "Indiana Pacers",
+"fr": "Indiana Pacers",
+"it": "Indiana Pacers",
+"pt": "Indiana Pacers",
+"tr": "Indiana Pacers"
+},
+"id": "basketball-20261217-pacers-warriors",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "indiana-pacers-golden-state-warriors-2026-12-17"
+},
+"fr:basketball-20261217-pelicans-knicks": {
+"lang": "fr",
+"m": {
+"away": "Knicks",
+"awayNames": {
+"ar": "نيويورك نيكس",
+"de": "New York Knicks",
+"en": "New York Knicks",
+"es": "New York Knicks",
+"fr": "New York Knicks",
+"it": "New York Knicks",
+"pt": "New York Knicks",
+"tr": "New York Knicks"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"GCSEN",
+"Pelicans.com",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Pelicans",
+"homeNames": {
+"ar": "نيو أورلينز بيليكانز",
+"de": "New Orleans Pelicans",
+"en": "New Orleans Pelicans",
+"es": "New Orleans Pelicans",
+"fr": "New Orleans Pelicans",
+"it": "New Orleans Pelicans",
+"pt": "New Orleans Pelicans",
+"tr": "New Orleans Pelicans"
+},
+"id": "basketball-20261217-pelicans-knicks",
+"kickoffUtc": "2026-12-17T01:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "new-orleans-pelicans-new-york-knicks-2026-12-17"
+},
+"fr:basketball-20261217-pistons-suns": {
+"lang": "fr",
+"m": {
+"away": "Suns",
+"awayNames": {
+"ar": "فينيكس صنز",
+"de": "Phoenix Suns",
+"en": "Phoenix Suns",
+"es": "Phoenix Suns",
+"fr": "Phoenix Suns",
+"it": "Phoenix Suns",
+"pt": "Phoenix Suns",
+"tr": "Phoenix Suns"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"Suns Live",
+"Arizona's Family 3TV",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Pistons",
+"homeNames": {
+"ar": "ديترويت بيستونز",
+"de": "Detroit Pistons",
+"en": "Detroit Pistons",
+"es": "Detroit Pistons",
+"fr": "Detroit Pistons",
+"it": "Detroit Pistons",
+"pt": "Detroit Pistons",
+"tr": "Detroit Pistons"
+},
+"id": "basketball-20261217-pistons-suns",
+"kickoffUtc": "2026-12-17T00:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "detroit-pistons-phoenix-suns-2026-12-17"
+},
+"fr:basketball-20261217-raptors-spurs": {
+"lang": "fr",
+"m": {
+"away": "Spurs",
+"awayNames": {
+"ar": "سان أنتونيو سبيرز",
+"de": "San Antonio Spurs",
+"en": "San Antonio Spurs",
+"es": "San Antonio Spurs",
+"fr": "San Antonio Spurs",
+"it": "San Antonio Spurs",
+"pt": "San Antonio Spurs",
+"tr": "San Antonio Spurs"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"DAZN SAS",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Raptors",
+"homeNames": {
+"ar": "تورونتو رابتورز",
+"de": "Toronto Raptors",
+"en": "Toronto Raptors",
+"es": "Toronto Raptors",
+"fr": "Toronto Raptors",
+"it": "Toronto Raptors",
+"pt": "Toronto Raptors",
+"tr": "Toronto Raptors"
+},
+"id": "basketball-20261217-raptors-spurs",
+"kickoffUtc": "2026-12-17T00:30:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "toronto-raptors-san-antonio-spurs-2026-12-17"
+},
+"fr:basketball-20261217-rockets-bucks": {
+"lang": "fr",
+"m": {
+"away": "Bucks",
+"awayNames": {
+"ar": "ميلووكي باكس",
+"de": "Milwaukee Bucks",
+"en": "Milwaukee Bucks",
+"es": "Milwaukee Bucks",
+"fr": "Milwaukee Bucks",
+"it": "Milwaukee Bucks",
+"pt": "Milwaukee Bucks",
+"tr": "Milwaukee Bucks"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"MyMi",
+"Bucks App",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Rockets",
+"homeNames": {
+"ar": "هيوستن روكتس",
+"de": "Houston Rockets",
+"en": "Houston Rockets",
+"es": "Houston Rockets",
+"fr": "Houston Rockets",
+"it": "Houston Rockets",
+"pt": "Houston Rockets",
+"tr": "Houston Rockets"
+},
+"id": "basketball-20261217-rockets-bucks",
+"kickoffUtc": "2026-12-17T01:30:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "houston-rockets-milwaukee-bucks-2026-12-17"
+},
+"fr:basketball-20261217-thunder-kings": {
+"lang": "fr",
+"m": {
+"away": "Kings",
+"awayNames": {
+"ar": "ساكرامنتو كينغز",
+"de": "Sacramento Kings",
+"en": "Sacramento Kings",
+"es": "Sacramento Kings",
+"fr": "Sacramento Kings",
+"it": "Sacramento Kings",
+"pt": "Sacramento Kings",
+"tr": "Sacramento Kings"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"KSBI",
+"Thunder App",
+"NBA League Pass"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Thunder",
+"homeNames": {
+"ar": "أوكلاهوما سيتي ثاندر",
+"de": "Oklahoma City Thunder",
+"en": "Oklahoma City Thunder",
+"es": "Oklahoma City Thunder",
+"fr": "Oklahoma City Thunder",
+"it": "Oklahoma City Thunder",
+"pt": "Oklahoma City Thunder",
+"tr": "Oklahoma City Thunder"
+},
+"id": "basketball-20261217-thunder-kings",
+"kickoffUtc": "2026-12-17T01:00:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "oklahoma-city-thunder-sacramento-kings-2026-12-17"
+},
+"fr:basketball-20261217-timberwolves-lakers": {
+"lang": "fr",
+"m": {
+"away": "Lakers",
+"awayNames": {
+"ar": "لوس أنجلوس ليكرز",
+"de": "Los Angeles Lakers",
+"en": "Los Angeles Lakers",
+"es": "Los Angeles Lakers",
+"fr": "Los Angeles Lakers",
+"it": "Los Angeles Lakers",
+"pt": "Los Angeles Lakers",
+"tr": "Los Angeles Lakers"
+},
+"broadcasts": {
+"AE": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"AR": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"AT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"AU": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"BE": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"BR": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"CA": [
+"TSN",
+"Sportsnet",
+"Prime Video",
+"NBA League Pass"
+],
+"CH": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"CL": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CO": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"CZ": [
+"Nova Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DE": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"DZ": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"EC": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"EG": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"ES": [
+"DAZN",
+"Prime Video",
+"NBA League Pass"
+],
+"FR": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GB": [
+"Sky Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"GH": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"HR": [
+"Sport Klub",
+"Prime Video",
+"NBA League Pass"
+],
+"IT": [
+"Sky Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"JP": [
+"Lemino",
+"Prime Video",
+"WOWOW"
+],
+"KR": [
+"Coupang Play",
+"Prime Video",
+"NBA League Pass"
+],
+"MA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"MX": [
+"ESPN",
+"Disney+",
+"Prime Video",
+"NBA League Pass"
+],
+"NG": [
+"ESPN",
+"Sporty TV",
+"NBA League Pass"
+],
+"NL": [
+"ESPN",
+"NBA League Pass"
+],
+"NO": [
+"HBO Max",
+"NBA League Pass"
+],
+"NZ": [
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+],
+"PE": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"PT": [
+"Sport TV",
+"Prime Video",
+"NBA League Pass"
+],
+"PY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"QA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SA": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"SN": [
+"Canal+ Sport",
+"NBA League Pass"
+],
+"TN": [
+"beIN Sports",
+"Prime Video",
+"NBA League Pass"
+],
+"TR": [
+"S Sport",
+"Prime Video",
+"NBA League Pass"
+],
+"US": [
+"ESPN",
+"Spectrum Sports Net",
+"Spectrum Sports Net +",
+"DAZN MIN"
+],
+"UY": [
+"ESPN",
+"Prime Video",
+"HBO Max",
+"NBA League Pass"
+],
+"ZA": [
+"SuperSport",
+"ESPN",
+"Prime Video",
+"NBA League Pass"
+]
+},
+"competition": {
+"ar": "دوري NBA",
+"de": "NBA",
+"en": "NBA",
+"es": "NBA",
+"fr": "NBA",
+"it": "NBA",
+"pt": "NBA",
+"tr": "NBA"
+},
+"competitionId": "nba",
+"home": "Timberwolves",
+"homeNames": {
+"ar": "مينيسوتا تمبروولفز",
+"de": "Minnesota Timberwolves",
+"en": "Minnesota Timberwolves",
+"es": "Minnesota Timberwolves",
+"fr": "Minnesota Timberwolves",
+"it": "Minnesota Timberwolves",
+"pt": "Minnesota Timberwolves",
+"tr": "Minnesota Timberwolves"
+},
+"id": "basketball-20261217-timberwolves-lakers",
+"kickoffUtc": "2026-12-17T02:30:00Z",
+"sources": [
+"espn"
+],
+"sport": "basketball",
+"tier": "global"
+},
+"slug": "minnesota-timberwolves-los-angeles-lakers-2026-12-17"
 },
 "fr:football-20261214-atalanta-genoa": {
 "lang": "fr",
@@ -12463,5 +17628,1532 @@
 "tier": "regional"
 },
 "slug": "sochaux-montpellier-2026-12-14"
+},
+"fr:football-20261216-al-fayha-al-nassr-fc": {
+"lang": "fr",
+"m": {
+"away": "Al Nassr FC",
+"awayNames": {
+"ar": "Al Nassr FC",
+"de": "Al Nassr FC",
+"en": "Al Nassr FC",
+"es": "Al Nassr FC",
+"fr": "Al Nassr FC",
+"it": "Al Nassr FC",
+"pt": "Al Nassr FC",
+"tr": "Al Nassr FC"
+},
+"broadcasts": {
+"AR": [
+"Fox One MX YouTube"
+],
+"AT": [
+"DAZN",
+"Sportdigital Fussball",
+"OneFootball PPV",
+"Sportdigital+ App"
+],
+"AU": [
+"OneFootball PPV",
+"FOX Sports 3"
+],
+"BR": [
+"Canal GOAT",
+"SporTV 2",
+"OneFootball",
+"Fox One MX YouTube"
+],
+"CH": [
+"DAZN",
+"Sportdigital Fussball",
+"OneFootball PPV",
+"SI Solocalcio"
+],
+"CL": [
+"Fox One MX YouTube"
+],
+"CO": [
+"Fox One MX YouTube"
+],
+"DE": [
+"DAZN Deutschland",
+"Sportdigital FUSSBALL",
+"OneFootball Deutschland",
+"Sportdigital+"
+],
+"EC": [
+"Fox One MX YouTube"
+],
+"ES": [
+"M+ Liga de Campeones 3",
+"M+ #Vamos Bar 2",
+"M+ Vamos 2"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"GH": [
+"ESPN Africa",
+"Startimes World Football"
+],
+"HR": [
+"Arena Sport 1",
+"Arena Sport 3 Croatia",
+"Arena Sport 5 Croatia"
+],
+"MX": [
+"FOX",
+"FOX One"
+],
+"NG": [
+"ESPN Africa",
+"Startimes World Football"
+],
+"PE": [
+"Fox One MX YouTube"
+],
+"PT": [
+"Sport TV 2"
+],
+"PY": [
+"Fox One MX YouTube"
+],
+"SA": [
+"Thmanyah",
+"STC TV"
+],
+"TR": [
+"HT Spor",
+"S Sport Plus"
+],
+"US": [
+"Sling TV",
+"FOX Sports 2",
+"FOX Deportes",
+"FOX One"
+],
+"UY": [
+"Fox One MX YouTube"
+],
+"ZA": [
+"ESPN Africa"
+]
+},
+"competition": {
+"ar": "دوري روشن السعودي",
+"de": "Saudi Pro League",
+"en": "Saudi Pro League",
+"es": "Liga Profesional Saudí",
+"fr": "Saudi Pro League",
+"it": "Saudi Pro League",
+"pt": "Liga Saudita",
+"tr": "Suudi Pro Lig"
+},
+"competitionId": "saudi_pl",
+"home": "Al-Fayha",
+"homeNames": {
+"ar": "Al-Fayha",
+"de": "Al-Fayha",
+"en": "Al-Fayha",
+"es": "Al-Fayha",
+"fr": "Al-Fayha",
+"it": "Al-Fayha",
+"pt": "Al-Fayha",
+"tr": "Al-Fayha"
+},
+"id": "football-20261216-al-fayha-al-nassr-fc",
+"kickoffUtc": "2026-12-16T16:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "al-fayha-al-nassr-fc-2026-12-16"
+},
+"fr:football-20261216-al-shabab-neom": {
+"lang": "fr",
+"m": {
+"away": "Neom",
+"awayNames": {
+"ar": "نيوم",
+"de": "Neom SC",
+"en": "Neom SC",
+"es": "Neom SC",
+"fr": "Neom SC",
+"it": "Neom SC",
+"pt": "Neom SC",
+"tr": "Neom"
+},
+"broadcasts": {
+"AT": [
+"DAZN"
+],
+"BR": [
+"Canal GOAT",
+"OneFootball"
+],
+"CH": [
+"DAZN"
+],
+"DE": [
+"DAZN"
+],
+"FR": [
+"DAZN"
+],
+"SA": [
+"Thmanyah",
+"STC TV"
+],
+"TR": [
+"HT Spor",
+"S Sport Plus"
+],
+"US": [
+"Fox Sports"
+]
+},
+"competition": {
+"ar": "دوري روشن السعودي",
+"de": "Saudi Pro League",
+"en": "Saudi Pro League",
+"es": "Liga Profesional Saudí",
+"fr": "Saudi Pro League",
+"it": "Saudi Pro League",
+"pt": "Liga Saudita",
+"tr": "Suudi Pro Lig"
+},
+"competitionId": "saudi_pl",
+"home": "Al Shabab",
+"homeNames": {
+"ar": "الشباب",
+"de": "Al-Shabab",
+"en": "Al-Shabab",
+"es": "Al-Shabab",
+"fr": "Al-Shabab",
+"it": "Al-Shabab",
+"pt": "Al-Shabab",
+"tr": "Al-Shabab"
+},
+"id": "football-20261216-al-shabab-neom",
+"kickoffUtc": "2026-12-16T14:45:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "al-shabab-neom-sc-2026-12-16"
+},
+"fr:football-20261216-arosa-sc-atletico": {
+"lang": "fr",
+"m": {
+"away": "Atletico",
+"awayNames": {
+"ar": "أتلتيكو مدريد",
+"de": "Atlético Madrid",
+"en": "Atlético Madrid",
+"es": "Atlético de Madrid",
+"fr": "Atlético Madrid",
+"it": "Atlético Madrid",
+"pt": "Atlético de Madrid",
+"tr": "Atletico Madrid"
+},
+"broadcasts": {
+"AR": [
+"ESPN 2",
+"Disney+ Premium"
+],
+"AT": [
+"DAZN"
+],
+"BR": [
+"ESPN 4",
+"Disney+ Premium"
+],
+"CH": [
+"DAZN"
+],
+"CL": [
+"ESPN 2",
+"Disney+ Premium"
+],
+"CO": [
+"ESPN 2",
+"Disney+ Premium"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"ESPN 2",
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV Bar",
+"M+ LALIGA"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"GB": [
+"Premier Sports 1 UK",
+"Premier Sports Player"
+],
+"GH": [
+"StarTimes Sports Life"
+],
+"HR": [
+"Arena Sport 7"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"MX": [
+"SKY Sports"
+],
+"NG": [
+"StarTimes Sports Life"
+],
+"NL": [
+"Ziggo Sport 2"
+],
+"PE": [
+"ESPN 2",
+"Disney+ Premium"
+],
+"PY": [
+"ESPN 2",
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"ESPN 2",
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Arosa SC",
+"homeNames": {
+"ar": "Arosa SC",
+"de": "Arosa SC",
+"en": "Arosa SC",
+"es": "Arosa SC",
+"fr": "Arosa SC",
+"it": "Arosa SC",
+"pt": "Arosa SC",
+"tr": "Arosa SC"
+},
+"id": "football-20261216-arosa-sc-atletico",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "arosa-sc-atletico-madrid-2026-12-16"
+},
+"fr:football-20261216-castellon-albacete": {
+"lang": "fr",
+"m": {
+"away": "Albacete",
+"awayNames": {
+"ar": "Albacete",
+"de": "Albacete",
+"en": "Albacete",
+"es": "Albacete",
+"fr": "Albacete",
+"it": "Albacete",
+"pt": "Albacete",
+"tr": "Albacete"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV M3",
+"M+ LALIGA 4"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Castellon",
+"homeNames": {
+"ar": "Castellón",
+"de": "Castellón",
+"en": "Castellón",
+"es": "Castellón",
+"fr": "Castellón",
+"it": "Castellón",
+"pt": "Castellón",
+"tr": "Castellón"
+},
+"id": "football-20261216-castellon-albacete",
+"kickoffUtc": "2026-12-16T18:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "castellon-albacete-2026-12-16"
+},
+"fr:football-20261216-cd-mirandes-deportivo-a-coruna": {
+"lang": "fr",
+"m": {
+"away": "Deportivo A Coruna",
+"awayNames": {
+"ar": "Deportivo A Coruña",
+"de": "Deportivo A Coruña",
+"en": "Deportivo A Coruña",
+"es": "Deportivo A Coruña",
+"fr": "Deportivo A Coruña",
+"it": "Deportivo A Coruña",
+"pt": "Deportivo A Coruña",
+"tr": "Deportivo A Coruña"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV M3",
+"M+ LALIGA 3"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "CD Mirandes",
+"homeNames": {
+"ar": "CD Mirandés",
+"de": "CD Mirandés",
+"en": "CD Mirandés",
+"es": "CD Mirandés",
+"fr": "CD Mirandés",
+"it": "CD Mirandés",
+"pt": "CD Mirandés",
+"tr": "CD Mirandés"
+},
+"id": "football-20261216-cd-mirandes-deportivo-a-coruna",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "cd-mirandes-deportivo-a-coruna-2026-12-16"
+},
+"fr:football-20261216-crystal-palace-sunderland": {
+"lang": "fr",
+"m": {
+"away": "Sunderland",
+"awayNames": {
+"ar": "سندرلاند",
+"de": "AFC Sunderland",
+"en": "Sunderland",
+"es": "Sunderland",
+"fr": "Sunderland",
+"it": "Sunderland",
+"pt": "Sunderland",
+"tr": "Sunderland"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"AT": [
+"Sky Sport Mix",
+"Sky Stream"
+],
+"AU": [
+"beIN Sports 2"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CA": [
+"DAZN Canada"
+],
+"CL": [
+"ESPN 5",
+"Disney+ Premium"
+],
+"CO": [
+"ESPN 5",
+"Disney+ Premium"
+],
+"CZ": [
+"Nova Sport 3"
+],
+"DE": [
+"Sky Sport Mix",
+"WOW"
+],
+"EC": [
+"ESPN 5",
+"Disney+ Premium"
+],
+"FR": [
+"beIN Sports MAX 4 (FR)"
+],
+"GB": [
+"Sky Sports+ app",
+"Sky Sports+ HD",
+"Sky Sports UHD 1",
+"NOW"
+],
+"GH": [
+"Startimes Sports Arena"
+],
+"HR": [
+"MAXtv To Go",
+"Arena Sport 6"
+],
+"JP": [
+"DAZN"
+],
+"MA": [
+"beIN Sports 3"
+],
+"MX": [
+"Disney+ Premium"
+],
+"NG": [
+"Startimes Sports Arena"
+],
+"NL": [
+"Viaplay NL"
+],
+"NO": [
+"TV 2 Play (NO)",
+"Viaplay NO",
+"V sport 2 NO"
+],
+"NZ": [
+"beIN Sports Connect New Zealand"
+],
+"PE": [
+"ESPN 5",
+"Disney+ Premium"
+],
+"PT": [
+"Sport TV 6"
+],
+"PY": [
+"ESPN 5",
+"Disney+ Premium"
+],
+"US": [
+"CBS Sports Golazo",
+"Paramount+ (US)",
+"Pluto (US)",
+"Roku Channel app (US)"
+],
+"UY": [
+"ESPN 5",
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس الرابطة الإنجليزية",
+"de": "EFL Cup",
+"en": "EFL Cup",
+"es": "EFL Cup",
+"fr": "Coupe de la Ligue anglaise",
+"it": "Coppa di Lega inglese",
+"pt": "Taça da Liga Inglesa",
+"tr": "İngiltere Lig Kupası"
+},
+"competitionId": "efl_cup",
+"home": "Crystal Palace",
+"homeNames": {
+"ar": "كريستال بالاس",
+"de": "Crystal Palace",
+"en": "Crystal Palace",
+"es": "Crystal Palace",
+"fr": "Crystal Palace",
+"it": "Crystal Palace",
+"pt": "Crystal Palace",
+"tr": "Crystal Palace"
+},
+"id": "football-20261216-crystal-palace-sunderland",
+"kickoffUtc": "2026-12-16T19:30:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "crystal-palace-sunderland-2026-12-16"
+},
+"fr:football-20261216-girona-deportivo-alaves": {
+"lang": "fr",
+"m": {
+"away": "Deportivo Alaves",
+"awayNames": {
+"ar": "Deportivo Alavés",
+"de": "Deportivo Alavés",
+"en": "Deportivo Alavés",
+"es": "Deportivo Alavés",
+"fr": "Deportivo Alavés",
+"it": "Deportivo Alavés",
+"pt": "Deportivo Alavés",
+"tr": "Deportivo Alavés"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"AT": [
+"DAZN"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CH": [
+"DAZN"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV M2",
+"M+ Liga de Campeones 2"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"GB": [
+"Premier Sports Player",
+"Premier Sports Events"
+],
+"HR": [
+"Arena Sport 8"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"NL": [
+"Ziggo Sport 5"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Girona",
+"homeNames": {
+"ar": "Girona",
+"de": "Girona",
+"en": "Girona",
+"es": "Girona",
+"fr": "Girona",
+"it": "Girona",
+"pt": "Girona",
+"tr": "Girona"
+},
+"id": "football-20261216-girona-deportivo-alaves",
+"kickoffUtc": "2026-12-16T18:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "girona-deportivo-alaves-2026-12-16"
+},
+"fr:football-20261216-liverpool-bournemouth": {
+"lang": "fr",
+"m": {
+"away": "Bournemouth",
+"awayNames": {
+"ar": "بورنموث",
+"de": "Bournemouth",
+"en": "AFC Bournemouth",
+"es": "Bournemouth",
+"fr": "Bournemouth",
+"it": "Bournemouth",
+"pt": "Bournemouth",
+"tr": "Bournemouth"
+},
+"broadcasts": {
+"AR": [
+"ESPN",
+"Disney+ Premium"
+],
+"AT": [
+"Sky Sports Premier League",
+"Sky Sport Top Event",
+"Sky Stream"
+],
+"AU": [
+"beIN Sports 3"
+],
+"BR": [
+"ESPN",
+"Disney+ Premium"
+],
+"CA": [
+"DAZN Canada"
+],
+"CL": [
+"ESPN",
+"Disney+ Premium"
+],
+"CO": [
+"ESPN",
+"Disney+ Premium"
+],
+"CZ": [
+"Nova Sport 1"
+],
+"DE": [
+"Sky Sport Premier League",
+"Sky Top Event",
+"WOW"
+],
+"EC": [
+"ESPN",
+"Disney+ Premium"
+],
+"FR": [
+"beIN Sports 1 (FR)"
+],
+"GB": [
+"Sky Sports+ app",
+"Sky Sports Main Event",
+"Sky Sports Football",
+"Sky Sports Main Event UHD"
+],
+"GH": [
+"CANAL+ Sport 3",
+"Supersport Grandstand ROA",
+"SuperSport Premier League ROA",
+"Startimes World Football"
+],
+"HR": [
+"Arena Sport 1"
+],
+"JP": [
+"DAZN"
+],
+"MA": [
+"beIN Sports 2",
+"beIN Sports English 2"
+],
+"MX": [
+"ESPN 2",
+"Disney+ Premium"
+],
+"NG": [
+"CANAL+ Sport 3",
+"Supersport Grandstand ROA",
+"SuperSport Premier League Nigeria",
+"Startimes World Football"
+],
+"NL": [
+"Viaplay NL"
+],
+"NO": [
+"TV 2 Play (NO)",
+"Viaplay NO",
+"V sport 1 NO"
+],
+"NZ": [
+"beIN Sports Connect New Zealand"
+],
+"PE": [
+"ESPN",
+"Disney+ Premium"
+],
+"PT": [
+"Sport TV 3"
+],
+"PY": [
+"ESPN",
+"Disney+ Premium"
+],
+"US": [
+"Paramount+ (US)",
+"CBS Sports Golazo",
+"Pluto (US)",
+"Roku Channel app (US)"
+],
+"UY": [
+"ESPN",
+"Disney+ Premium"
+],
+"ZA": [
+"Supersport Grandstand",
+"SuperSport Premier League"
+]
+},
+"competition": {
+"ar": "كأس الرابطة الإنجليزية",
+"de": "EFL Cup",
+"en": "EFL Cup",
+"es": "EFL Cup",
+"fr": "Coupe de la Ligue anglaise",
+"it": "Coppa di Lega inglese",
+"pt": "Taça da Liga Inglesa",
+"tr": "İngiltere Lig Kupası"
+},
+"competitionId": "efl_cup",
+"home": "Liverpool",
+"homeNames": {
+"ar": "ليفربول",
+"de": "Liverpool",
+"en": "Liverpool",
+"es": "Liverpool",
+"fr": "Liverpool",
+"it": "Liverpool",
+"pt": "Liverpool",
+"tr": "Liverpool"
+},
+"id": "football-20261216-liverpool-bournemouth",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "liverpool-bournemouth-2026-12-16"
+},
+"fr:football-20261216-napoli-fiorentina": {
+"lang": "fr",
+"m": {
+"away": "Fiorentina",
+"awayNames": {
+"ar": "فيورنتينا",
+"de": "Fiorentina",
+"en": "Fiorentina",
+"es": "Fiorentina",
+"fr": "Fiorentina",
+"it": "Fiorentina",
+"pt": "Fiorentina",
+"tr": "Fiorentina"
+},
+"broadcasts": {
+"AR": [
+"DSports",
+"DGO",
+"Amazon Prime Video",
+"Paramount+"
+],
+"AT": [
+"DAZN"
+],
+"AU": [
+"Paramount+"
+],
+"BE": [
+"DAZN (BE)",
+"DAZN 1 (BE)"
+],
+"BR": [
+"SportyNet YouTube"
+],
+"CA": [
+"DAZN Canada",
+"TLN"
+],
+"CH": [
+"DAZN",
+"Italia 1"
+],
+"CL": [
+"DAZN",
+"DSports",
+"DGO",
+"Paramount+"
+],
+"CO": [
+"DAZN",
+"DSports",
+"Win Play",
+"DGO"
+],
+"CZ": [
+"Sport 1"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"DAZN",
+"DSports",
+"DGO",
+"Paramount+"
+],
+"ES": [
+"DAZN",
+"DAZN 1",
+"DAZN 1 Bar"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"GB": [
+"Premier Sports Player",
+"Premier Sports 2 UK"
+],
+"HR": [
+"Arena Sport 3 Croatia",
+"Arena Sport 3"
+],
+"IT": [
+"Italia 1"
+],
+"JP": [
+"DAZN"
+],
+"KR": [
+"SPOTV NOW"
+],
+"MX": [
+"FOX",
+"FOX One"
+],
+"NL": [
+"Ziggo Sport Kanaal 14",
+"Ziggo Sport",
+"Ziggo Sport 3"
+],
+"NO": [
+"VG TV"
+],
+"PE": [
+"DAZN",
+"DSports",
+"DGO",
+"Paramount+"
+],
+"PT": [
+"Sport TV 4"
+],
+"TR": [
+"TRT Spor"
+],
+"US": [
+"Paramount+ (US)"
+],
+"UY": [
+"DAZN",
+"DSports",
+"DGO",
+"Paramount+"
+]
+},
+"competition": {
+"ar": "كأس إيطاليا",
+"de": "Coppa Italia",
+"en": "Coppa Italia",
+"es": "Copa Italia",
+"fr": "Coupe d'Italie",
+"it": "Coppa Italia",
+"pt": "Taça de Itália",
+"tr": "İtalya Kupası"
+},
+"competitionId": "coppa_italia",
+"home": "Napoli",
+"homeNames": {
+"ar": "نابولي",
+"de": "SSC Neapel",
+"en": "SSC Napoli",
+"es": "Nápoles",
+"fr": "Naples",
+"it": "SSC Napoli",
+"pt": "Nápoles",
+"tr": "Napoli"
+},
+"id": "football-20261216-napoli-fiorentina",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "naples-fiorentina-2026-12-16"
+},
+"fr:football-20261216-psg-mamelodi-sundowns-fc": {
+"lang": "fr",
+"m": {
+"away": "Mamelodi Sundowns FC",
+"awayNames": {
+"ar": "Mamelodi Sundowns FC",
+"de": "Mamelodi Sundowns FC",
+"en": "Mamelodi Sundowns FC",
+"es": "Mamelodi Sundowns FC",
+"fr": "Mamelodi Sundowns FC",
+"it": "Mamelodi Sundowns FC",
+"pt": "Mamelodi Sundowns FC",
+"tr": "Mamelodi Sundowns FC"
+},
+"broadcasts": {
+"AR": [
+"DAZN App Gratis"
+],
+"AT": [
+"Noch zu bestätigen"
+],
+"AU": [
+"beIN Sports 1"
+],
+"BE": [
+"DAZN (BE)"
+],
+"BR": [
+"SporTV",
+"Rede Globo",
+"CazéTV YouTube",
+"CazeTV"
+],
+"CA": [
+"beIN Sport Canada Espanol"
+],
+"CH": [
+"Noch zu bestätigen"
+],
+"CL": [
+"DAZN App Gratis"
+],
+"CO": [
+"DAZN App Gratis"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"DAZN App Gratis"
+],
+"ES": [
+"DAZN",
+"DAZN App Gratis"
+],
+"FR": [
+"beIN Sports 1 (FR)",
+"M6"
+],
+"GB": [
+"DAZN UK"
+],
+"GH": [
+"SuperSport 1 Africa"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"確認予定"
+],
+"MX": [
+"TUDN",
+"ViX Premium"
+],
+"NG": [
+"SuperSport Kickoff"
+],
+"NL": [
+"DAZN (NL)"
+],
+"NO": [
+"VG TV"
+],
+"NZ": [
+"beIN Sports Connect New Zealand"
+],
+"PE": [
+"DAZN App Gratis"
+],
+"PY": [
+"DAZN App Gratis"
+],
+"TR": [
+"beIN Sports 2"
+],
+"US": [
+"beIN Sports 3",
+"beIN Sports (US)",
+"beIN Sports en Español (US)",
+"beIN Sports CONNECT (US)"
+],
+"UY": [
+"DAZN App Gratis"
+],
+"ZA": [
+"SuperSport Kickoff"
+]
+},
+"competition": {
+"ar": "FIFA Intercontinental Cup",
+"de": "FIFA Intercontinental Cup",
+"en": "FIFA Intercontinental Cup",
+"es": "FIFA Intercontinental Cup",
+"fr": "FIFA Intercontinental Cup",
+"it": "FIFA Intercontinental Cup",
+"pt": "FIFA Intercontinental Cup",
+"tr": "FIFA Intercontinental Cup"
+},
+"competitionId": "fm_10703",
+"home": "PSG",
+"homeNames": {
+"ar": "باريس سان جيرمان",
+"de": "Paris Saint-Germain",
+"en": "Paris Saint-Germain",
+"es": "PSG",
+"fr": "Paris Saint-Germain",
+"it": "PSG",
+"pt": "PSG",
+"tr": "PSG"
+},
+"id": "football-20261216-psg-mamelodi-sundowns-fc",
+"kickoffUtc": "2026-12-16T16:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "paris-saint-germain-mamelodi-sundowns-fc-2026-12-16"
+},
+"fr:football-20261216-rayo-majadahonda-osasuna": {
+"lang": "fr",
+"m": {
+"away": "Osasuna",
+"awayNames": {
+"ar": "أوساسونا",
+"de": "CA Osasuna",
+"en": "Osasuna",
+"es": "Osasuna",
+"fr": "Osasuna",
+"it": "Osasuna",
+"pt": "Osasuna",
+"tr": "Osasuna"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV M2",
+"M+ Liga de Campeones 3"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Rayo Majadahonda",
+"homeNames": {
+"ar": "Rayo Majadahonda",
+"de": "Rayo Majadahonda",
+"en": "Rayo Majadahonda",
+"es": "Rayo Majadahonda",
+"fr": "Rayo Majadahonda",
+"it": "Rayo Majadahonda",
+"pt": "Rayo Majadahonda",
+"tr": "Rayo Majadahonda"
+},
+"id": "football-20261216-rayo-majadahonda-osasuna",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "rayo-majadahonda-osasuna-2026-12-16"
+},
+"fr:football-20261216-reus-real-sociedad": {
+"lang": "fr",
+"m": {
+"away": "Real Sociedad",
+"awayNames": {
+"ar": "ريال سوسيداد",
+"de": "Real Sociedad",
+"en": "Real Sociedad",
+"es": "Real Sociedad",
+"fr": "Real Sociedad",
+"it": "Real Sociedad",
+"pt": "Real Sociedad",
+"tr": "Real Sociedad"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"AT": [
+"DAZN"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CH": [
+"DAZN"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"LaLiga TV Bar",
+"M+ Liga de Campeones"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"GB": [
+"Premier Sports Player",
+"Premier Sports Events"
+],
+"GH": [
+"StarTimes Sports Premium"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"NG": [
+"StarTimes Sports Premium"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Reus",
+"homeNames": {
+"ar": "Reus",
+"de": "Reus",
+"en": "Reus",
+"es": "Reus",
+"fr": "Reus",
+"it": "Reus",
+"pt": "Reus",
+"tr": "Reus"
+},
+"id": "football-20261216-reus-real-sociedad",
+"kickoffUtc": "2026-12-16T18:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "reus-real-sociedad-2026-12-16"
+},
+"fr:football-20261216-sant-andreu-valencia": {
+"lang": "fr",
+"m": {
+"away": "Valencia",
+"awayNames": {
+"ar": "فالنسيا",
+"de": "FC Valencia",
+"en": "Valencia CF",
+"es": "Valencia CF",
+"fr": "Valence CF",
+"it": "Valencia",
+"pt": "Valencia CF",
+"tr": "Valencia"
+},
+"broadcasts": {
+"AR": [
+"Disney+ Premium"
+],
+"AT": [
+"DAZN"
+],
+"BR": [
+"Disney+ Premium"
+],
+"CH": [
+"DAZN"
+],
+"CL": [
+"Disney+ Premium"
+],
+"CO": [
+"Disney+ Premium"
+],
+"DE": [
+"DAZN Deutschland"
+],
+"EC": [
+"Disney+ Premium"
+],
+"ES": [
+"RTVE Play",
+"LaLiga TV M4",
+"M+ LALIGA 2",
+"Teledeporte"
+],
+"FR": [
+"DAZN.com (FR)"
+],
+"IT": [
+"DAZN Italia"
+],
+"JP": [
+"U-NEXT"
+],
+"MX": [
+"SKY Sports"
+],
+"PE": [
+"Disney+ Premium"
+],
+"PY": [
+"Disney+ Premium"
+],
+"US": [
+"ESPN Select",
+"ESPN Unlimited"
+],
+"UY": [
+"Disney+ Premium"
+]
+},
+"competition": {
+"ar": "كأس ملك إسبانيا",
+"de": "Copa del Rey",
+"en": "Copa del Rey",
+"es": "Copa del Rey",
+"fr": "Coupe du Roi",
+"it": "Coppa del Re",
+"pt": "Copa do Rei",
+"tr": "İspanya Kral Kupası"
+},
+"competitionId": "copa_del_rey",
+"home": "Sant Andreu",
+"homeNames": {
+"ar": "Sant Andreu",
+"de": "Sant Andreu",
+"en": "Sant Andreu",
+"es": "Sant Andreu",
+"fr": "Sant Andreu",
+"it": "Sant Andreu",
+"pt": "Sant Andreu",
+"tr": "Sant Andreu"
+},
+"id": "football-20261216-sant-andreu-valencia",
+"kickoffUtc": "2026-12-16T20:00:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "regional"
+},
+"slug": "sant-andreu-valence-cf-2026-12-16"
 }
 }
