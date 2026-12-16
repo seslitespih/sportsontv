@@ -8118,6 +8118,9 @@
 "tr": "Al Nassr FC"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "Fox One MX YouTube"
 ],
@@ -8130,6 +8133,9 @@
 "AU": [
 "OneFootball PPV",
 "FOX Sports 3"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -8155,8 +8161,14 @@
 "OneFootball Deutschland",
 "Sportdigital+"
 ],
+"DZ": [
+"Thmanyah"
+],
 "EC": [
 "Fox One MX YouTube"
+],
+"EG": [
+"Thmanyah"
 ],
 "ES": [
 "M+ Liga de Campeones 3",
@@ -8175,6 +8187,21 @@
 "Arena Sport 3 Croatia",
 "Arena Sport 5 Croatia"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "MX": [
 "FOX",
 "FOX One"
@@ -8182,6 +8209,9 @@
 "NG": [
 "ESPN Africa",
 "Startimes World Football"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "Fox One MX YouTube"
@@ -8192,9 +8222,15 @@
 "PY": [
 "Fox One MX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -8424,8 +8460,14 @@
 "tr": "Albacete"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -8436,8 +8478,14 @@
 "CO": [
 "Disney+ Premium"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M3",
@@ -8446,17 +8494,44 @@
 "FR": [
 "DAZN.com (FR)"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -8513,8 +8588,14 @@
 "tr": "Deportivo A Coruña"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -8525,8 +8606,14 @@
 "CO": [
 "Disney+ Premium"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M3",
@@ -8535,17 +8622,44 @@
 "FR": [
 "DAZN.com (FR)"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -8602,11 +8716,17 @@
 "tr": "Deportivo Alavés"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AT": [
 "DAZN"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -8623,8 +8743,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M2",
@@ -8640,20 +8766,47 @@
 "HR": [
 "Arena Sport 8"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "U-NEXT"
 ],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
 "NL": [
 "Ziggo Sport 5"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -9011,6 +9164,9 @@
 "PE": [
 "DAZN App Gratis"
 ],
+"PT": [
+"Fanatiz"
+],
 "PY": [
 "DAZN App Gratis"
 ],
@@ -9215,11 +9371,17 @@
 "tr": "Real Sociedad"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AT": [
 "DAZN"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -9236,8 +9398,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV Bar",
@@ -9253,20 +9421,47 @@
 "GH": [
 "StarTimes Sports Premium"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "U-NEXT"
 ],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
 "NG": [
 "StarTimes Sports Premium"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -17825,6 +18020,113 @@
 },
 "slug": "sochaux-montpellier-2026-12-14"
 },
+"fr:football-20261216-al-fateh-fc-al-kholood": {
+"lang": "fr",
+"m": {
+"away": "Al Kholood",
+"awayNames": {
+"ar": "الخلود",
+"de": "Al Kholood",
+"en": "Al Kholood",
+"es": "Al Kholood",
+"fr": "Al Kholood",
+"it": "Al Kholood",
+"pt": "Al Kholood",
+"tr": "Al Kholood"
+},
+"broadcasts": {
+"AE": [
+"Thmanyah"
+],
+"AT": [
+"DAZN"
+],
+"BH": [
+"Thmanyah"
+],
+"CH": [
+"DAZN"
+],
+"DE": [
+"DAZN"
+],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
+"FR": [
+"DAZN"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"OM": [
+"Thmanyah"
+],
+"QA": [
+"Thmanyah"
+],
+"SA": [
+"Thmanyah"
+],
+"TN": [
+"Thmanyah"
+],
+"TR": [
+"HT Spor",
+"S Sport Plus"
+],
+"US": [
+"Fox Sports"
+]
+},
+"competition": {
+"ar": "دوري روشن السعودي",
+"de": "Saudi Pro League",
+"en": "Saudi Pro League",
+"es": "Liga Profesional Saudí",
+"fr": "Saudi Pro League",
+"it": "Saudi Pro League",
+"pt": "Liga Saudita",
+"tr": "Suudi Pro Lig"
+},
+"competitionId": "saudi_pl",
+"home": "Al Fateh FC",
+"homeNames": {
+"ar": "الفتح",
+"de": "Al Fateh FC",
+"en": "Al Fateh FC",
+"es": "Al Fateh FC",
+"fr": "Al Fateh FC",
+"it": "Al Fateh FC",
+"pt": "Al Fateh FC",
+"tr": "Al Fateh FC"
+},
+"id": "football-20261216-al-fateh-fc-al-kholood",
+"kickoffUtc": "2026-12-16T14:30:00Z",
+"sources": [
+"kooora",
+"goal.com"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "al-fateh-fc-al-kholood-2026-12-16"
+},
 "fr:football-20261216-al-fayha-al-nassr-fc": {
 "lang": "fr",
 "m": {
@@ -17840,6 +18142,9 @@
 "tr": "Al Nassr FC"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "Fox One MX YouTube"
 ],
@@ -17852,6 +18157,9 @@
 "AU": [
 "OneFootball PPV",
 "FOX Sports 3"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -17877,8 +18185,14 @@
 "OneFootball Deutschland",
 "Sportdigital+"
 ],
+"DZ": [
+"Thmanyah"
+],
 "EC": [
 "Fox One MX YouTube"
+],
+"EG": [
+"Thmanyah"
 ],
 "ES": [
 "M+ Liga de Campeones 3",
@@ -17897,6 +18211,21 @@
 "Arena Sport 3 Croatia",
 "Arena Sport 5 Croatia"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "MX": [
 "FOX",
 "FOX One"
@@ -17904,6 +18233,9 @@
 "NG": [
 "ESPN Africa",
 "Startimes World Football"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "Fox One MX YouTube"
@@ -17914,9 +18246,15 @@
 "PY": [
 "Fox One MX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -18257,8 +18595,14 @@
 "tr": "Albacete"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -18269,8 +18613,14 @@
 "CO": [
 "Disney+ Premium"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M3",
@@ -18279,17 +18629,44 @@
 "FR": [
 "DAZN.com (FR)"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -18346,8 +18723,14 @@
 "tr": "Deportivo A Coruña"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -18358,8 +18741,14 @@
 "CO": [
 "Disney+ Premium"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M3",
@@ -18368,17 +18757,44 @@
 "FR": [
 "DAZN.com (FR)"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -18626,11 +19042,17 @@
 "tr": "Deportivo Alavés"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AT": [
 "DAZN"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -18647,8 +19069,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M2",
@@ -18664,20 +19092,47 @@
 "HR": [
 "Arena Sport 8"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "U-NEXT"
 ],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
 "NL": [
 "Ziggo Sport 5"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -19241,6 +19696,9 @@
 "PE": [
 "DAZN App Gratis"
 ],
+"PT": [
+"Fanatiz"
+],
 "PY": [
 "DAZN App Gratis"
 ],
@@ -19445,11 +19903,17 @@
 "tr": "Real Sociedad"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AT": [
 "DAZN"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -19466,8 +19930,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV Bar",
@@ -19483,20 +19953,47 @@
 "GH": [
 "StarTimes Sports Premium"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "U-NEXT"
 ],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
 "NG": [
 "StarTimes Sports Premium"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
