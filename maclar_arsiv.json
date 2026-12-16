@@ -8260,12 +8260,18 @@
 "tr": "Atletico Madrid"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "ESPN 2",
 "Disney+ Premium"
 ],
 "AT": [
 "DAZN"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "ESPN 4",
@@ -8285,9 +8291,15 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "ESPN 2",
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV Bar",
@@ -8306,11 +8318,26 @@
 "HR": [
 "Arena Sport 7"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
 ],
 "MX": [
 "SKY Sports"
@@ -8321,6 +8348,9 @@
 "NL": [
 "Ziggo Sport 2"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "ESPN 2",
 "Disney+ Premium"
@@ -8328,6 +8358,15 @@
 "PY": [
 "ESPN 2",
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -8671,6 +8710,9 @@
 "tr": "Fiorentina"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "DSports",
 "DGO",
@@ -8686,6 +8728,9 @@
 "BE": [
 "DAZN (BE)",
 "DAZN 1 (BE)"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "SportyNet YouTube"
@@ -8716,11 +8761,17 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "DAZN",
 "DSports",
 "DGO",
 "Paramount+"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "DAZN",
@@ -8738,14 +8789,29 @@
 "Arena Sport 3 Croatia",
 "Arena Sport 3"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "Italia 1"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
 ],
 "MX": [
 "FOX",
@@ -8759,6 +8825,9 @@
 "NO": [
 "VG TV"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "DAZN",
 "DSports",
@@ -8767,6 +8836,15 @@
 ],
 "PT": [
 "Sport TV 4"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "TR": [
 "TRT Spor"
@@ -8828,6 +8906,9 @@
 "tr": "Mamelodi Sundowns FC"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 1"
+],
 "AR": [
 "DAZN App Gratis"
 ],
@@ -8839,6 +8920,9 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 1"
 ],
 "BR": [
 "SporTV",
@@ -8861,8 +8945,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"beIN Sports MENA 1"
+],
 "EC": [
 "DAZN App Gratis"
+],
+"EG": [
+"beIN Sports MENA 1"
 ],
 "ES": [
 "DAZN",
@@ -8878,11 +8968,26 @@
 "GH": [
 "SuperSport 1 Africa"
 ],
+"IQ": [
+"beIN Sports MENA 1"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"beIN Sports MENA 1"
+],
 "JP": [
 "確認予定"
+],
+"KW": [
+"beIN Sports MENA 1"
+],
+"LY": [
+"beIN Sports MENA 1"
+],
+"MA": [
+"beIN Sports MENA 1"
 ],
 "MX": [
 "TUDN",
@@ -8900,11 +9005,24 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 1"
+],
 "PE": [
 "DAZN App Gratis"
 ],
 "PY": [
 "DAZN App Gratis"
+],
+"QA": [
+"beIN Sports MENA 1",
+"ALKASS Five"
+],
+"SA": [
+"beIN Sports MENA 1"
+],
+"TN": [
+"beIN Sports MENA 1"
 ],
 "TR": [
 "beIN Sports 2"
@@ -8969,8 +9087,14 @@
 "tr": "Osasuna"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -8981,8 +9105,14 @@
 "CO": [
 "Disney+ Premium"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M2",
@@ -8991,17 +9121,44 @@
 "FR": [
 "DAZN.com (FR)"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -9166,11 +9323,17 @@
 "tr": "Valencia"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AT": [
 "DAZN"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -9187,8 +9350,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "RTVE Play",
@@ -9199,20 +9368,47 @@
 "FR": [
 "DAZN.com (FR)"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "U-NEXT"
 ],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
 "MX": [
 "SKY Sports"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -17786,8 +17982,14 @@
 "tr": "Neom"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AT": [
 "DAZN"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -17799,12 +18001,42 @@
 "DE": [
 "DAZN"
 ],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
 "FR": [
 "DAZN"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"OM": [
+"Thmanyah"
+],
+"QA": [
+"Thmanyah"
 ],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -17861,12 +18093,18 @@
 "tr": "Atletico Madrid"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "ESPN 2",
 "Disney+ Premium"
 ],
 "AT": [
 "DAZN"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "ESPN 4",
@@ -17886,9 +18124,15 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "ESPN 2",
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV Bar",
@@ -17907,11 +18151,26 @@
 "HR": [
 "Arena Sport 7"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
 ],
 "MX": [
 "SKY Sports"
@@ -17922,6 +18181,9 @@
 "NL": [
 "Ziggo Sport 2"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "ESPN 2",
 "Disney+ Premium"
@@ -17929,6 +18191,15 @@
 "PY": [
 "ESPN 2",
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -18164,6 +18435,10 @@
 "tr": "Sunderland"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "AR": [
 "Disney+ Premium"
 ],
@@ -18173,6 +18448,10 @@
 ],
 "AU": [
 "beIN Sports 2"
+],
+"BH": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "BR": [
 "Disney+ Premium"
@@ -18195,9 +18474,17 @@
 "Sky Sport Mix",
 "WOW"
 ],
+"DZ": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "EC": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"EG": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "FR": [
 "beIN Sports MAX 4 (FR)"
@@ -18215,8 +18502,24 @@
 "MAXtv To Go",
 "Arena Sport 6"
 ],
+"IQ": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "MA": [
 "beIN Sports 3"
@@ -18238,6 +18541,10 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "PE": [
 "ESPN 5",
 "Disney+ Premium"
@@ -18248,6 +18555,18 @@
 "PY": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "US": [
 "CBS Sports Golazo",
@@ -18415,6 +18734,10 @@
 "tr": "Bournemouth"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "AR": [
 "ESPN",
 "Disney+ Premium"
@@ -18426,6 +18749,10 @@
 ],
 "AU": [
 "beIN Sports 3"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "BR": [
 "ESPN",
@@ -18450,9 +18777,17 @@
 "Sky Top Event",
 "WOW"
 ],
+"DZ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "EC": [
 "ESPN",
 "Disney+ Premium"
+],
+"EG": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "FR": [
 "beIN Sports 1 (FR)"
@@ -18472,8 +18807,24 @@
 "HR": [
 "Arena Sport 1"
 ],
+"IQ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"JO": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "MA": [
 "beIN Sports 2",
@@ -18500,6 +18851,10 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "PE": [
 "ESPN",
 "Disney+ Premium"
@@ -18510,6 +18865,18 @@
 "PY": [
 "ESPN",
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "US": [
 "Paramount+ (US)",
@@ -18573,6 +18940,9 @@
 "tr": "Fiorentina"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "DSports",
 "DGO",
@@ -18588,6 +18958,9 @@
 "BE": [
 "DAZN (BE)",
 "DAZN 1 (BE)"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "SportyNet YouTube"
@@ -18618,11 +18991,17 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "DAZN",
 "DSports",
 "DGO",
 "Paramount+"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "DAZN",
@@ -18640,14 +19019,29 @@
 "Arena Sport 3 Croatia",
 "Arena Sport 3"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "Italia 1"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
 ],
 "MX": [
 "FOX",
@@ -18661,6 +19055,9 @@
 "NO": [
 "VG TV"
 ],
+"OM": [
+"MBC Shahid"
+],
 "PE": [
 "DAZN",
 "DSports",
@@ -18669,6 +19066,15 @@
 ],
 "PT": [
 "Sport TV 4"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "TR": [
 "TRT Spor"
@@ -18730,6 +19136,9 @@
 "tr": "Mamelodi Sundowns FC"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 1"
+],
 "AR": [
 "DAZN App Gratis"
 ],
@@ -18741,6 +19150,9 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 1"
 ],
 "BR": [
 "SporTV",
@@ -18763,8 +19175,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"beIN Sports MENA 1"
+],
 "EC": [
 "DAZN App Gratis"
+],
+"EG": [
+"beIN Sports MENA 1"
 ],
 "ES": [
 "DAZN",
@@ -18780,11 +19198,26 @@
 "GH": [
 "SuperSport 1 Africa"
 ],
+"IQ": [
+"beIN Sports MENA 1"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"beIN Sports MENA 1"
+],
 "JP": [
 "確認予定"
+],
+"KW": [
+"beIN Sports MENA 1"
+],
+"LY": [
+"beIN Sports MENA 1"
+],
+"MA": [
+"beIN Sports MENA 1"
 ],
 "MX": [
 "TUDN",
@@ -18802,11 +19235,24 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 1"
+],
 "PE": [
 "DAZN App Gratis"
 ],
 "PY": [
 "DAZN App Gratis"
+],
+"QA": [
+"beIN Sports MENA 1",
+"ALKASS Five"
+],
+"SA": [
+"beIN Sports MENA 1"
+],
+"TN": [
+"beIN Sports MENA 1"
 ],
 "TR": [
 "beIN Sports 2"
@@ -18871,8 +19317,14 @@
 "tr": "Osasuna"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -18883,8 +19335,14 @@
 "CO": [
 "Disney+ Premium"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "LaLiga TV M2",
@@ -18893,17 +19351,44 @@
 "FR": [
 "DAZN.com (FR)"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"MBC Shahid"
+],
 "JP": [
 "U-NEXT"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
@@ -19068,11 +19553,17 @@
 "tr": "Valencia"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AT": [
 "DAZN"
+],
+"BH": [
+"MBC Shahid"
 ],
 "BR": [
 "Disney+ Premium"
@@ -19089,8 +19580,14 @@
 "DE": [
 "DAZN Deutschland"
 ],
+"DZ": [
+"MBC Shahid"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid"
 ],
 "ES": [
 "RTVE Play",
@@ -19101,20 +19598,47 @@
 "FR": [
 "DAZN.com (FR)"
 ],
+"IQ": [
+"MBC Shahid"
+],
 "IT": [
 "DAZN Italia"
+],
+"JO": [
+"MBC Shahid"
 ],
 "JP": [
 "U-NEXT"
 ],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
+],
 "MX": [
 "SKY Sports"
+],
+"OM": [
+"MBC Shahid"
 ],
 "PE": [
 "Disney+ Premium"
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "US": [
 "ESPN Select",
