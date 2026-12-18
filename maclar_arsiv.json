@@ -12930,6 +12930,10 @@
 "tr": "Werder Bremen"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
 "AR": [
 "ESPN 3",
 "Disney+ Premium"
@@ -12947,6 +12951,10 @@
 "BE": [
 "Play Sports 1",
 "Play Sports"
+],
+"BH": [
+"MBC Shahid",
+"beIN Sports MAX 9"
 ],
 "BR": [
 "Canal GOAT",
@@ -12981,9 +12989,17 @@
 "Sky Bundesliga UHD",
 "Sky Sport News"
 ],
+"DZ": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
 "EC": [
 "ESPN",
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid",
+"beIN Sports MAX 9"
 ],
 "ES": [
 "DAZN",
@@ -13003,11 +13019,27 @@
 "Sportklub 2 Slovenia",
 "Sportklub 2 Croatia"
 ],
+"IQ": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
+"JO": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
+"LY": [
+"MBC Shahid",
+"beIN Sports MAX 9"
 ],
 "MA": [
 "Shahid",
@@ -13032,6 +13064,10 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
 "PE": [
 "ESPN 2",
 "Disney+ Premium"
@@ -13042,6 +13078,18 @@
 "PY": [
 "ESPN 2",
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
+"SA": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
+"TN": [
+"MBC Shahid",
+"beIN Sports MAX 9"
 ],
 "TR": [
 "S Sport",
@@ -27185,6 +27233,113 @@
 },
 "slug": "1-fc-nurnberg-vfl-osnabruck-2026-12-18"
 },
+"fr:football-20261218-al-khaleej-al-diriyah": {
+"lang": "fr",
+"m": {
+"away": "Al Diriyah",
+"awayNames": {
+"ar": "الدرعية",
+"de": "Al Diriyah",
+"en": "Al Diriyah",
+"es": "Al Diriyah",
+"fr": "Al Diriyah",
+"it": "Al Diriyah",
+"pt": "Al Diriyah",
+"tr": "Al Diriyah"
+},
+"broadcasts": {
+"AE": [
+"Thmanyah"
+],
+"AT": [
+"DAZN"
+],
+"BH": [
+"Thmanyah"
+],
+"CH": [
+"DAZN"
+],
+"DE": [
+"DAZN"
+],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
+"FR": [
+"DAZN"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"OM": [
+"Thmanyah"
+],
+"QA": [
+"Thmanyah"
+],
+"SA": [
+"Thmanyah"
+],
+"TN": [
+"Thmanyah"
+],
+"TR": [
+"HT Spor",
+"S Sport Plus"
+],
+"US": [
+"Fox Sports"
+]
+},
+"competition": {
+"ar": "دوري روشن السعودي",
+"de": "Saudi Pro League",
+"en": "Saudi Pro League",
+"es": "Liga Profesional Saudí",
+"fr": "Saudi Pro League",
+"it": "Saudi Pro League",
+"pt": "Liga Saudita",
+"tr": "Suudi Pro Lig"
+},
+"competitionId": "saudi_pl",
+"home": "Al-Khaleej",
+"homeNames": {
+"ar": "الخليج",
+"de": "Al-Khaleej",
+"en": "Al-Khaleej",
+"es": "Al-Khaleej",
+"fr": "Al-Khaleej",
+"it": "Al-Khaleej",
+"pt": "Al-Khaleej",
+"tr": "Al-Khaleej"
+},
+"id": "football-20261218-al-khaleej-al-diriyah",
+"kickoffUtc": "2026-12-18T13:00:00Z",
+"sources": [
+"kooora",
+"goal.com"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "al-khaleej-al-diriyah-2026-12-18"
+},
 "fr:football-20261218-al-taawoun-al-faisaly": {
 "lang": "fr",
 "m": {
@@ -27200,8 +27355,14 @@
 "tr": "Al-Faisaly"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AT": [
 "DAZN"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "BandSports"
@@ -27212,12 +27373,42 @@
 "DE": [
 "DAZN"
 ],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
+],
 "FR": [
 "DAZN"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"OM": [
+"Thmanyah"
+],
+"QA": [
+"Thmanyah"
 ],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -27332,8 +27523,47 @@
 "tr": "Angers"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 6"
+],
+"BH": [
+"beIN Sports MAX 6"
+],
+"DZ": [
+"beIN Sports MAX 6"
+],
+"EG": [
+"beIN Sports MAX 6"
+],
 "FR": [
 "beIN Sports MAX 6 (FR)"
+],
+"IQ": [
+"beIN Sports MAX 6"
+],
+"JO": [
+"beIN Sports MAX 6"
+],
+"KW": [
+"beIN Sports MAX 6"
+],
+"LY": [
+"beIN Sports MAX 6"
+],
+"MA": [
+"beIN Sports MAX 6"
+],
+"OM": [
+"beIN Sports MAX 6"
+],
+"QA": [
+"beIN Sports MAX 6"
+],
+"SA": [
+"beIN Sports MAX 6"
+],
+"TN": [
+"beIN Sports MAX 6"
 ]
 },
 "competition": {
@@ -27383,6 +27613,10 @@
 "tr": "Werder Bremen"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
 "AR": [
 "ESPN 3",
 "Disney+ Premium"
@@ -27400,6 +27634,10 @@
 "BE": [
 "Play Sports 1",
 "Play Sports"
+],
+"BH": [
+"MBC Shahid",
+"beIN Sports MAX 9"
 ],
 "BR": [
 "Canal GOAT",
@@ -27434,9 +27672,17 @@
 "Sky Bundesliga UHD",
 "Sky Sport News"
 ],
+"DZ": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
 "EC": [
 "ESPN",
 "Disney+ Premium"
+],
+"EG": [
+"MBC Shahid",
+"beIN Sports MAX 9"
 ],
 "ES": [
 "DAZN",
@@ -27456,11 +27702,27 @@
 "Sportklub 2 Slovenia",
 "Sportklub 2 Croatia"
 ],
+"IQ": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
+"JO": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
 "JP": [
 "DAZN"
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
+"LY": [
+"MBC Shahid",
+"beIN Sports MAX 9"
 ],
 "MA": [
 "Shahid",
@@ -27485,6 +27747,10 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
 "PE": [
 "ESPN 2",
 "Disney+ Premium"
@@ -27495,6 +27761,18 @@
 "PY": [
 "ESPN 2",
 "Disney+ Premium"
+],
+"QA": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
+"SA": [
+"MBC Shahid",
+"beIN Sports MAX 9"
+],
+"TN": [
+"MBC Shahid",
+"beIN Sports MAX 9"
 ],
 "TR": [
 "S Sport",
@@ -27805,11 +28083,19 @@
 "tr": "Fenerbahçe"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "AR": [
 "Disney+ Premium"
 ],
 "AU": [
 "beIN Sports 1"
+],
+"BH": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "BR": [
 "ESPN 4",
@@ -27831,8 +28117,16 @@
 "DE": [
 "Digiturk Euro"
 ],
+"DZ": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "EC": [
 "Disney+ Premium"
+],
+"EG": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "FR": [
 "beIN Sports 2 (FR)"
@@ -27843,6 +28137,26 @@
 "HR": [
 "Sport Klub 1"
 ],
+"IQ": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"KW": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"MA": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "MX": [
 "Disney+ Premium"
 ],
@@ -27851,6 +28165,10 @@
 ],
 "NZ": [
 "beIN Sports Connect New Zealand"
+],
+"OM": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "PE": [
 "Disney+ Premium"
@@ -27861,6 +28179,18 @@
 ],
 "PY": [
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "TR": [
 "beIN Sports 1"
@@ -28136,11 +28466,19 @@
 "tr": "Toulouse"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "AT": [
 "DAZN",
 "Sportdigital Fussball",
 "Sportdigital+ App",
 "Sportdigital.de"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "CH": [
 "DAZN",
@@ -28155,6 +28493,14 @@
 "Sportdigital FUSSBALL",
 "Sportdigital+"
 ],
+"DZ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"EG": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "FR": [
 "beIN Sports 1 (FR)"
 ],
@@ -28163,6 +28509,25 @@
 ],
 "HR": [
 "Arena Sport 1"
+],
+"IQ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"JO": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"JP": [
+"DAZN"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "MA": [
 "beIN Sports 2 France",
@@ -28173,6 +28538,22 @@
 ],
 "NZ": [
 "beIN Sports Connect New Zealand"
+],
+"OM": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"QA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "TR": [
 "beIN Sports 4"
@@ -28230,10 +28611,20 @@
 "tr": "Lorient"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
 "AT": [
 "Sportdigital+ App",
 "Sportdigital1+",
 "Sportdigital.de"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
 ],
 "CH": [
 "Blue Sport 8 Live",
@@ -28244,11 +28635,44 @@
 "Sportdigital1+",
 "Sportdigital+"
 ],
+"DZ": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
+"EG": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
 "FR": [
 "beIN Sports MAX 7 (FR)"
 ],
 "GH": [
 "StarTimes Sports Focus"
+],
+"IQ": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
+"JO": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
+"JP": [
+"DAZN"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
+"LY": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
 ],
 "MA": [
 "beIN Sports 2"
@@ -28258,6 +28682,26 @@
 ],
 "NZ": [
 "beIN Sports Connect New Zealand"
+],
+"OM": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
+"QA": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
+"SA": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
+],
+"TN": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 7"
 ],
 "TR": [
 "beIN Sports 3"
@@ -28315,11 +28759,19 @@
 "tr": "Strasbourg"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "AT": [
 "DAZN",
 "Sportdigital Fussball",
 "Sportdigital+ App",
 "Sportdigital.de"
+],
+"BH": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "CH": [
 "DAZN",
@@ -28334,12 +28786,39 @@
 "Sportdigital+",
 "Sportdigital FUSSBALL"
 ],
+"DZ": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"EG": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
 "FR": [
 "beIN Sports MAX 4 (FR)"
 ],
 "GH": [
 "StarTimes Sports Life",
 "Sporty TV"
+],
+"IQ": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"JP": [
+"DAZN"
+],
+"KW": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "MA": [
 "beIN Sports 3"
@@ -28349,6 +28828,22 @@
 ],
 "NZ": [
 "beIN Sports Connect New Zealand"
+],
+"OM": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"QA": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MENA 3",
+"beIN Sports MAX 4"
 ],
 "TR": [
 "beIN Sports 4"
