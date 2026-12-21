@@ -7450,6 +7450,9 @@
 "tr": "Al-Shabab"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "Fox One MX YouTube"
 ],
@@ -7461,6 +7464,9 @@
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -7484,8 +7490,14 @@
 "Sportdigital FUSSBALL2",
 "Sportdigital+"
 ],
+"DZ": [
+"Thmanyah"
+],
 "EC": [
 "Fox One MX YouTube"
+],
+"EG": [
+"Thmanyah"
 ],
 "ES": [
 "M+ #Vamos Bar 2",
@@ -7503,6 +7515,21 @@
 "Arena Sport 5 Croatia",
 "Arena Sport 1"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "MX": [
 "Tubi",
 "FOX One"
@@ -7510,6 +7537,9 @@
 "NG": [
 "ESPN Africa",
 "StarTimes Sports Life"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "Fox One MX YouTube"
@@ -7521,9 +7551,15 @@
 "PY": [
 "Fox One MX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -7589,11 +7625,17 @@
 "tr": "Al Hilal"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AT": [
 "DAZN"
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -7606,6 +7648,12 @@
 ],
 "DE": [
 "DAZN Deutschland"
+],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
 ],
 "ES": [
 "M+ Liga de Campeones",
@@ -7624,16 +7672,40 @@
 "HR": [
 "Arena Sport 5 Croatia"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "NG": [
 "ESPN Africa",
 "Startimes World Football"
 ],
+"OM": [
+"Thmanyah"
+],
 "PT": [
 "Sport TV 1"
+],
+"QA": [
+"Thmanyah"
 ],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -7714,6 +7786,10 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "BR": [
 "CazéTV YouTube",
@@ -7802,6 +7878,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -7931,6 +8011,9 @@
 "BE": [
 "DAZN (BE)"
 ],
+"BR": [
+"DAZN"
+],
 "CH": [
 "DAZN"
 ],
@@ -8032,6 +8115,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -8121,6 +8208,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -17352,6 +17443,9 @@
 "tr": "Al-Shabab"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AR": [
 "Fox One MX YouTube"
 ],
@@ -17363,6 +17457,9 @@
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -17386,8 +17483,14 @@
 "Sportdigital FUSSBALL2",
 "Sportdigital+"
 ],
+"DZ": [
+"Thmanyah"
+],
 "EC": [
 "Fox One MX YouTube"
+],
+"EG": [
+"Thmanyah"
 ],
 "ES": [
 "M+ #Vamos Bar 2",
@@ -17405,6 +17508,21 @@
 "Arena Sport 5 Croatia",
 "Arena Sport 1"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "MX": [
 "Tubi",
 "FOX One"
@@ -17412,6 +17530,9 @@
 "NG": [
 "ESPN Africa",
 "StarTimes Sports Life"
+],
+"OM": [
+"Thmanyah"
 ],
 "PE": [
 "Fox One MX YouTube"
@@ -17423,9 +17544,15 @@
 "PY": [
 "Fox One MX YouTube"
 ],
+"QA": [
+"Thmanyah"
+],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -17491,11 +17618,17 @@
 "tr": "Al Hilal"
 },
 "broadcasts": {
+"AE": [
+"Thmanyah"
+],
 "AT": [
 "DAZN"
 ],
 "AU": [
 "OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
 ],
 "BR": [
 "Canal GOAT",
@@ -17508,6 +17641,12 @@
 ],
 "DE": [
 "DAZN Deutschland"
+],
+"DZ": [
+"Thmanyah"
+],
+"EG": [
+"Thmanyah"
 ],
 "ES": [
 "M+ Liga de Campeones",
@@ -17526,16 +17665,40 @@
 "HR": [
 "Arena Sport 5 Croatia"
 ],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
 "NG": [
 "ESPN Africa",
 "Startimes World Football"
 ],
+"OM": [
+"Thmanyah"
+],
 "PT": [
 "Sport TV 1"
+],
+"QA": [
+"Thmanyah"
 ],
 "SA": [
 "Thmanyah",
 "STC TV"
+],
+"TN": [
+"Thmanyah"
 ],
 "TR": [
 "HT Spor",
@@ -17616,6 +17779,10 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "BR": [
 "CazéTV YouTube",
@@ -17704,6 +17871,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -17833,6 +18004,9 @@
 "BE": [
 "DAZN (BE)"
 ],
+"BR": [
+"DAZN"
+],
 "CH": [
 "DAZN"
 ],
@@ -17934,6 +18108,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -18023,6 +18201,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -18450,12 +18632,22 @@
 "tr": "Kocaelispor"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
+],
 "AR": [
 "FOX Sports",
 "Disney+ Premium"
 ],
 "AU": [
 "beIN Sports 3"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
 ],
 "BR": [
 "ESPN 3",
@@ -18475,15 +18667,45 @@
 "DE": [
 "Digiturk Euro"
 ],
+"DZ": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
+],
 "EC": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"EG": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
 ],
 "FR": [
 "beIN Sports 2 (FR)"
 ],
 "GH": [
 "ESPN 2 Africa"
+],
+"IQ": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
+],
+"JO": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
+],
+"LY": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
 ],
 "MA": [
 "beIN Sports 2 France"
@@ -18494,6 +18716,11 @@
 ],
 "NG": [
 "ESPN 2 Africa"
+],
+"OM": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
 ],
 "PE": [
 "ESPN 5",
@@ -18506,6 +18733,21 @@
 "PY": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
+],
+"SA": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
+],
+"TN": [
+"beIN Sports MENA 2",
+"TOD TV",
+"beIN Sports MAX 4"
 ],
 "TR": [
 "beIN Sports 1"
