@@ -6061,6 +6061,9 @@
 "tr": "Estoril"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 6"
+],
 "AR": [
 "DGO",
 "DSports 2",
@@ -6075,6 +6078,9 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MAX 6"
 ],
 "BR": [
 "ESPN",
@@ -6108,11 +6114,17 @@
 "OneFootball Deutschland",
 "Sportdigital+"
 ],
+"DZ": [
+"beIN Sports MAX 6"
+],
 "EC": [
 "DAZN",
 "DSports 2",
 "DGO",
 "Paramount+"
+],
+"EG": [
+"beIN Sports MAX 6"
 ],
 "ES": [
 "DAZN"
@@ -6128,11 +6140,26 @@
 "Arena Sport 1",
 "Arena Sport 3 Croatia"
 ],
+"IQ": [
+"beIN Sports MAX 6"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"beIN Sports MAX 6"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MAX 6"
+],
+"LY": [
+"beIN Sports MAX 6"
+],
+"MA": [
+"beIN Sports MAX 6"
 ],
 "MX": [
 "Claro Sports",
@@ -6140,6 +6167,9 @@
 ],
 "NO": [
 "VG TV"
+],
+"OM": [
+"beIN Sports MAX 6"
 ],
 "PE": [
 "DAZN",
@@ -6150,6 +6180,15 @@
 "PT": [
 "Sport TV 1",
 "Fanatiz"
+],
+"QA": [
+"beIN Sports MAX 6"
+],
+"SA": [
+"beIN Sports MAX 6"
+],
+"TN": [
+"beIN Sports MAX 6"
 ],
 "TR": [
 "beIN Sports 4"
@@ -12441,9 +12480,15 @@
 "tr": "Académico Viseu"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 5"
+],
 "AT": [
 "Sportdigital+ App",
 "Sportdigital.de"
+],
+"BH": [
+"beIN Sports MAX 5"
 ],
 "BR": [
 "ESPN 4",
@@ -12452,11 +12497,44 @@
 "DE": [
 "Sportdigital+"
 ],
+"DZ": [
+"beIN Sports MAX 5"
+],
+"EG": [
+"beIN Sports MAX 5"
+],
 "FR": [
 "beIN Sports MAX 5 (FR)"
 ],
+"IQ": [
+"beIN Sports MAX 5"
+],
+"JO": [
+"beIN Sports MAX 5"
+],
+"KW": [
+"beIN Sports MAX 5"
+],
+"LY": [
+"beIN Sports MAX 5"
+],
+"MA": [
+"beIN Sports MAX 5"
+],
+"OM": [
+"beIN Sports MAX 5"
+],
 "PT": [
 "Sport TV 2"
+],
+"QA": [
+"beIN Sports MAX 5"
+],
+"SA": [
+"beIN Sports MAX 5"
+],
+"TN": [
+"beIN Sports MAX 5"
 ],
 "TR": [
 "beIN Sports 3",
@@ -12510,9 +12588,15 @@
 "tr": "Lazio"
 },
 "broadcasts": {
+"AE": [
+"MBC Shahid"
+],
 "BE": [
 "DAZN 1 (BE)",
 "DAZN (BE)"
+],
+"BH": [
+"MBC Shahid"
 ],
 "CA": [
 "DAZN Canada",
@@ -12523,6 +12607,12 @@
 ],
 "DE": [
 "DAZN Deutschland"
+],
+"DZ": [
+"MBC Shahid"
+],
+"EG": [
+"MBC Shahid"
 ],
 "FR": [
 "DAZN.com (FR)"
@@ -12535,8 +12625,23 @@
 "Arena Sport 1",
 "MAX To Go"
 ],
+"IQ": [
+"MBC Shahid"
+],
+"JO": [
+"MBC Shahid"
+],
 "KR": [
 "SPOTV NOW"
+],
+"KW": [
+"MBC Shahid"
+],
+"LY": [
+"MBC Shahid"
+],
+"MA": [
+"MBC Shahid"
 ],
 "NL": [
 "Ziggo Sport",
@@ -12544,6 +12649,18 @@
 ],
 "NO": [
 "VG TV"
+],
+"OM": [
+"MBC Shahid"
+],
+"QA": [
+"MBC Shahid"
+],
+"SA": [
+"MBC Shahid"
+],
+"TN": [
+"MBC Shahid"
 ],
 "TR": [
 "TRT Spor",
@@ -12603,6 +12720,9 @@
 "tr": "Estoril"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MAX 6"
+],
 "AR": [
 "DGO",
 "DSports 2",
@@ -12617,6 +12737,9 @@
 ],
 "BE": [
 "DAZN (BE)"
+],
+"BH": [
+"beIN Sports MAX 6"
 ],
 "BR": [
 "ESPN",
@@ -12650,11 +12773,17 @@
 "OneFootball Deutschland",
 "Sportdigital+"
 ],
+"DZ": [
+"beIN Sports MAX 6"
+],
 "EC": [
 "DAZN",
 "DSports 2",
 "DGO",
 "Paramount+"
+],
+"EG": [
+"beIN Sports MAX 6"
 ],
 "ES": [
 "DAZN"
@@ -12670,11 +12799,26 @@
 "Arena Sport 1",
 "Arena Sport 3 Croatia"
 ],
+"IQ": [
+"beIN Sports MAX 6"
+],
 "IT": [
 "DAZN Italia"
 ],
+"JO": [
+"beIN Sports MAX 6"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MAX 6"
+],
+"LY": [
+"beIN Sports MAX 6"
+],
+"MA": [
+"beIN Sports MAX 6"
 ],
 "MX": [
 "Claro Sports",
@@ -12682,6 +12826,9 @@
 ],
 "NO": [
 "VG TV"
+],
+"OM": [
+"beIN Sports MAX 6"
 ],
 "PE": [
 "DAZN",
@@ -12692,6 +12839,15 @@
 "PT": [
 "Sport TV 1",
 "Fanatiz"
+],
+"QA": [
+"beIN Sports MAX 6"
+],
+"SA": [
+"beIN Sports MAX 6"
+],
+"TN": [
+"beIN Sports MAX 6"
 ],
 "TR": [
 "beIN Sports 4"
