@@ -6933,6 +6933,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -7022,6 +7026,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -7264,6 +7272,10 @@
 "Play Sports",
 "Play Sports 3"
 ],
+"BH": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
 "BR": [
 "ESPN Brasil YouTube",
 "Disney+ Premium"
@@ -7348,6 +7360,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 3",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -7494,6 +7510,10 @@
 "Play Sports",
 "Play Sports 2"
 ],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -7575,6 +7595,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -7717,6 +7741,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -7806,6 +7834,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -7949,6 +7981,10 @@
 "AU": [
 "Stan Sport"
 ],
+"BH": [
+"beIN Sports MENA 4",
+"TOD TV"
+],
 "BR": [
 "ESPN 4",
 "Disney+ Premium"
@@ -8026,6 +8062,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 4",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -8165,6 +8205,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -8254,6 +8298,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -8397,6 +8445,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "Disney+ Premium"
 ],
@@ -8479,6 +8531,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -15591,6 +15647,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -15680,6 +15740,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -15805,11 +15869,19 @@
 "tr": "Birmingham City"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "AR": [
 "FOX Sports"
 ],
 "AU": [
 "beIN Sports 3"
+],
+"BH": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "BR": [
 "ESPN 2"
@@ -15828,9 +15900,17 @@
 "CZ": [
 "Nova Sport 3"
 ],
+"DZ": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "EC": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"EG": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "FR": [
 "beIN Sports MAX 4 (FR)"
@@ -15848,8 +15928,24 @@
 "Arena Sport 5 Croatia",
 "Arena Sport 5"
 ],
+"IQ": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
+"JO": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "MA": [
 "beIN Sports 5"
@@ -15873,6 +15969,10 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "PE": [
 "ESPN 5",
 "Disney+ Premium"
@@ -15883,6 +15983,18 @@
 "PY": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "TR": [
 "S Sport Plus"
@@ -15964,6 +16076,10 @@
 "BE": [
 "Play Sports",
 "Play Sports 3"
+],
+"BH": [
+"beIN Sports MENA 3",
+"TOD TV"
 ],
 "BR": [
 "ESPN Brasil YouTube",
@@ -16049,6 +16165,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 3",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -16195,6 +16315,10 @@
 "Play Sports",
 "Play Sports 2"
 ],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -16276,6 +16400,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -16418,6 +16546,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -16507,6 +16639,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -16650,6 +16786,10 @@
 "AU": [
 "Stan Sport"
 ],
+"BH": [
+"beIN Sports MENA 4",
+"TOD TV"
+],
 "BR": [
 "ESPN 4",
 "Disney+ Premium"
@@ -16727,6 +16867,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 4",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -16866,6 +17010,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -16955,6 +17103,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -17079,11 +17231,19 @@
 "tr": "Middlesbrough"
 },
 "broadcasts": {
+"AE": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "AR": [
 "FOX Sports"
 ],
 "AU": [
 "beIN Sports 3"
+],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "BR": [
 "ESPN 4"
@@ -17102,9 +17262,17 @@
 "CZ": [
 "Nova Sport 4"
 ],
+"DZ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "EC": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"EG": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "FR": [
 "beIN Sports MAX 4 (FR)"
@@ -17124,8 +17292,24 @@
 "Arena sport 2",
 "MAX To Go"
 ],
+"IQ": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"JO": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "JP": [
 "DAZN"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"LY": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "MA": [
 "beIN Sports English 2"
@@ -17150,6 +17334,10 @@
 "NZ": [
 "beIN Sports Connect New Zealand"
 ],
+"OM": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "PE": [
 "ESPN 5",
 "Disney+ Premium"
@@ -17160,6 +17348,18 @@
 "PY": [
 "ESPN 5",
 "Disney+ Premium"
+],
+"QA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"SA": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
+"TN": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "TR": [
 "S Sport Plus"
@@ -17245,6 +17445,10 @@
 "Play Sports 1",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "Disney+ Premium"
 ],
@@ -17327,6 +17531,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
