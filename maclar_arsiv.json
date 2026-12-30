@@ -8884,109 +8884,6 @@
 },
 "slug": "mantova-padova-2026-12-27"
 },
-"es:football-20261227-modena-palermo": {
-"lang": "es",
-"m": {
-"away": "Palermo",
-"awayNames": {
-"ar": "باليرمو",
-"de": "US Palermo",
-"en": "Palermo",
-"es": "Palermo",
-"fr": "Palerme",
-"it": "Palermo",
-"pt": "Palermo",
-"tr": "Palermo"
-},
-"broadcasts": {
-"AR": [
-"OneFootball PPV"
-],
-"AT": [
-"OneFootball PPV"
-],
-"AU": [
-"OneFootball PPV"
-],
-"BR": [
-"OneFootball PPV"
-],
-"CH": [
-"Blue Sport 1 Live",
-"OneFootball PPV",
-"Blue Sport 1 Direct",
-"SI Solocalcio"
-],
-"CL": [
-"OneFootball PPV"
-],
-"CO": [
-"OneFootball PPV"
-],
-"DE": [
-"OneFootball Deutschland"
-],
-"EC": [
-"OneFootball PPV"
-],
-"ES": [
-"OneFootball PPV"
-],
-"JP": [
-"OneFootball PPV"
-],
-"MX": [
-"OneFootball PPV"
-],
-"PE": [
-"OneFootball PPV"
-],
-"PT": [
-"OneFootball PPV"
-],
-"PY": [
-"OneFootball PPV"
-],
-"US": [
-"FOX Soccer Plus",
-"Fox Sports online"
-],
-"UY": [
-"OneFootball PPV"
-]
-},
-"competition": {
-"ar": "الدوري الإيطالي الدرجة الثانية",
-"de": "Serie B (Italien)",
-"en": "Serie B",
-"es": "Serie B (Italia)",
-"fr": "Serie B (Italie)",
-"it": "Serie B",
-"pt": "Serie B (Itália)",
-"tr": "İtalya Serie B"
-},
-"competitionId": "seriebit",
-"home": "Modena",
-"homeNames": {
-"ar": "مودينا",
-"de": "Modena",
-"en": "Modena",
-"es": "Modena",
-"fr": "Modène",
-"it": "Modena",
-"pt": "Modena",
-"tr": "Modena"
-},
-"id": "football-20261227-modena-palermo",
-"kickoffUtc": "2026-12-27T11:30:00Z",
-"sources": [
-"fotmob"
-],
-"sport": "football",
-"tier": "regional"
-},
-"slug": "modena-palermo-2026-12-27"
-},
 "es:football-20261227-sampdoria-hellas-verona": {
 "lang": "es",
 "m": {
@@ -10345,6 +10242,10 @@
 "Play Sports 2",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "BR": [
 "ESPN 4",
 "Disney+ Premium"
@@ -10428,6 +10329,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -10570,12 +10475,19 @@
 "AU": [
 "Stan Sport"
 ],
+"BH": [
+"beIN Sports MENA 7",
+"TOD TV"
+],
 "BR": [
 "Disney+ Premium"
 ],
 "CA": [
 "DAZN Canada",
 "Fubo Sports CA"
+],
+"CH": [
+"SI Solocalcio"
 ],
 "CI": [
 "Canal+"
@@ -10643,6 +10555,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 7",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -10776,6 +10692,10 @@
 "AU": [
 "Stan Sport"
 ],
+"BH": [
+"beIN Sports MENA 6",
+"TOD TV"
+],
 "BR": [
 "ESPN Brasil YouTube",
 "Disney+ Premium"
@@ -10854,6 +10774,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 6",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -10996,6 +10920,10 @@
 "Play Sports 3",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -11082,6 +11010,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -11225,6 +11157,10 @@
 "Play Sports 4",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
 "BR": [
 "CazeTV",
 "Disney+ Premium"
@@ -11301,6 +11237,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 3",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -11440,6 +11380,10 @@
 "Play Sports",
 "Play Sports 1"
 ],
+"BH": [
+"beIN Sports MENA 4",
+"TOD TV"
+],
 "BR": [
 "ESPN 2",
 "Disney+ Premium"
@@ -11523,6 +11467,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 4",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -11657,6 +11605,10 @@
 "AU": [
 "Stan Sport"
 ],
+"BH": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "BR": [
 "Disney+ Premium"
 ],
@@ -11735,6 +11687,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -21537,6 +21493,10 @@
 "Play Sports 2",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 2",
+"TOD TV"
+],
 "BR": [
 "ESPN 4",
 "Disney+ Premium"
@@ -21620,6 +21580,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 2",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -21762,12 +21726,19 @@
 "AU": [
 "Stan Sport"
 ],
+"BH": [
+"beIN Sports MENA 7",
+"TOD TV"
+],
 "BR": [
 "Disney+ Premium"
 ],
 "CA": [
 "DAZN Canada",
 "Fubo Sports CA"
+],
+"CH": [
+"SI Solocalcio"
 ],
 "CI": [
 "Canal+"
@@ -21835,6 +21806,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 7",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -21968,6 +21943,10 @@
 "AU": [
 "Stan Sport"
 ],
+"BH": [
+"beIN Sports MENA 6",
+"TOD TV"
+],
 "BR": [
 "ESPN Brasil YouTube",
 "Disney+ Premium"
@@ -22046,6 +22025,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 6",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -22188,6 +22171,10 @@
 "Play Sports 3",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 1",
+"TOD TV"
+],
 "BR": [
 "ESPN",
 "Disney+ Premium"
@@ -22274,6 +22261,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 1",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -22417,6 +22408,10 @@
 "Play Sports 4",
 "Play Sports"
 ],
+"BH": [
+"beIN Sports MENA 3",
+"TOD TV"
+],
 "BR": [
 "CazeTV",
 "Disney+ Premium"
@@ -22493,6 +22488,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 3",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -22632,6 +22631,10 @@
 "Play Sports",
 "Play Sports 1"
 ],
+"BH": [
+"beIN Sports MENA 4",
+"TOD TV"
+],
 "BR": [
 "ESPN 2",
 "Disney+ Premium"
@@ -22715,6 +22718,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 4",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
@@ -22849,6 +22856,10 @@
 "AU": [
 "Stan Sport"
 ],
+"BH": [
+"beIN Sports MENA 5",
+"TOD TV"
+],
 "BR": [
 "Disney+ Premium"
 ],
@@ -22927,6 +22938,10 @@
 ],
 "KR": [
 "Coupang Play"
+],
+"KW": [
+"beIN Sports MENA 5",
+"TOD TV"
 ],
 "LY": [
 "beIN Sports"
