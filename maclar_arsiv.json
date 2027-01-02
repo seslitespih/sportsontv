@@ -9669,6 +9669,174 @@
 },
 "slug": "leeds-united-everton-2027-01-01"
 },
+"es:football-20270102-al-qadsiah-al-khaleej": {
+"lang": "es",
+"m": {
+"away": "Al-Khaleej",
+"awayNames": {
+"ar": "Al-Khaleej",
+"de": "Al-Khaleej",
+"en": "Al-Khaleej",
+"es": "Al-Khaleej",
+"fr": "Al-Khaleej",
+"it": "Al-Khaleej",
+"pt": "Al-Khaleej",
+"tr": "Al-Khaleej"
+},
+"broadcasts": {
+"AE": [
+"Thmanyah"
+],
+"AR": [
+"Fox One MX YouTube"
+],
+"AT": [
+"DAZN",
+"Sportdigital Fussball",
+"OneFootball PPV",
+"Sportdigital+ App"
+],
+"AU": [
+"OneFootball PPV"
+],
+"BH": [
+"Thmanyah"
+],
+"BR": [
+"Canal GOAT",
+"Band Rede",
+"BandSports",
+"OneFootball"
+],
+"CH": [
+"DAZN",
+"Sportdigital Fussball",
+"OneFootball PPV"
+],
+"CL": [
+"Fox One MX YouTube"
+],
+"CO": [
+"Fox One MX YouTube"
+],
+"DE": [
+"DAZN Deutschland",
+"Sportdigital FUSSBALL",
+"OneFootball Deutschland",
+"Sportdigital+"
+],
+"DZ": [
+"Thmanyah"
+],
+"EC": [
+"Fox One MX YouTube"
+],
+"EG": [
+"Thmanyah"
+],
+"ES": [
+"M+ Liga de Campeones",
+"M+ Vamos",
+"M+ #Vamos Bar"
+],
+"FR": [
+"DAZN.com (FR)",
+"DAZN 1 (FR)"
+],
+"GH": [
+"ESPN Africa",
+"StarTimes Sports Focus"
+],
+"IQ": [
+"Thmanyah"
+],
+"JO": [
+"Thmanyah"
+],
+"KW": [
+"Thmanyah"
+],
+"LY": [
+"Thmanyah"
+],
+"MA": [
+"Thmanyah"
+],
+"MX": [
+"FOX One"
+],
+"NG": [
+"ESPN Africa",
+"StarTimes Sports Focus"
+],
+"OM": [
+"Thmanyah"
+],
+"PE": [
+"Fox One MX YouTube"
+],
+"PY": [
+"Fox One MX YouTube"
+],
+"QA": [
+"Thmanyah"
+],
+"SA": [
+"Thmanyah",
+"STC TV"
+],
+"TN": [
+"Thmanyah"
+],
+"TR": [
+"HT Spor",
+"S Sport Plus"
+],
+"US": [
+"FOX Deportes",
+"FOX Soccer Plus",
+"Fox Sports online",
+"FOX One"
+],
+"UY": [
+"Fox One MX YouTube"
+],
+"ZA": [
+"ESPN Africa"
+]
+},
+"competition": {
+"ar": "دوري روشن السعودي",
+"de": "Saudi Pro League",
+"en": "Saudi Pro League",
+"es": "Liga Profesional Saudí",
+"fr": "Saudi Pro League",
+"it": "Saudi Pro League",
+"pt": "Liga Saudita",
+"tr": "Suudi Pro Lig"
+},
+"competitionId": "saudi_pl",
+"home": "Al Qadsiah",
+"homeNames": {
+"ar": "القادسية",
+"de": "Al Qadsiah",
+"en": "Al Qadsiah",
+"es": "Al Qadsiah",
+"fr": "Al Qadsiah",
+"it": "Al Qadsiah",
+"pt": "Al Qadsiah",
+"tr": "Al Qadsiah"
+},
+"id": "football-20270102-al-qadsiah-al-khaleej",
+"kickoffUtc": "2027-01-02T16:30:00Z",
+"sources": [
+"fotmob"
+],
+"sport": "football",
+"tier": "global"
+},
+"slug": "al-qadsiah-al-khaleej-2027-01-02"
+},
 "es:football-20270102-arsenal-ipswich-town": {
 "lang": "es",
 "m": {
@@ -25467,6 +25635,11 @@
 ],
 "EG": [
 "Thmanyah"
+],
+"ES": [
+"M+ Liga de Campeones",
+"M+ Vamos",
+"M+ #Vamos Bar"
 ],
 "FR": [
 "DAZN.com (FR)",
